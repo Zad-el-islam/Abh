@@ -657,3 +657,9 @@
   font-size: .68rem;
   color: var(--color-accent);
 }
+
+.zadAuthScreenHead,.zadMyPanelHead,.zadPointsPanelHead{background:var(--tint);border-block-end:1px solid var(--line);padding:18px 22px}
+.zadMyPanelHero,.zadProfileCard{background:var(--tint);border-radius:16px;padding:clamp(14px,3vw,25px)}
+.zadAuthScreenHead h2,.zadMyPanelHead h2{font:400 1.85rem/1.45 var(--display)}.zadMyPanelCard,.zadStat,.zadAuthChoice{border-radius:13px}.zadMyPanelCardIcon{border-radius:50%;background:var(--tint)}
+.zadProfileAvatar{border:2px solid var(--card);box-shadow:0 0 0 1px var(--line)}.zadProfileActions{flex-wrap:wrap}.zadMyPanelHead>*{min-width:0}
+.zadProfileBadge{background:var(--card);color:var(--color-brand)}[data-i18n="roles.owner"].zadProfileBadge{border-color:var(--color-accent);color:var(--color-accent)}

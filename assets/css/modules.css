@@ -748,3 +748,22 @@
   font-size: var(--font-size-content);
   line-height: 2.15;
 }
+
+/* The shelves use a bound-book edge; practices and knowledge use a quieter reading surface. */
+.library-tools,.document-toolbar{display:flex;flex-wrap:wrap;align-items:end;gap:14px;padding:16px 20px;background:var(--tint);border:1px solid var(--line);border-radius:14px}
+.library-tools .search-field{flex:1 1 220px}.library-tools .category-field{flex:0 1 200px}
+.library-grid{gap:18px}.book-card{padding:clamp(17px,2.5vw,30px);align-items:center;border-radius:16px;background:var(--card);box-shadow:var(--lift)}
+.book-cover{position:relative;isolation:isolate;box-shadow:inset 5px 0 0 #ffffff18,0 6px 12px #0c253321;border-radius:3px 8px 8px 3px;overflow:hidden;background:#325267;color:#fff1cb}
+.book-cover.quran{background:#1e4b50;color:#fff1cb}.book-card:nth-child(3) .book-cover{background:#665344}.book-card:nth-child(4) .book-cover{background:#51495e}
+.book-cover::after{content:"";position:absolute;pointer-events:none;inset:7px;border:1px solid #ddc9a080;border-radius:1px 4px 4px 1px}.book-cover small{color:inherit}
+.book-copy{min-width:0}.book-copy h3,.document-details h1{font:400 clamp(1.45rem,2.5vw,2.25rem)/1.45 var(--display)}
+.card,.zadPanel,.heartPanel,.hadithPanel,.v21TopicCard,.v21AqidahGuidance,.document-details,.v21SeerahCard,.zadMessageCard,.heartDhikr{border-radius:16px}
+.module-heading{padding:clamp(16px,2.5vw,28px);background:var(--tint);border-inline-start:3px solid var(--color-brand);border-block-end:0;border-radius:12px}
+.heartFeature,.zadMessageCard,.hadithCard{box-shadow:0 2px 8px #142b3810}
+.heartFeatureIcon{color:var(--color-brand);background:var(--tint);border-radius:50% 50% 8px 8px}
+.tabs,.heartTabs,.zadTabs,.hadithTopics{gap:5px;padding:5px;border-radius:13px;background:var(--tint)}
+.tabs button,.heartTabs button,.zadTabs button,.hadithTopics button{font-size:.9rem;background:transparent;border:1px solid transparent;min-height:44px}
+.tabs button.active,.heartTabs button.active,.zadTabs button.active,.hadithTopics button.active{background:var(--card);color:var(--color-brand);border-color:var(--line);box-shadow:0 1px 4px #15283a10}
+.document-viewport,.v21SeerahPlayer{background:#152b3d;border-radius:16px;overflow:hidden}.document-placeholder,.v21PlayerPlaceholder{color:#f5f1e9}.document-placeholder p,.v21PlayerPlaceholder small{color:#d0dee1}
+#seerahMain>.section-intro{margin-top:4px}#seerahMain .v21SeerahCard{border-block-start:3px solid var(--color-brand);padding:clamp(16px,3vw,30px)}
+@media(max-width:540px){.library-tools{padding:12px;align-items:stretch}.library-tools .category-field{flex:1 1 100%}.document-toolbar{padding:12px}.tabs,.heartTabs,.zadTabs,.hadithTopics{max-width:100%;gap:4px}.tabs button,.heartTabs button,.zadTabs button{padding-inline:10px}}

@@ -800,3 +800,12 @@ tajweed.idgh_ghn,tajweed.idgh_w_ghn,tajweed.idgh_mus,tajweed.idgh_mus_shfw {
   font-family: 'Zad Sans', Tahoma, sans-serif;
   font-weight: 400;
 }
+
+/* Change the furniture around the text; keep verse shaping, openings and Tajweed geometry intact. */
+#wirdModule #v22ReaderWorkspace{border:1px solid var(--line);border-radius:18px;background:var(--card);padding:clamp(12px,3vw,34px)}
+#wirdModule .v22QTop,#wirdModule .v22QProgress{padding:clamp(12px,2vw,20px);background:var(--tint);border:1px solid var(--line);border-radius:14px}
+#wirdModule .v22QModes{gap:7px}#wirdModule .v22QModes button{min-height:44px;border-radius:24px}
+#wirdModule .zaQuranSurahTitle{border-block-end:1px solid var(--line);padding-block:10px;color:var(--color-brand)}
+#wirdModule .v22QTrack{height:6px;border-radius:99px}#wirdModule .wird-audio-controls{padding-block:12px;border-block-start:1px solid var(--line-soft)}
+#wirdModule .v22LegendGrid{padding-block:10px}
+@media(max-width:540px){#wirdModule #v22ReaderWorkspace{padding:12px}#wirdModule .v22QTop,#wirdModule .v22QProgress{padding:12px}}

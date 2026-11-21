@@ -1,5 +1,32 @@
 /* Sole UI translation catalog. Source passages and user content are excluded. */
 window.ZadI18nCatalog = {
+  "premium.head.first": {
+    "ar": "زادٌ ليومك،",
+    "en": "For your day,",
+    "fr": "Pour votre journée,",
+    "id": "Bekal untuk harimu,",
+    "tr": "Günün için azık,",
+    "ur": "آپ کے دن کے لیے زاد،",
+    "es": "Sustento para tu día,"
+  },
+  "premium.head.second": {
+    "ar": "وأثرٌ في قلبك.",
+    "en": "a reminder for your heart.",
+    "fr": "un rappel pour le cœur.",
+    "id": "pengingat untuk hatimu.",
+    "tr": "kalbin için bir hatırlatma.",
+    "ur": "دل کے لیے یاد دہانی۔",
+    "es": "un recuerdo para el corazón."
+  },
+  "premium.home.description": {
+    "ar": "اقرأ وردك، أو افتح كتابًا، أو استمع إلى ما يعينك اليوم.",
+    "en": "Read your daily portion, open a book, or listen to a reminder.",
+    "fr": "Lisez votre passage du jour, ouvrez un livre ou écoutez un rappel.",
+    "id": "Baca wirid harian, buka buku, atau dengarkan pengingat.",
+    "tr": "Günlük virdini oku, bir kitap aç veya bir hatırlatma dinle.",
+    "ur": "اپنا روزانہ ورد پڑھیں، کوئی کتاب کھولیں یا نصیحت سنیں۔",
+    "es": "Lee tu porción diaria, abre un libro o escucha un recordatorio."
+  },
   "gateways.eeeabade98": {
     "ar": "زاد الإسلام",
     "en": "Zad El-Islam",

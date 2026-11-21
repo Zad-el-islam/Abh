@@ -265,6 +265,7 @@
     if (!article || !d) return;
     const like = article.querySelector('[data-zt-like]');
     like?.classList.toggle('liked', !!d.liked);
+    like?.setAttribute('aria-pressed', String(!!d.liked));
     const lc = article.querySelector('[data-zt-like-count]');
     if (lc) lc.textContent = ztFormatCount(d.like_count || 0);
     const cc = article.querySelector('[data-zt-comment-count]');
@@ -358,9 +359,6 @@
     video.muted = true;
     video.setAttribute('webkit-playsinline', 'true');
     video.setAttribute('aria-label', ztEscText(item.title) || ZadI18n.t("talk.72ed64e002"));
-    video.addEventListener('play', () => document.querySelectorAll('video').forEach(v => {
-      if (v !== video) v.pause();
-    }));
 
     const shade = document.createElement('div');
     shade.className = 'ztVideoShade';
@@ -390,6 +388,7 @@
     rail.appendChild(av);
     const like = ztActionButton('Like', '♥', ZadI18n.t("talk.27813f1a76"), 'data-zt-like-count');
     like.setAttribute('data-zt-like', '');
+    like.setAttribute('aria-pressed', 'false');
     like.addEventListener('click', e => {
       e.stopPropagation();
       ztToggleLike(article, item.id)
@@ -648,7 +647,14 @@
 })();
 
 document.addEventListener('visibilitychange', () => {
-  if (document.hidden) document.querySelectorAll('video').forEach(v => v.pause());
+  if (document.hidden) document.querySelectorAll('video').forEach(v => { if (!v.paused) v.pause(); });
 });
 document.addEventListener('zad:route', () => document.querySelectorAll('video').forEach(v => v.pause()));
 
+
+// Native video controls own playback. Keep the active reel from talking over another one.
+(() => {
+  const selector = '.zadTalkClip video';
+  const pauseExcept = active => document.querySelectorAll(selector).forEach(v => { if(v !== active && !v.paused) v.pause(); });
+  document.addEventListener('play', e => { if(e.target.matches?.(selector)) pauseExcept(e.target); }, true);
+})();

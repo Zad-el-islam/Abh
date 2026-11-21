@@ -6,13 +6,13 @@
   },
   {
     "file": "README.md",
-    "bytes": 11466,
-    "sha256": "6dc534636a7d092a30f453da5bf1631bbc7f78129a5be943ade90ecd5e8e2201"
+    "bytes": 11783,
+    "sha256": "6be549312fda6b078c7bedd45763a177157f08a97e6e932e623979db4eb121b9"
   },
   {
     "file": "admin.html",
-    "bytes": 1120982,
-    "sha256": "0c7376bfd4f3b8150d728ba9ef4ef8c1839323a667eabfa5290c0ea0edfbdc22"
+    "bytes": 703419,
+    "sha256": "6b4b892de35d45da8028789160338ba156ec4fa00e4b3754973f84a555b07d05"
   },
   {
     "file": "al_aqidah_al_wasitiyyah.pdf",
@@ -21,38 +21,38 @@
   },
   {
     "file": "assets/css/account.css",
-    "bytes": 12827,
-    "sha256": "e3dc5e2c3065e4d1f3b584c24ebc69e0d860abf4f194c78ab22eaff85fffeba7"
+    "bytes": 13579,
+    "sha256": "71d91f0d72f2ec94361ab78cef849f345384db5cfbe3491ea4e0998a0b80764b"
   },
   {
     "file": "assets/css/admin.css",
-    "bytes": 3441,
-    "sha256": "f69f9aca396aea48a8b9e854232e16ff42a9f80408be70b30772a9cb85b05a76"
+    "bytes": 4306,
+    "sha256": "fb393c3ed289efabe9fefb96581c67661e6b9da70f1d6549daebac53c8b53118"
   },
   {
     "file": "assets/css/design-system.css",
-    "bytes": 30159,
-    "sha256": "e0b154c0b6da6d7e376432cfdc9e246bd84b5fef21f94d4ffda1e4ab092640e9"
+    "bytes": 39310,
+    "sha256": "15c50d0ffc207783144188b4fd0da07037c122d944622d96ac8f0232b8337fca"
   },
   {
     "file": "assets/css/modules.css",
-    "bytes": 14287,
-    "sha256": "f5257ed179a40cd55969c23b5a6601c8033ef7a45f172e332b71e5b792b920ec"
+    "bytes": 17015,
+    "sha256": "45d2b4614b4542bac76d1082b14fa5588e9bf4e36193f727d5029d364fbde725"
   },
   {
     "file": "assets/css/reader.css",
-    "bytes": 17419,
-    "sha256": "00cc4bdde648e4255c44956ca8f7e57913bdbdc70012fce4cde9601acf34ab73"
+    "bytes": 18345,
+    "sha256": "0bbdea74b624b0f43318d9583dc855a96ce32c928f476339c8020f63220545b1"
   },
   {
     "file": "assets/css/rouh.css",
-    "bytes": 4025,
-    "sha256": "3fead1e8488fe5f59cae95b224d15154838cd2fb16f44149c14d529a5b670054"
+    "bytes": 5598,
+    "sha256": "8cf04fc63107f45e10467d97cb54de5ed51ffb4c02524437619106cd0cc97759"
   },
   {
     "file": "assets/css/talk.css",
-    "bytes": 11406,
-    "sha256": "d6fa96b71187504c43f4a167490e712ef8c1fc3e4095c069fd5aed197d39d9ca"
+    "bytes": 13247,
+    "sha256": "c4f7ed65845a8d0b5bb2ba99e534b64338f1967d312182a64e9fd18087744618"
   },
   {
     "file": "assets/fonts/amiri-arabic-400-normal.woff2",
@@ -71,8 +71,13 @@
   },
   {
     "file": "assets/icons/crescent.svg",
-    "bytes": 207,
-    "sha256": "11f99e9048fd7ea0402a421c8b13084069d55fa757a88cec3818c80f1ed2633a"
+    "bytes": 385,
+    "sha256": "79d1d1b324bee3c420160590493a31a6ecca1bb678829807e64599fad5b29cae"
+  },
+  {
+    "file": "assets/icons/riwaq.svg",
+    "bytes": 2581,
+    "sha256": "18a6b7193c1e4ac85665a5a99d14a2d9aa17502bbb51d868d00343d3f80f499c"
   },
   {
     "file": "assets/js/access.js",
@@ -136,8 +141,8 @@
   },
   {
     "file": "assets/js/gateways.js",
-    "bytes": 37188,
-    "sha256": "73a56421ad8003ef7b6e5447c70a3267b747d6943796e0cf40fa32701ac04061"
+    "bytes": 37707,
+    "sha256": "6da8a5c122d51be13d87b8c6f33ae612e5a2834d70a49265545cf765d9d13e9c"
   },
   {
     "file": "assets/js/heart-hadith.js",
@@ -151,8 +156,8 @@
   },
   {
     "file": "assets/js/i18n-catalog.js",
-    "bytes": 433799,
-    "sha256": "10fade8a5ccf22f29b6c4598cc2be19c20937b783f4a379bfccfb8ee1f160cb6"
+    "bytes": 435041,
+    "sha256": "b611b8a9fb64b5d5c6deee8b50f59ab0c151b8141ee80e8c536d59caf348eeb2"
   },
   {
     "file": "assets/js/i18n.js",
@@ -161,8 +166,8 @@
   },
   {
     "file": "assets/js/navigation.js",
-    "bytes": 5835,
-    "sha256": "75a70e7c17629f2b2b51a0df9c5be47eaac1ba677e044f3bf5a0eb4d489a3183"
+    "bytes": 5962,
+    "sha256": "03c40b1c078424954684992094c65400c5117f027f870b38a6924cd652cbd820"
   },
   {
     "file": "assets/js/profile.js",
@@ -181,8 +186,8 @@
   },
   {
     "file": "assets/js/quran-reader.js",
-    "bytes": 38885,
-    "sha256": "b673ea16f286ed79cc2ffe460d19bf0a18905a564419a09606761185e5e1951f"
+    "bytes": 38996,
+    "sha256": "c19e4d3bddf502ba3ceae5d2b1ad5801f8e3511f397b26c1c871a15d739e7fa5"
   },
   {
     "file": "assets/js/quran-sources.js",
@@ -231,8 +236,8 @@
   },
   {
     "file": "assets/js/talk.js",
-    "bytes": 37934,
-    "sha256": "1c7e4c19674ba1a6ae5699a7dc4c9813f187fe7ed5b57600307e8626b4712b31"
+    "bytes": 38312,
+    "sha256": "c112e5583c2844c4f6a3cb07dc87b6ab3850f3fb7bb02a0316e98aeed494694a"
   },
   {
     "file": "book.pdf",
@@ -242,7 +247,7 @@
   {
     "file": "data/accent-palettes.json",
     "bytes": 4868,
-    "sha256": "d2097b6c6eb4b5c55668f620b1ae4afb7ed3d9da2ca4bddb12fded9de93200a7"
+    "sha256": "d9b5452f3db616953b2165453e958705aa4f00c0e79b409ab577478e588197c9"
   },
   {
     "file": "data/backend-release.json",
@@ -281,8 +286,8 @@
   },
   {
     "file": "data/release-summary.json",
-    "bytes": 7223,
-    "sha256": "bc12d0927643e2127dd1c6014ca0c4722962e0deaac9224f533115f73196154d"
+    "bytes": 4460,
+    "sha256": "d14fbd8c4da43933400c15d3b6eda3b1176f40e514dbe9449e50b2c2db3f571a"
   },
   {
     "file": "data/rouh-patch-qa.json",
@@ -301,8 +306,8 @@
   },
   {
     "file": "data/visual-qa-status.json",
-    "bytes": 460,
-    "sha256": "d852de4feb59e89653747085c79dc06e76029b3f67e43d8e18263d1c6b1cc8df"
+    "bytes": 960,
+    "sha256": "d8993cc958cb140b830c21b662095972370ccc0a36c4a9ba4c1d9311edd28abb"
   },
   {
     "file": "docs/BACKEND-2.1.2.md",
@@ -316,13 +321,18 @@
   },
   {
     "file": "docs/DEPLOYMENT.md",
-    "bytes": 5247,
-    "sha256": "03c030acd51b4b4813d97e7f07b8ce0c5d8218cf4bea8a7e370bb53e59212280"
+    "bytes": 5256,
+    "sha256": "7f653b59b746095f12e0a3aa3c02213cf8bb3127e72f92a0f68b6c28d51dd63c"
   },
   {
     "file": "docs/LOCALIZATION.md",
     "bytes": 6893,
     "sha256": "02e25ccb97dfc2a14204b4ad8db3ab9000f8c9937ebc9aa6f3a191083ab95884"
+  },
+  {
+    "file": "docs/NEXT-EDIT-PROMPT.md",
+    "bytes": 1416,
+    "sha256": "400fc3426613cf4264d242520b6dad8672fa20d2f961cee45d5ba590b518c396"
   },
   {
     "file": "docs/OWNER-SOCIAL-2.2.0.md",
@@ -333,6 +343,11 @@
     "file": "docs/PATCH-2.1.1.md",
     "bytes": 6018,
     "sha256": "dbcc3a1a34d46f366753deb08a5e91c2ca9ef13480852d5734912d3c14c75748"
+  },
+  {
+    "file": "docs/PREMIUM-RELEASE.md",
+    "bytes": 3566,
+    "sha256": "e1f529b55c975d5913ff9e5e7f64f1f68a022876efc32fd9b90f7a53b73ff54c"
   },
   {
     "file": "docs/QA.md",
@@ -366,8 +381,8 @@
   },
   {
     "file": "index.html",
-    "bytes": 1633673,
-    "sha256": "5f72343e08e1d84ce8a87ac0d387adbe51d998ea762b5a83b80bcc4d59dbe7e4"
+    "bytes": 1608398,
+    "sha256": "6711d94bc7a1d1d1ede034e0d66b1062de3acd4394f3c1f06367670c0904f002"
   },
   {
     "file": "kitab_al_tawhid.pdf",
@@ -377,12 +392,12 @@
   {
     "file": "package-lock.json",
     "bytes": 22650,
-    "sha256": "58f18e64fd005879581e9a71b8590cdeba37edb565723ec622177f2d3e729507"
+    "sha256": "6f7382ce65fb3b3b2de53155e82189b568656f47f2d755ba001f967e6385c43e"
   },
   {
     "file": "package.json",
-    "bytes": 1088,
-    "sha256": "2bad22902667559a7f093d511192ef9015554992a1229a5ab354da4cce0e910f"
+    "bytes": 1186,
+    "sha256": "8555914870334a330ea2e6a7a7f83dc50ddc5397b9450058503d55e355984771"
   },
   {
     "file": "quran.pdf",
@@ -391,13 +406,13 @@
   },
   {
     "file": "reader.html",
-    "bytes": 924758,
-    "sha256": "b868794081478deb9e7dffb53c40d543727a2bab1cf15227d37e4de355ccc973"
+    "bytes": 531232,
+    "sha256": "e1b9859891bb3643896638ef527f0d279f43acd88203c0d6de94127fbe147d0f"
   },
   {
     "file": "scripts/build_portable.py",
-    "bytes": 6620,
-    "sha256": "7ed5ebc5ba74ed207c10732dcdf8a3f5c0530ca03372d782adeeaf2cc701be22"
+    "bytes": 8340,
+    "sha256": "d73ce183f3acaf8f8aec455dfd01f5e1dc07501b311f5b5a82410156e537c261"
   },
   {
     "file": "scripts/localization_inventory.cjs",
@@ -406,13 +421,13 @@
   },
   {
     "file": "scripts/package_release.py",
-    "bytes": 2598,
-    "sha256": "c6319c8e13dc0dbfef831245b0e3537af70a68c0264ce81277ce48698b809cd2"
+    "bytes": 2692,
+    "sha256": "dfea7bfe6b4a1424d552f0823f461a865e36b1cd1c20b2cae225be5344112f7d"
   },
   {
     "file": "seerah.html",
-    "bytes": 906704,
-    "sha256": "62076d276f3cc418475754deb5809f83799fb8409d6ac2d02bcb8cad95bab5b7"
+    "bytes": 497684,
+    "sha256": "d3390c067b84db73f44cbc0c9e1e887c76910d92e17856e0f525bde221ce87bd"
   },
   {
     "file": "source-pages/admin.html",
@@ -421,8 +436,8 @@
   },
   {
     "file": "source-pages/index.html",
-    "bytes": 56180,
-    "sha256": "57ad20a8c2946cc8f1119c9171eeed072c06388b49a12844cf24cf92b53147e0"
+    "bytes": 56229,
+    "sha256": "f844f50b82929a9c6fbe77c8050cb37334296fb5f0df13994e5df79d86e1fab8"
   },
   {
     "file": "source-pages/reader.html",
@@ -431,13 +446,8 @@
   },
   {
     "file": "source-pages/seerah.html",
-    "bytes": 4365,
-    "sha256": "355e49a146eb4314b3c24480f141c1c7dd44d04ed569f42949f356ef3bc32fdc"
-  },
-  {
-    "file": "supabase/.temp/cli-latest",
-    "bytes": 0,
-    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    "bytes": 4371,
+    "sha256": "4b8002b76d8dc6e2c1a075c52b042dcca24583700182832ec286b5ed0b802f8c"
   },
   {
     "file": "supabase/config.toml",
@@ -606,8 +616,8 @@
   },
   {
     "file": "tests/localization-results.json",
-    "bytes": 4410,
-    "sha256": "e664bde9497c329a835a5e8515b8b5e867d69a6e4ee433972ffc9b1252b7df4b"
+    "bytes": 4418,
+    "sha256": "f9b1499b5a49ed8aa664cadc0a6b01d3513672eadd23eae2181fd3268ee2c94e"
   },
   {
     "file": "tests/localization.cjs",
@@ -617,7 +627,7 @@
   {
     "file": "tests/media-localization-results.json",
     "bytes": 1129,
-    "sha256": "b622b51ac36b96ca2eac465e8907b93f2a3c6e21dd05e55fd239bd08d3713bb8"
+    "sha256": "7f3918c28577fa527a41191eb2e4f0fc394bb813fe4cf6fcfe6ece30fce13e5b"
   },
   {
     "file": "tests/media-localization.cjs",
@@ -632,7 +642,7 @@
   {
     "file": "tests/owner-social-ui-results.json",
     "bytes": 1499,
-    "sha256": "61f7469944da84a8d9a1b95056890ef53bafce52b67d1abd848e75cb84a59b2f"
+    "sha256": "22e3b4f4941370d87dab202505ed5377ea30735802ab5552bef4cb9caebcb74c"
   },
   {
     "file": "tests/owner-social-ui.cjs",
@@ -641,8 +651,8 @@
   },
   {
     "file": "tests/palettes-paths-results.json",
-    "bytes": 65185,
-    "sha256": "08f72511dd2c366f9f045ff0e3816a6cee285b20ec2644d3d014dfb90d3946a2"
+    "bytes": 65189,
+    "sha256": "dd11c2d2479316358465ee31eedbe0f125eba0e676d4f041990b67e53f426a3e"
   },
   {
     "file": "tests/palettes-paths.cjs",
@@ -650,9 +660,29 @@
     "sha256": "1e031ae1124bc66db2bd2175a8af5a24d9434315492a4adacc8e75f1de5d1086"
   },
   {
+    "file": "tests/premium-responsive.html",
+    "bytes": 817,
+    "sha256": "94a30caff5043f6c3c15e0deb4247e50160b3ef6766d8f6051688d93a0a82b7b"
+  },
+  {
+    "file": "tests/premium-responsive.js",
+    "bytes": 4074,
+    "sha256": "bbf9d62883c2c1878eb9c27128c93307ad532b4f9816a1b04454a87a871a5e6f"
+  },
+  {
+    "file": "tests/premium-ui-results.json",
+    "bytes": 1442,
+    "sha256": "02bcfa0a4504ff98365eeb39203b1c477757b30d1e3d05ca2150a83a4454b3c1"
+  },
+  {
+    "file": "tests/premium-ui.cjs",
+    "bytes": 3077,
+    "sha256": "1e5460ff2c046c31b93a5b269696151c0a3d60fe2af9bf5759f2b61e60581553"
+  },
+  {
     "file": "tests/quran-integrity-results.json",
     "bytes": 1252,
-    "sha256": "c3cf58eded58cce251fc304a9e05bcb69594f3b479eba15b820c5672b93836dd"
+    "sha256": "c90eecd13d017e67d023ab7e9eb82cb2f5fbd2c64fdff2aecd0d937fabac79c8"
   },
   {
     "file": "tests/quran-integrity.cjs",
@@ -672,7 +702,7 @@
   {
     "file": "tests/rouh-gateway-results.json",
     "bytes": 8389,
-    "sha256": "a53b9a57311ef83c01ed2b04f6df277042abc45aa5ab7304671132ea3f9ec927"
+    "sha256": "bb153b77ee08695d60e3190b79a8a3a50e2bf545880ab25154de4216a77a32f0"
   },
   {
     "file": "tests/rouh-gateway.cjs",
@@ -682,7 +712,7 @@
   {
     "file": "tests/scoped-colors-results.json",
     "bytes": 1105,
-    "sha256": "2369ee92194399a8ebdedaceeefb61b7825604778880d6c06a858a83c8c06f96"
+    "sha256": "6e059b5e42d92093d438ebca3f832042e714c495fdeaa296d341b992bd5b435d"
   },
   {
     "file": "tests/scoped-colors.cjs",
@@ -807,7 +837,7 @@
   {
     "file": "tests/wird-reader-results.json",
     "bytes": 4319,
-    "sha256": "1fb1163d42b430ebd45cf6c4b1e9ecf66e634fc62aa804c6654b88935070de2f"
+    "sha256": "ffb1c2118d828353b6ac67a994b32be799b4fc27742f705f05fcbc7062205415"
   },
   {
     "file": "tests/wird-reader.cjs",

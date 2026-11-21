@@ -47,7 +47,7 @@
     bar.classList.toggle('hidden', !modules[key]);
     document.getElementById('currentSection').textContent = label || '';
     document.title = (key === 'home' ? '' : label + ' | ') + (ZadI18n.t("gateways.eeeabade98"));
-    document.getElementById('zadPointsChip').innerHTML = Zad.icon('leaf') + '<span>' + (ZadI18n.t("navigation.6e985c934b")) + '</span>';
+    // Keep the live points node and its label mounted when routing.
   }
 
   function navigate(route, options = {}) {
@@ -106,6 +106,11 @@
   window.enterZadSection = app => navigate(app);
   document.addEventListener('click', e => {
     const a = e.target.closest('a[href^="#"]');
+    if (a?.hash === '#mainContent' && !e.ctrlKey && !e.metaKey && !e.shiftKey && !e.altKey) {
+      e.preventDefault();
+      document.getElementById('mainContent')?.focus();
+      return;
+    }
     if (a && a.hash !== '#mainContent' && !e.ctrlKey && !e.metaKey && !e.shiftKey) {
       e.preventDefault();
       navigate(a.hash.slice(1));

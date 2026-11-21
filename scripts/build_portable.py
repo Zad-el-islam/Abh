@@ -9,6 +9,7 @@ from __future__ import annotations
 import base64
 import hashlib
 import html
+import json
 from html.parser import HTMLParser
 import mimetypes
 from pathlib import Path
@@ -52,18 +53,45 @@ def inline_js(source: str) -> str:
     return re.sub(r'</script', lambda m: '<\\/' + m.group(0)[2:], text, flags=re.I)
 
 
+def portable_catalog(template: str, page: str) -> str:
+    """Ship the whole SPA catalog; standalone pages only need their literal UI keys.
+
+    Unknown modules or dynamically computed lookup keys keep the full catalog.
+    The editable seven-language source remains the authority for every build.
+    """
+    source = (ROOT / 'assets/js/i18n-catalog.js').read_text(encoding='utf-8')
+    prefix = 'window.ZadI18nCatalog = '
+    start = source.index(prefix) + len(prefix)
+    catalog, end = json.JSONDecoder().raw_decode(source[start:])
+    if source[start + end:].strip() != ';':
+        return inline_js('assets/js/i18n-catalog.js')
+    modules = re.findall(r'<script[^>]*\bsrc="assets/js/([^"/]+)"', template)
+    reviewed = {'foundation.js', 'i18n.js', 'appearance.js', 'documents.js', 'document-reader.js',
+                'seerah.js', 'admin.js', 'supabase-2.110.8.js', 'i18n-catalog.js'}
+    if page != 'index.html' and modules and set(modules) <= reviewed:
+        app = template + '\n' + '\n'.join((ROOT/'assets/js'/name).read_text(encoding='utf-8')
+                    for name in modules if name not in {'supabase-2.110.8.js', 'i18n-catalog.js', 'i18n.js'})
+        dynamic = re.search(r"ZadI18n\.(?:t|html|pack|ui)\(\s*[^\s'\"]", app)
+        if not dynamic:
+            literals = set(re.findall(r"[a-z][a-z0-9_-]*\.[a-zA-Z0-9_.-]+", app))
+            catalog = {key: row for key, row in catalog.items() if key in literals}
+    payload = json.dumps(catalog, ensure_ascii=False, separators=(',', ':'))
+    return prefix + payload.replace('</', '<\\/') + ';'
+
+
 def fingerprint(text: str) -> str:
     return "'sha256-" + base64.b64encode(hashlib.sha256(text.encode('utf-8')).digest()).decode('ascii') + "'"
 
 
 class PortablePage(HTMLParser):
-    def __init__(self, source: str):
+    def __init__(self, source: str, page: str):
         super().__init__(convert_charrefs=False)
         self.output: list[str] = []
         self.styles: list[str] = []
         self.scripts: list[tuple[str, str]] = []
         self.in_external_script = False
         self.csp = ''
+        self.catalog = portable_catalog(source, page)
         self.feed(source)
         self.close()
 
@@ -85,7 +113,7 @@ class PortablePage(HTMLParser):
         if name == 'script' and values.get('src'):
             if re.match(r'^[a-z]+:', values['src'], re.I):
                 raise ValueError('Remote scripts must be reviewed separately')
-            self.scripts.append((values['src'], inline_js(values['src'])))
+            self.scripts.append((values['src'], self.catalog if values['src'] == 'assets/js/i18n-catalog.js' else inline_js(values['src'])))
             self.in_external_script = True
             return
         for i, (key, value) in enumerate(attrs):
@@ -154,7 +182,7 @@ class PortablePage(HTMLParser):
 if __name__ == '__main__':
     subprocess.run(['node', str(ROOT / 'tests/quran-integrity.cjs')], cwd=ROOT, check=True)
     for name in PAGES:
-        page = PortablePage((ROOT / 'source-pages' / name).read_text(encoding='utf-8'))
+        page = PortablePage((ROOT / 'source-pages' / name).read_text(encoding='utf-8'), name)
         output = ROOT / name
         output.write_text(page.render(), encoding='utf-8')
         print(f'{name}: {len(page.styles)} styles, {len(page.scripts)} scripts, {output.stat().st_size:,} bytes')

@@ -1,0 +1,47 @@
+{
+  "kind": "Built page DOM/fixture interactions. No live-account or browser-layout claims.",
+  "passed": 10,
+  "failed": 0,
+  "results": [
+    {
+      "name": "ar: published home, four named gateway links and both direct shortcuts",
+      "status": "passed"
+    },
+    {
+      "name": "en: published home, four named gateway links and both direct shortcuts",
+      "status": "passed"
+    },
+    {
+      "name": "fr: published home, four named gateway links and both direct shortcuts",
+      "status": "passed"
+    },
+    {
+      "name": "id: published home, four named gateway links and both direct shortcuts",
+      "status": "passed"
+    },
+    {
+      "name": "tr: published home, four named gateway links and both direct shortcuts",
+      "status": "passed"
+    },
+    {
+      "name": "ur: published home, four named gateway links and both direct shortcuts",
+      "status": "passed"
+    },
+    {
+      "name": "es: published home, four named gateway links and both direct shortcuts",
+      "status": "passed"
+    },
+    {
+      "name": "Skip link moves keyboard focus into the active section without changing the route",
+      "status": "passed"
+    },
+    {
+      "name": "Routing keeps the live points counter attached and owned by its original button",
+      "status": "passed"
+    },
+    {
+      "name": "Newly inserted native reels share one playback policy and pause when the page is hidden",
+      "status": "passed"
+    }
+  ]
+}

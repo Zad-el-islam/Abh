@@ -674,7 +674,7 @@
   function audioControls(arr) {
     const a = arr.find(a => key(a) === state.selectedKey) || arr[0];
     state.selectedKey = key(a);
-    return `<div class="wird-audio-controls"><span class="wird-audio-label">${esc(displaySurahName(a))} · ${digits(a.numberInSurah)}</span><button type="button" class="secondary ayahAudioBtn" id="audioBtn_${a.surahNumber}_${a.numberInSurah}" data-play="${key(a)}">${x(T.play)}</button><span class="ayahAudioStatus v22AudioState" id="audioStatus_${a.surahNumber}_${a.numberInSurah}" role="status"></span></div>`;
+    return `<div class="wird-audio-controls" data-ui-locale="${lang()}"><span class="wird-audio-label">${esc(displaySurahName(a))} · ${digits(a.numberInSurah)}</span><button type="button" class="secondary ayahAudioBtn" id="audioBtn_${a.surahNumber}_${a.numberInSurah}" data-play="${key(a)}">${x(T.play)}</button><span class="ayahAudioStatus v22AudioState" id="audioStatus_${a.surahNumber}_${a.numberInSurah}" role="status"></span></div>`;
   }
 
   function selectAudio(k) {
@@ -732,7 +732,8 @@
     const arr = readerAyahs();
     if (!arr.length) return;
     const keys = arr.map(key).join(',');
-    const keepAudio = state.renderedKeys === keys ? w.querySelector('.wird-audio-controls') : null;
+    const mountedAudio = w.querySelector('.wird-audio-controls');
+    const keepAudio = state.renderedKeys === keys && mountedAudio?.dataset.uiLocale === lang() ? mountedAudio : null;
     if (state.renderedKeys && state.renderedKeys !== keys && typeof stopAyahAudio === 'function') stopAyahAudio();
     state.renderedKeys = keys;
     const audio = audioControls(arr);

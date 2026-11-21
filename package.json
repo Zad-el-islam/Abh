@@ -1,7 +1,7 @@
 {
   "name": "zad-el-islam",
   "private": true,
-  "version": "2.2.1",
+  "version": "2.3.0",
   "description": "Zad El-Islam: portable static pages with editable modular sources",
   "scripts": {
     "test": "node tests/quran-integrity.cjs && node tests/regression.cjs && node tests/backend-contracts.cjs && node tests/scoped-colors.cjs && node tests/backend-security.cjs && node tests/owner-social-ui.cjs && node tests/rouh-gateway.cjs",
@@ -13,7 +13,9 @@
     "test:integrity": "node tests/quran-integrity.cjs",
     "test:backend:security": "node tests/backend-security.cjs",
     "test:owner-ui": "node tests/owner-social-ui.cjs",
-    "test:rouh": "node tests/rouh-gateway.cjs"
+    "test:rouh": "node tests/rouh-gateway.cjs",
+    "test:premium": "node tests/premium-ui.cjs",
+    "test:reader": "node tests/wird-reader.cjs"
   },
   "engines": {
     "node": ">=24"

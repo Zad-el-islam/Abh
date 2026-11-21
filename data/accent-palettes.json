@@ -1,26 +1,26 @@
 {
   "emerald": {
     "light": {
-      "--color-bg": "#f7f6f1",
-      "--color-surface": "#fffefa",
-      "--color-surface-alt": "#edefe8",
-      "--color-border": "#dce0d7",
-      "--color-brand": "#275b45",
-      "--color-brand-hover": "#194932",
-      "--color-accent": "#806630",
-      "--color-text": "#252d28",
-      "--color-muted": "#5d685f"
+      "--color-bg": "#f3f6f6",
+      "--color-surface": "#fcfdfc",
+      "--color-surface-alt": "#e6efed",
+      "--color-border": "#ccd8d5",
+      "--color-brand": "#23635f",
+      "--color-brand-hover": "#164c4b",
+      "--color-accent": "#76613b",
+      "--color-text": "#192f38",
+      "--color-muted": "#475e65"
     },
     "dark": {
-      "--color-bg": "#141d18",
-      "--color-surface": "#1c2720",
-      "--color-surface-alt": "#253329",
-      "--color-border": "#38483b",
-      "--color-brand": "#a5c7ac",
-      "--color-brand-hover": "#c1d8c5",
-      "--color-accent": "#d1b875",
-      "--color-text": "#eeefe8",
-      "--color-muted": "#afbbb0"
+      "--color-bg": "#131e27",
+      "--color-surface": "#1b2a33",
+      "--color-surface-alt": "#24363c",
+      "--color-border": "#42555c",
+      "--color-brand": "#a4d5cb",
+      "--color-brand-hover": "#c5e6dd",
+      "--color-accent": "#dfc58e",
+      "--color-text": "#f3f4ef",
+      "--color-muted": "#b5c8c9"
     }
   },
   "olive": {

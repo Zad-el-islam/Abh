@@ -55,3 +55,17 @@
   #rouhView .rouhPlayer:fullscreen {padding:8px;box-sizing:border-box;}
   #rouhView .rouhPlayer:fullscreen .rouhPlayerScreen {width:100%;}
 }
+
+/* A film shelf on entry; reserve the theatre only when the visitor picks a film. */
+#rouhView .rouhPlayer:has(.rouhPlayerEmpty){display:none}
+#rouhView .rouhPlayer:has(iframe){background:#192d3d;color:#f6f2e9;border:1px solid #40586b;border-radius:16px;padding:clamp(12px,2vw,22px)}
+#rouhView .rouhPlayerFallback a,#rouhView .rouhPlayerFallback p{color:#e7d6af}#rouhView .rouhPlayerScreen{border-radius:10px;overflow:hidden}
+#rouhView .rouhPlayer:has(iframe) .rouhPlayerScreen,#rouhView .rouhPlayer:has(iframe) iframe{min-height:0}
+#rouhView .page-heading{align-items:center}.rouhQuestion{font:400 clamp(1.55rem,2.3vw,2.12rem)/1.4 var(--display);margin:27px 0 12px}
+.rouhFilters{gap:6px}.rouhFilters button{border-radius:24px;padding:7px 13px;min-height:42px}
+.rouhCard{border-radius:16px;box-shadow:0 3px 12px #132c3810}.rouhCopy h3{font-size:clamp(1.04rem,1.5vw,1.24rem)}
+.rouhThumb{background:#253d4d}.rouhThumb:before{content:"";pointer-events:none;position:absolute;z-index:1;inset:0;background:linear-gradient(0deg,#14243444,transparent 38%)}
+.rouhDuration{z-index:2;border-radius:20px;inset-inline-end:11px;background:#162737}
+.rouhFeatured{align-items:center;background:var(--tint);border:1px solid var(--line)}.rouhFeatured .rouhCopy{padding:clamp(18px,3vw,35px)}.rouhFeatured .rouhCopy h3{font-size:clamp(1.22rem,2vw,1.68rem)}
+.rouhActions{gap:6px 10px}.rouhActions a{min-height:40px;display:inline-flex;align-items:center}.rouhActions button:focus-visible{outline-offset:-2px}
+@media(min-width:1010px){.rouhGrid{grid-template-columns:repeat(3,minmax(0,1fr))}}

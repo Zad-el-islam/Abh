@@ -1,24 +1,9 @@
 {
-  "version": "2.2.1",
-  "date": "2026-09-26",
-  "checksPassed": 137,
+  "version": "2.3.0",
+  "date": "2026-11-21",
+  "package": "Zad-El-Islam-PREMIUM-FINAL.zip",
+  "checksPassed": 185,
   "checksFailed": 0,
-  "scopedFullPageColors": "PASS",
-  "neutralLibraryBranding": "PASS",
-  "localization": {
-    "catalogKeys": 997,
-    "languages": [
-      "ar",
-      "en",
-      "fr",
-      "id",
-      "tr",
-      "ur",
-      "es"
-    ],
-    "translationValues": 6979,
-    "missingKeys": 0
-  },
   "suites": {
     "results": {
       "passed": 27,
@@ -45,7 +30,7 @@
       "failed": 0
     },
     "quran-integrity-results": {
-      "passed": 5,
+      "passed": 6,
       "failed": 0
     },
     "scoped-colors-results": {
@@ -61,199 +46,141 @@
       "failed": 0
     },
     "rouh-gateway-results": {
-      "passed": 14,
+      "passed": 19,
+      "failed": 0
+    },
+    "wird-reader-results": {
+      "passed": 32,
+      "failed": 0
+    },
+    "premium-ui-results": {
+      "passed": 10,
       "failed": 0
     }
   },
-  "immutablePDFs": {
-    "before": "PASS",
-    "after": "PASS",
-    "count": 5,
-    "hashes": {
-      "kitab_al_tawhid.pdf": "b7ef7ec69eeaba56ea558c4e2cbd8daa2fe539af45b366efaf2fb8c8a41c698d",
-      "thalathat_al_usul.pdf": "d0f64e50cb7b3e7605a33cfad2c8192507b408e8af58392577d34bbce4be6e6a",
-      "book.pdf": "d0f64e50cb7b3e7605a33cfad2c8192507b408e8af58392577d34bbce4be6e6a",
-      "al_aqidah_al_wasitiyyah.pdf": "01fd092e5a87619741c109688e3f8d9dc33a3aee76f426bac5d15b0ea8fb4764",
-      "quran.pdf": "073981fcd8550c7e1175c294a45981fdee9fc4f22bb6dd4927db24b9ae3f67ad"
-    }
-  },
-  "protectedReligiousStrings": 743,
-  "quran": {
-    "surahs": 114,
-    "ayahs": 6236,
-    "root": "5b58aa48fb07265a53cea6abd510d226345357dd556250e30f3ba87b8a076499"
-  },
-  "quranComComparison": "Not executed: one request returned HTTP 403; no retry. A/B/C counts unknown.",
-  "renderedBrowserQA": "Not executed: local project access denied by session browser policy; requested 390/1440 widths and emerald/navy/burgundy.",
-  "backend": {
-    "version": "2.1.2",
-    "date": "2026-09-25",
-    "project": "bzrhrvgddtnhctcdlgmy",
-    "rootCause": "Original project INACTIVE; restored same project. Additional authorization, upload validation and session revocation defects repaired after inspecting live schema.",
-    "status": "ACTIVE_HEALTHY",
-    "migrationsApplied": [
-      "20260925154442_repair_zad_backend_authorization.sql",
-      "20260925155115_zad_admin_user_search_pagination.sql",
-      "20260925160155_revoke_internal_trigger_rpc_access.sql"
-    ],
-    "deployedFunctions": {
-      "zad-talk-create-upload": 8,
-      "zad-talk-finalize-upload": 6,
-      "zad-talk-feed": 9,
-      "zad-talk-admin-list": 4,
-      "zad-talk-admin-review": 4,
-      "zad-admin-auth": 5,
-      "zad-admin-users": 6,
-      "zad-talk-social": 7,
-      "zad-talk-leaderboard": 4,
-      "zad-account-delete": 2,
-      "zad-access-check": 4
-    },
-    "liveTests": {
-      "passed": 31,
-      "failed": 0
-    },
-    "localTests": {
-      "passed": 113,
-      "failed": 0
-    },
-    "cleanup": {
-      "remainingQaUsers": 0,
-      "remainingQaAdmins": 0,
-      "originalAuthUsers": 7,
-      "originalStorageObjects": 5,
-      "concurrentOriginalAdminLoginAndBanPreserved": true
-    },
-    "limitations": [
-      "Local full deno check blocked by npm registry access; syntax parsing, deployment and live execution passed.",
-      "Rendered browser QA not run: browser access policy.",
-      "Existing signed playback URLs expire after 300 seconds; signed upload tickets remain valid until Storage expiry, but finalization revalidates the current user session.",
-      "Auth leaked-password protection remains disabled; not changed through available management tools."
-    ]
-  },
-  "localChecksPassed": 113,
-  "liveChecksPassed": 31,
-  "localTests": {
-    "passed": 137,
-    "failed": 0
-  },
-  "liveTests": {
-    "ownerSocial": {
-      "passed": 24,
-      "failed": 0,
-      "executedDate": "2026-09-25"
-    },
-    "previousBackendRepair": {
-      "passed": 31,
-      "failed": 0,
-      "executedDate": "2026-09-25"
-    }
-  },
-  "supabase": "Repaired live original project; Owner hierarchy migration applied and 12 functions deployed.",
-  "owner": {
-    "created": false,
-    "display_name": "أبو هريرة",
-    "username": "abu_huraira",
-    "pending": "Private email required; none invented."
-  },
-  "changes": [
-    "Rouh promoted to fourth main gateway",
-    "Two-column desktop/tablet and one-column mobile gateway layout",
-    "Rouh in main navigation and global search; library remains under Ilm",
-    "In-site lazy privacy-enhanced player with complete iframe teardown and fallback",
-    "Only Rouh UI translations updated; original video data preserved"
-  ],
-  "rouhPatch": {
-    "version": "2.2.1",
-    "generated": "2026-09-26T06:34:23.768341+00:00",
-    "fourthGateway": "PASS",
-    "responsiveCssContracts": {
-      "status": "PASS",
-      "widths": [
-        390,
-        768,
-        1440
-      ],
-      "columns": [
-        1,
-        2,
-        2
-      ]
-    },
-    "mainNavigation": "PASS",
-    "libraryUnderIlm": "PASS",
-    "builtInPlayerDomLifecycle": "PASS",
-    "curatedVideos": 10,
-    "videosWithSuccessfulDomEmbedLifecycle": 10,
-    "viewportVideoCases": 30,
-    "livePlaybackVerified": 0,
-    "livePlaybackStatus": "NOT_VERIFIED",
-    "ownerEmbeddingRestrictions": "UNDETERMINED",
-    "liveThumbnailLoading": "NOT_VERIFIED",
-    "renderedBrowserQa": "NOT_RUN: local project navigation blocked by browser policy",
-    "newRemoteScripts": 0,
-    "supabaseCallsOrChanges": 0,
-    "unchangedProtectedFiles": 72,
-    "unchangedPdfs": 5,
-    "canonicalFilesChanged": [
-      "assets/css/design-system.css",
-      "assets/css/rouh.css",
-      "assets/js/gateways.js",
-      "assets/js/i18n-catalog.js",
-      "assets/js/rouh.js",
-      "assets/js/settings.js",
-      "source-pages/index.html"
-    ],
-    "localTests": {
-      "passed": 137,
-      "failed": 0
-    },
-    "suites": {
-      "results": {
-        "passed": 27,
-        "failed": 0
+  "localization": {
+    "catalogKeys": 1000,
+    "languages": {
+      "ar": {
+        "keys": 1000,
+        "missing": 0
       },
-      "backend-results": {
-        "passed": 5,
-        "failed": 0
+      "en": {
+        "keys": 1000,
+        "missing": 0
       },
-      "static-results": {
-        "passed": 7,
-        "failed": 0
+      "fr": {
+        "keys": 1000,
+        "missing": 0
       },
-      "localization-results": {
-        "passed": 31,
-        "failed": 0
+      "id": {
+        "keys": 1000,
+        "missing": 0
       },
-      "media-localization-results": {
-        "passed": 7,
-        "failed": 0
+      "tr": {
+        "keys": 1000,
+        "missing": 0
       },
-      "palettes-paths-results": {
-        "passed": 16,
-        "failed": 0
+      "ur": {
+        "keys": 1000,
+        "missing": 0
       },
-      "quran-integrity-results": {
-        "passed": 5,
-        "failed": 0
-      },
-      "scoped-colors-results": {
-        "passed": 8,
-        "failed": 0
-      },
-      "backend-security-results": {
-        "passed": 7,
-        "failed": 0
-      },
-      "owner-social-ui-results": {
-        "passed": 10,
-        "failed": 0
-      },
-      "rouh-gateway-results": {
-        "passed": 14,
-        "failed": 0
+      "es": {
+        "keys": 1000,
+        "missing": 0
       }
     }
   },
-  "liveTestsNote": "Historical backend tests retained from 2.2.0; no Supabase work or live backend test was performed for this patch."
+  "quran": {
+    "surahs": 114,
+    "ayahs": 6236,
+    "uniqueVerseKeys": 6236,
+    "duplicates": 0,
+    "missing": 0,
+    "root": "5b58aa48fb07265a53cea6abd510d226345357dd556250e30f3ba87b8a076499"
+  },
+  "protectedReligiousStrings": 743,
+  "immutablePDFs": {
+    "al_aqidah_al_wasitiyyah.pdf": "01fd092e5a87619741c109688e3f8d9dc33a3aee76f426bac5d15b0ea8fb4764",
+    "book.pdf": "d0f64e50cb7b3e7605a33cfad2c8192507b408e8af58392577d34bbce4be6e6a",
+    "kitab_al_tawhid.pdf": "b7ef7ec69eeaba56ea558c4e2cbd8daa2fe539af45b366efaf2fb8c8a41c698d",
+    "quran.pdf": "073981fcd8550c7e1175c294a45981fdee9fc4f22bb6dd4927db24b9ae3f67ad",
+    "thalathat_al_usul.pdf": "d0f64e50cb7b3e7605a33cfad2c8192507b408e8af58392577d34bbce4be6e6a"
+  },
+  "renderedBrowserQA": {
+    "date": "2026-11-21",
+    "status": "passed",
+    "engine": "Chrome, real CSS viewport measurements in a same-origin frame",
+    "widths": [
+      360,
+      390,
+      430,
+      768,
+      1440
+    ],
+    "themes": [
+      "light",
+      "dark"
+    ],
+    "languages": [
+      "ar",
+      "en"
+    ],
+    "routes": [
+      "home",
+      "iman",
+      "ilm",
+      "library",
+      "rouh",
+      "heart",
+      "zad",
+      "hadith",
+      "wird",
+      "media"
+    ],
+    "layouts": 200,
+    "checks": 202,
+    "failed": 0,
+    "failures": [],
+    "extraChecks": [
+      "Ten curated entries in the live DOM",
+      "No uncaught application JavaScript errors during navigation"
+    ],
+    "indexSha256": "6711d94bc7a1d1d1ede034e0d66b1062de3acd4394f3c1f06367670c0904f002",
+    "testPage": "tests/premium-responsive.html",
+    "notes": [
+      "These are browser viewport tests, not tests on 5 physical devices or verification of external playback.",
+      "All seven locales were separately exercised by the DOM/localization suite."
+    ]
+  },
+  "supabase": {
+    "projectStatusAtReview": "ACTIVE_HEALTHY after resuming the existing project",
+    "liveReads": {
+      "auth-settings": {
+        "status": 200,
+        "contract": true
+      },
+      "public-feed": {
+        "status": 200,
+        "contract": true
+      }
+    },
+    "publicTablesWithRLS": 15,
+    "activeEdgeFunctions": 12,
+    "ownerAssignmentsObserved": 0,
+    "schemaChanges": false,
+    "functionChanges": false,
+    "userChanges": false,
+    "authenticatedLiveFlowsTestedThisRelease": false
+  },
+  "limitations": [
+    "No live signup, authenticated upload/moderation or admin action performed.",
+    "External recitation delivery and owner restrictions on each YouTube video were not verified end to end.",
+    "Online Quran.com corpus comparison is not part of this redesign; see data/quran-crosscheck.json for the previous result."
+  ],
+  "archivedResults": [
+    "tests/backend-live-results.json",
+    "tests/owner-live-results.json",
+    "data/rouh-patch-qa.json"
+  ]
 }

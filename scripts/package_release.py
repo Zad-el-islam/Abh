@@ -2,8 +2,9 @@
 from pathlib import Path
 import hashlib,json,zipfile,sys
 root=Path(__file__).resolve().parent.parent
-out=Path(sys.argv[1]).resolve() if len(sys.argv)>1 else root.parent/'output'/'Zad-El-Islam-FINAL.zip'
-reports=['results','backend-results','static-results','localization-results','media-localization-results','palettes-paths-results','quran-integrity-results','scoped-colors-results','backend-security-results','backend-live-results','owner-live-results','owner-social-ui-results','rouh-gateway-results']
+out=Path(sys.argv[1]).resolve() if len(sys.argv)>1 else root.parent/'output'/'Zad-El-Islam-PREMIUM-FINAL.zip'
+# Historical backend-live/owner-live reports are not results for this release.
+reports=['results','backend-results','static-results','localization-results','media-localization-results','palettes-paths-results','quran-integrity-results','scoped-colors-results','backend-security-results','owner-social-ui-results','rouh-gateway-results','wird-reader-results','premium-ui-results']
 counts={}
 for name in reports:
     r=json.loads((root/'tests'/f'{name}.json').read_text())
@@ -14,7 +15,7 @@ roots={'assets','source-pages','scripts','data','docs','tests','supabase'}
 loose={'.nojekyll','index.html','admin.html','reader.html','seerah.html','README.md','package.json','package-lock.json','book.pdf','thalathat_al_usul.pdf','kitab_al_tawhid.pdf','al_aqidah_al_wasitiyyah.pdf','quran.pdf'}
 def selected(p):
     rel=p.relative_to(root)
-    return p.is_file() and not p.is_symlink() and (rel.parts[0] in roots or rel.as_posix() in loose) and not any(part in {'node_modules','__pycache__','.git'} for part in rel.parts) and p.suffix not in {'.pyc','.log','.bak'}
+    return p.is_file() and not p.is_symlink() and (rel.parts[0] in roots or rel.as_posix() in loose) and not any(part in {'node_modules','__pycache__','.git','.temp'} for part in rel.parts) and p.suffix not in {'.pyc','.log','.bak'}
 files=sorted(p for p in root.rglob('*') if selected(p))
 manifest=root/'data'/'release-manifest.json'
 entries=[{'file':p.relative_to(root).as_posix(),'bytes':p.stat().st_size,'sha256':hashlib.sha256(p.read_bytes()).hexdigest()} for p in files if p!=manifest]
