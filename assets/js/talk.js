@@ -108,7 +108,7 @@
     return String(v ?? '').trim()
   }
 
-  function ztFormatCount(n) { return new Intl.NumberFormat(ZadI18n.locale, {notation:'compact',maximumFractionDigits:1}).format(Number(n)||0); }
+  function ztFormatCount(n) { return ZadI18n.number(n,{notation:'compact',maximumFractionDigits:1}); }
 
   function ztAvatarHTML(url, name = '') {
     const safe = Zad.mediaURL(url);
@@ -132,7 +132,7 @@
     return shell;
   }
 
-  let ztWheelBusy = false;
+  let ztRankRequest = null, ztRankReturn = null;
 
   function ztAttachDesktopWheel(shell) {
     /* Native page scrolling is intentionally retained. */ }
@@ -143,8 +143,9 @@
     sheet = document.createElement('section');
     sheet.id = 'zadTalkLeaderboardSheet';
     sheet.className = 'zadTalkLeaderboardSheet';
+    sheet.setAttribute('role','dialog'); sheet.setAttribute('aria-modal','true'); sheet.setAttribute('aria-labelledby','ztRankTitle');
     sheet.setAttribute('aria-hidden', 'true');
-    sheet.innerHTML = ("<div class=\"ztLeaderboardBackdrop\" data-zt-rank-close></div><div class=\"ztLeaderboardPanel\"><div class=\"ztLeaderboardHead\"><div><small>" + ZadI18n.html("talk.f2f2bed5a5") + "</small><strong>" + ZadI18n.html("talk.38bb230f93") + "</strong></div><button type=\"button\" data-zt-rank-close aria-label=\"" + ZadI18n.html("settings.ca90c297b0") + "\">✕</button></div><div class=\"ztLeaderboardNote\">" + ZadI18n.html("talk.e85632ffc2") + "</div><div class=\"ztLeaderboardList\" id=\"ztLeaderboardList\"><div class=\"ztLeaderboardState\">" + ZadI18n.html("talk.23072eab2c") + "</div></div><button type=\"button\" class=\"ztLeaderboardRefresh\" id=\"ztLeaderboardRefresh\">" + ZadI18n.html("talk.654b0d1dbe") + "</button></div>");
+    sheet.innerHTML = ("<div class=\"ztLeaderboardBackdrop\" data-zt-rank-close></div><div class=\"ztLeaderboardPanel\"><div class=\"ztLeaderboardHead\"><div><small>" + ZadI18n.html("talk.f2f2bed5a5") + "</small><strong id='ztRankTitle'>" + ZadI18n.html("talk.38bb230f93") + "</strong></div><button type=\"button\" data-zt-rank-close aria-label=\"" + ZadI18n.html("settings.ca90c297b0") + "\">✕</button></div><div class=\"ztLeaderboardNote\">" + ZadI18n.html("talk.e85632ffc2") + "</div><div class=\"ztLeaderboardList\" id=\"ztLeaderboardList\"><div class=\"ztLeaderboardState\">" + ZadI18n.html("talk.23072eab2c") + "</div></div><button type=\"button\" class=\"ztLeaderboardRefresh\" id=\"ztLeaderboardRefresh\">" + ZadI18n.html("talk.654b0d1dbe") + "</button></div>");
     document.body.appendChild(sheet);
     sheet.querySelectorAll('[data-zt-rank-close]').forEach(x => x.addEventListener('click', ztCloseLeaderboard));
     sheet.querySelector('#ztLeaderboardRefresh')?.addEventListener('click', () => ztLoadLeaderboard(true));
@@ -157,12 +158,15 @@
     s.classList.remove('open');
     s.setAttribute('aria-hidden', 'true');
     document.documentElement.classList.remove('ztLeaderboardOpen');
+    if (ztRankReturn?.isConnected) ztRankReturn.focus(); ztRankReturn = null;
   }
   async function ztOpenLeaderboard() {
     const s = ztEnsureLeaderboardSheet();
+    ztRankReturn = document.activeElement;
     s.classList.add('open');
     s.setAttribute('aria-hidden', 'false');
     document.documentElement.classList.add('ztLeaderboardOpen');
+    s.querySelector('button[data-zt-rank-close]')?.focus();
     await ztLoadLeaderboard(false);
   }
 
@@ -175,9 +179,9 @@
     if (!force && list.dataset.loaded === '1') return;
     list.innerHTML = ("<div class=\"ztLeaderboardState\">" + ZadI18n.html("talk.23072eab2c") + "</div>");
     try {
-      const d = await ztEdge('zad-talk-leaderboard', {
-        limit: 12
-      });
+      ztRankRequest ??= ztEdge('zad-talk-leaderboard', {limit:12}).finally(() => { ztRankRequest = null; });
+      const d = await ztRankRequest;
+      if (!list.isConnected) return;
       const users = Array.isArray(d.users) ? d.users : [];
       list.textContent = '';
       if (!users.length) {
@@ -193,11 +197,20 @@
         rank.textContent = ztRankMedal(i);
         const avatar = document.createElement('div');
         avatar.className = 'ztRankAvatar';
-        avatar.innerHTML = ztAvatarHTML(u.avatar_url, u.username || u.display_name || '');
+        const display = ztEscText(u.display_name), username = ztEscText(u.username);
+        avatar.innerHTML = ztAvatarHTML(u.avatar_url, display || username);
         const copy = document.createElement('div');
         copy.className = 'ztRankCopy';
         const name = document.createElement('strong');
-        name.textContent = '@' + (ztEscText(u.username || u.display_name) || ZadI18n.t("talk.85b3bbf3ce"));
+        name.dir = 'auto';
+        name.dataset.ugc = '';
+        name.textContent = display || (username ? '@' + username : ZadI18n.t('social.publisher'));
+        if (!display && !username) name.dataset.i18n = 'social.publisher';
+        if (display && username) {
+          const handle = document.createElement('bdi');
+          handle.className = 'ztRankHandle'; handle.dir = 'ltr'; handle.textContent = '@' + username;
+          name.append(document.createTextNode(' '), handle);
+        }
         const stats = document.createElement('small');
         stats.dataset.counts=JSON.stringify([u.like_count,u.comment_count,u.share_count,u.video_count]);
         stats.textContent = ZadI18n.t("talk.9ca4c06105", {v0:(ztFormatCount(u.like_count)),v1:(ztFormatCount(u.comment_count)),v2:(ztFormatCount(u.share_count)),v3:(ztFormatCount(u.video_count))});

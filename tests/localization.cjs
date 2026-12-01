@@ -49,7 +49,7 @@ function scan(w,locale,label,scope=w.document.body){
   await test(lang+': every Heart remedy, Adhkar tab, completion, counter and empty state',async()=>{
    w.ZadNavigate('heart-remedy');await tick();const moods=[...d.querySelectorAll('#heartMoodGrid button')].map(e=>e.id.replace('heartMood-',''));assert(moods.length>=8);
    for(const mood of moods){w.heartChooseMood(mood);for(let i=0;i<12;i++){scan(w,lang,'remedy-'+mood,d.querySelector('#heartRemedyResult'));w.heartAnotherRemedy(mood);}}
-   w.ZadNavigate('heart-azkar');await tick();const groups=[...d.querySelectorAll('#heartAzkarGroups button')].map(e=>e.getAttribute('onclick').match(/'([^']+)'/)[1]);assert.equal(groups.length,5);
+   w.ZadNavigate('heart-azkar');await tick();const groups=[...d.querySelectorAll('#heartAzkarGroups button')].map(e=>e.dataset.uiArg);assert.equal(groups.length,5);
    for(const group of groups){w.heartChooseAzkar(group);scan(w,lang,'azkar-'+group,d.querySelector('#heartPage-azkar'));const button=d.querySelector('.heartDhikrActions button');button.click();scan(w,lang,'azkar-count',d.querySelector('#heartPage-azkar'));}
    w.ZadNavigate('heart-tasbih');w.heartChooseTasbih('subhan');w.heartTasbihAdd();assert.equal(d.querySelector('#heartCounterButton').textContent,w.ZadI18n.number(1));w.heartTasbihUndo();assert.equal(d.querySelector('#heartCounterButton').textContent,w.ZadI18n.number(0));scan(w,lang,'tasbih',d.querySelector('#heartPage-tasbih'));
    w.ZadNavigate('heart-gharib');d.querySelector('#heartGharibSearch').value='__no_match__';w.heartRenderGharib();scan(w,lang,'empty',d.querySelector('#heartPage-gharib'));assert(d.querySelector('#heartWordGrid').textContent.trim());d.querySelector('#heartGharibSearch').value='';w.heartRenderGharib();

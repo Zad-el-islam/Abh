@@ -423,3 +423,6 @@ button.ztCreatorLine {background:transparent;border:0;color:var(--color-text);te
 .ztCommentsPanel,.ztLeaderboardPanel,.ztPublicProfile,.v21SubmitCard{border-radius:18px}.ztCommentsHead,.ztLeaderboardHead{padding:16px 20px;background:var(--tint)}.ztCommentBody{min-width:0;overflow-wrap:anywhere}.ztCommentComposer{border-block-start:1px solid var(--line);padding-block:12px}
 .zadTalkFeedState{background:var(--tint);border:1px dashed var(--line);border-radius:16px;padding:clamp(20px,4vw,45px);min-height:0}.zadTalkFeedState:empty{display:none}
 @media(max-width:540px){.zadTalkFeedShell{grid-template-columns:minmax(0,1fr)}.ztAction small{font-size:.74rem}.zadTalkWatchTop{padding:12px;flex-wrap:wrap}.zadTalkClip video{max-height:60svh}}
+.ztRankHandle{display:inline-block;color:var(--color-muted);font-size:.83em;font-weight:400}
+.ztRankCopy{min-inline-size:0}.ztRankCopy strong{overflow-wrap:anywhere}
+.zadTalkWatchTop{border-block-end:1px solid var(--line);padding-block-end:12px}

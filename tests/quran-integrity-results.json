@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-21T11:50:10.931Z",
+  "generated": "2026-12-01T08:58:13.228Z",
   "normalization": "Remove one leading U+FEFF per ayah; Unicode NFC; SHA-256 UTF-8 per ayah; SHA-256 of concatenated lowercase hex hashes in canonical order, no delimiter.",
   "expectedRoot": "5b58aa48fb07265a53cea6abd510d226345357dd556250e30f3ba87b8a076499",
   "integrity": {

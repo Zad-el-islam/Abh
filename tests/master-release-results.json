@@ -1,0 +1,26 @@
+{
+  "passed": 5,
+  "failed": 0,
+  "results": [
+    {
+      "name": "All four distinct routes are usable before scripts run",
+      "status": "passed"
+    },
+    {
+      "name": "Shared cards on all public pages have correct canonical URL and a real 1200×630 PNG; admin is noindex",
+      "status": "passed"
+    },
+    {
+      "name": "Production and portable policies reject inline event/JS and every portable navigation stays in its edition",
+      "status": "passed"
+    },
+    {
+      "name": "Leaderboard keeps names, handles, safe missing-field fallbacks and literal text",
+      "status": "passed"
+    },
+    {
+      "name": "Every two-hizb portion renders all 6236 ordered verse keys and every original codepoint once",
+      "status": "passed"
+    }
+  ]
+}

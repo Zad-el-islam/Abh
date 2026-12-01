@@ -767,3 +767,25 @@
 .document-viewport,.v21SeerahPlayer{background:#152b3d;border-radius:16px;overflow:hidden}.document-placeholder,.v21PlayerPlaceholder{color:#f5f1e9}.document-placeholder p,.v21PlayerPlaceholder small{color:#d0dee1}
 #seerahMain>.section-intro{margin-top:4px}#seerahMain .v21SeerahCard{border-block-start:3px solid var(--color-brand);padding:clamp(16px,3vw,30px)}
 @media(max-width:540px){.library-tools{padding:12px;align-items:stretch}.library-tools .category-field{flex:1 1 100%}.document-toolbar{padding:12px}.tabs,.heartTabs,.zadTabs,.hadithTopics{max-width:100%;gap:4px}.tabs button,.heartTabs button,.zadTabs button{padding-inline:10px}}
+
+/* Fixed layout hints for retained module controls. */
+[data-layout="s1"] {margin:14px 0 6px}
+[data-layout="s2"] {margin:14px 0 8px}
+[data-layout="s3"] {margin-top:12px}
+[data-layout="s4"] {margin:0}
+[data-layout="s5"] {margin-top:8px}
+[data-layout="s6"] {margin:4px 0 12px}
+[data-layout="s7"] {margin-top:13px}
+[data-layout="s8"] {justify-content:center;margin-top:13px}
+[data-layout="s9"] {font-family:Amiri,'Traditional Arabic',serif;font-size:23px;text-align:center}
+[data-layout="s10"] {font-size:20px;text-align:center}
+[data-layout="s11"] {text-align:center}
+[data-layout="s12"] {margin-top:5px}
+[data-layout="s13"] {margin-top:11px}
+[data-layout="s14"] {text-align:center;margin-top:5px}
+[data-layout="s15"] {color:var(--muted)}
+[data-layout="s16"] {padding:14px 4px}
+.zadNotice b+span,.hadithNotice strong+span{margin-inline-start:.12em}
+#zadWirdChoiceOne,#zadWirdChoiceTwo,.zadPointsRule>span{gap:.6em}
+#zadWirdChoiceOne strong,#zadWirdChoiceTwo strong,[data-number-prefix]{direction:ltr;unicode-bidi:isolate}
+#zadModule .zadDaily{border-inline-start:3px solid var(--color-brand)}

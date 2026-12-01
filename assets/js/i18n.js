@@ -35,7 +35,13 @@ window.ZadI18n = (() => {
     document.documentElement.dataset.v21Lang=code;
     apply();return true;
   }
-  const number=value=>new Intl.NumberFormat(locale,{maximumFractionDigits:2,useGrouping:false}).format(Number(value)||0);
+  const formats = new Map();
+  function number(value, options={}) {
+    const language=locale==='ar'?'ar-u-nu-arab':locale;
+    const key=language+':'+JSON.stringify(options);
+    if(!formats.has(key)) formats.set(key,new Intl.NumberFormat(language,{maximumFractionDigits:2,useGrouping:false,...options}));
+    return formats.get(key).format(Number(value)||0);
+  }
   setLocale(locale);
   document.addEventListener('DOMContentLoaded',()=>apply());
   document.addEventListener('zad:language',()=>{apply();document.querySelectorAll('.site-toast,.heartToast').forEach(el=>el.classList.remove('show'));});

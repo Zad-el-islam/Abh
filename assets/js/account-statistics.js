@@ -3,7 +3,7 @@
   const t = t => document.getElementById(t),
     e = t => {
       try {
-        return Number(t).toLocaleString(ZadI18n.locale)
+        return ZadI18n.number(t)
       } catch (e) {
         return String(t)
       }

@@ -107,23 +107,7 @@
     return '';
   }
 
-  const gateEmblems = {
-    iman: 'M7 53V35c0-9 8-15 18-22 10 7 18 13 18 22v18 M3 54h44 M15 52V36c0-6 4-11 10-16 6 5 10 10 10 16v16 M25 9V4',
-    ilm: 'M4 51h45 M6 17h8v31H6z M18 12h8v36h-8z M28 20l7-3 10 28-7 3z M9 22h2m10-4h2m-2 23h2',
-    media: 'M4 22h33v26H4z M11 22v-7h32v26h-6 M18 15V8h32v26h-7 M16 29l10 6-10 6z',
-    rouh: 'M5 45c9 2 16-7 24-5s13 0 21-4 M4 51c10 2 17-6 25-4s14 0 22-4 M33 29c-8 0-12-9-8-15-7 1-12 7-10 14s12 12 18 1z M42 14v7m-3.5-3.5h7'
-  };
-  function gatewayCard(cls, desc, tags, num) {
-    const title=esc(t(cls)), label=esc(t('enter'));
-    return `<article class="gateway-card ${cls}"><div class="gateway-card-top" aria-hidden="true"><span class="gateway-emblem"><svg class="icon" viewBox="0 0 56 60" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="${gateEmblems[cls]}"/></svg></span><span class="gateway-number">${num}</span></div><h2><a href="#${cls}">${title}</a></h2><p>${esc(ZadI18n.t(desc))}</p><div class="gateway-topics">${tags.map(k=>`<span>${esc(k.startsWith('rouh.')?ZadI18n.t(k):t(k))}</span>`).join('')}</div><a class="gateway-open" href="#${cls}" aria-label="${label} · ${title}">${label} ${Zad.icon('arrow')}</a></article>`;
-  }
-  function home() {
-    const l=k=>esc(ZadI18n.t(k));
-    return `<section class="riwaq-hero" aria-labelledby="riwaqTitle"><div class="riwaq-copy"><p class="riwaq-kicker">${l('gateways.da407e4ddd')}</p><h1 id="riwaqTitle"><span>${l('premium.head.first')}</span> <span>${l('premium.head.second')}</span></h1><p class="riwaq-blurb">${l('premium.home.description')}</p><div class="riwaq-actions"><a class="button" href="#wird">${Zad.icon('book')}${l('gateways.74c572e45c')}</a><a class="button riwaq-secondary" href="#library">${Zad.icon('library')}${esc(t('library'))}</a></div></div><div class="riwaq-art" aria-hidden="true"></div></section>
-    <div class="section-label"><h2>${l('gateways.cc21748c95')}</h2><span>${l('gateways.1ef1f01c0b')}</span></div>
-    <div class="gateway-grid">${gatewayCard('iman','gateways.51eb3a24d8',['daily','warrior','heart'],'01')}${gatewayCard('ilm','gateways.d9f68f6e58',['hadith','library','seerah'],'02')}${gatewayCard('media','gateways.cd4d0d768f',['watch','publish'],'03')}${gatewayCard('rouh','rouh.description',['rouh.heart','rouh.worship','rouh.resolve'],'04')}</div>
-    <div class="quiet-links"><a href="#wird-quranAudio">${Zad.icon('book')}${l('quran-reader.cbaea4a168')}</a><a href="#heart-tasbih">${Zad.icon('heart')}${l('quran-reader.ff27a05115')}</a></div>`;
-  }
+  const home = () => ZadHome.render();
 
   function header(no, key, icon) {
     const parent = ['library', 'aqidah', 'seerah', 'tafsir', 'more'].includes(key) ? 'ilm' : 'home';
@@ -190,8 +174,106 @@
  </div>`;
   }
 
+  // Tafsir reader. Texts are the publisher's texts (quranenc.com data, copied per surah to data/tafsir/<book>/NNN.json) and are never edited.
+  // Each surah file is fetched only when that surah is opened.
+  const TAFSIR_BOOKS = {
+    muyassar: {title: 'التفسير الميسر', credit: 'مجمع الملك فهد لطباعة المصحف الشريف (نص quranenc.com)'},
+    mukhtasar: {title: 'المختصر في تفسير القرآن الكريم', credit: 'مركز تفسير للدراسات القرآنية (نص quranenc.com)'}
+  };
+  const tafsirState = {book: '', surah: 1};
+  const tafsirCache = new Map();
+  function tafsirQuranData() {
+    try {
+      if (typeof quran !== 'undefined' && quran && Array.isArray(quran.surahs)) return quran;
+    } catch (_) {}
+    try {
+      const cached = JSON.parse(Zad.storage.getItem('quran_uthmani_cache_v2') || 'null');
+      if (cached && Array.isArray(cached.surahs) && cached.surahs.length === 114) return cached;
+    } catch (_) {}
+    return null;
+  }
+  async function loadTafsirSurah(book, surah) {
+    const key = book + ':' + surah;
+    if (tafsirCache.has(key)) return tafsirCache.get(key);
+    const response = await fetch(`data/tafsir/${book}/${String(surah).padStart(3, '0')}.json`, {cache: 'force-cache'});
+    if (!response.ok) throw new Error('HTTP ' + response.status);
+    const list = await response.json();
+    if (!Array.isArray(list) || !list.length || list.some(x => typeof x !== 'string')) throw new Error('bad data');
+    tafsirCache.set(key, list);
+    return list;
+  }
+  async function fillTafsirReader() {
+    const box = document.getElementById('v21TafsirBody');
+    if (!box || !tafsirState.book) return;
+    const {book, surah} = tafsirState;
+    box.textContent = 'جارٍ التحميل…';
+    try {
+      const list = await loadTafsirSurah(book, surah);
+      if (tafsirState.book !== book || tafsirState.surah !== surah) return;
+      let q = tafsirQuranData();
+      if (!q) {
+        // The app's own Quran text (same source and cache key as the reader). Without it the tafsir still shows, without the verse above it.
+        try {
+          const r = await Zad.fetch('https://api.alquran.cloud/v1/quran/quran-uthmani', {cache: 'force-cache'});
+          const payload = r.ok ? await r.json() : null, d = payload && payload.data;
+          if (d && Array.isArray(d.surahs) && d.surahs.length === 114 && d.surahs.reduce((n, x) => n + (x.ayahs || []).length, 0) === 6236) {
+            q = d;
+            try { Zad.storage.setItem('quran_uthmani_cache_v2', JSON.stringify(d)); } catch (_) {}
+          }
+        } catch (_) {}
+        if (tafsirState.book !== book || tafsirState.surah !== surah) return;
+      }
+      const pick = document.getElementById('v21TafsirSurah');
+      if (pick && q) [...pick.options].forEach((o, i) => { o.textContent = (i + 1) + '. ' + (q.surahs[i]?.name || 'سورة ' + (i + 1)); });
+      const ayahs = q?.surahs?.[surah - 1]?.ayahs || [];
+      const frag = document.createDocumentFragment();
+      list.forEach((text, i) => {
+        const item = document.createElement('article');
+        item.className = 'v21TafsirAyah';
+        const head = document.createElement('div');
+        head.className = 'v21TafsirAyahHead';
+        const no = document.createElement('span');
+        no.className = 'v21TafsirAyahNo';
+        no.textContent = String(i + 1);
+        head.append(no);
+        const quranText = ayahs.length === list.length ? ayahs[i]?.text : '';
+        if (quranText) {
+          const qt = document.createElement('div');
+          qt.className = 'v21TafsirQuranText';
+          qt.lang = 'ar';
+          qt.textContent = quranText;
+          head.append(qt);
+        }
+        const body = document.createElement('p');
+        body.className = 'v21TafsirText';
+        body.lang = 'ar';
+        body.dir = 'rtl';
+        body.textContent = text;
+        item.append(head, body);
+        frag.append(item);
+      });
+      box.replaceChildren(frag);
+      box.dataset.loaded = book + ':' + surah + ':' + list.length;
+    } catch (_) {
+      if (tafsirState.book === book && tafsirState.surah === surah) box.textContent = 'تعذر تحميل ملف هذه السورة. جرّب مرة أخرى.';
+    }
+  }
+  function tafsirReaderView() {
+    const info = TAFSIR_BOOKS[tafsirState.book], q = tafsirQuranData();
+    const options = Array.from({length: 114}, (_, i) => `<option value="${i + 1}"${i + 1 === tafsirState.surah ? ' selected' : ''}>${i + 1}. ${Zad.escape(q?.surahs?.[i]?.name || 'سورة ' + (i + 1))}</option>`).join('');
+    return `${header('2 / Tafsir','tafsir','📖')}
+ <section class="v21TafsirReader" dir="rtl" lang="ar">
+   <div class="v21TafsirReaderBar">
+     <button type="button" class="secondary" data-taf-back>← كتب التفسير</button>
+     <h2>${Zad.escape(info.title)}</h2>
+     <label>السورة <select id="v21TafsirSurah" data-taf-surah>${options}</select></label>
+   </div>
+   <p class="v21TafsirCredit">${Zad.escape(info.credit)}. نص التفسير كما هو دون تعديل، ويُحمَّل ملف السورة المختارة فقط.</p>
+   <div id="v21TafsirBody" aria-live="polite"></div>
+ </section>`;
+  }
   function tafsir() {
-    const ar = lang === 'ar';
+    if (tafsirState.book) return tafsirReaderView();
     return `${header('2 / Tafsir','tafsir','📖')}
  <div class="v21SectionIntro">${ZadI18n.t("gateways.5ad5f8154f")}</div>
  <div class="v21TopicGrid v21TafsirBooks">
@@ -199,13 +281,13 @@
      <div class="glyph">📙</div>
      <h3>${ZadI18n.t("gateways.3c3ac0d11f")}</h3>
      <p>${ZadI18n.t("gateways.c65adcc616")}</p>
-     <span class="v21TafsirPdfBtn v21TafsirComingSoon" aria-disabled="true">${ZadI18n.t("gateways.ce2e71c3a1")}</span>
+     <button type="button" class="v21TafsirPdfBtn v21TafsirReadNow" data-taf-open="muyassar">${ZadI18n.t("gateways.zadReadNow")}</button>
    </article>
    <article class="v21TopicCard v21TafsirBookCard">
      <div class="glyph">📕</div>
      <h3>${ZadI18n.t("gateways.47b4e963f6")}</h3>
      <p>${ZadI18n.t("gateways.e36909e78b")}</p>
-     <span class="v21TafsirPdfBtn v21TafsirComingSoon" aria-disabled="true">${ZadI18n.t("gateways.ce2e71c3a1")}</span>
+     <button type="button" class="v21TafsirPdfBtn v21TafsirReadNow" data-taf-open="mukhtasar">${ZadI18n.t("gateways.zadReadNow")}</button>
    </article>
  </div>`;
   }
@@ -244,7 +326,12 @@
     root.style.display = 'block';
     document.querySelectorAll('#wirdModule,#zadModule,#heartModule,#hadithModule').forEach(e => e.classList.add('hidden'));
     document.querySelector('nav.tabs')?.classList.add('hidden');
-    shell.innerHTML = views[currentView]();
+    if (shell.dataset.initial === 'ar' && currentView === 'home' && lang === 'ar' && shell.firstElementChild) {
+      delete shell.dataset.initial;
+    } else {
+      delete shell.dataset.initial;
+      shell.innerHTML = views[currentView]();
+    }
     applyLanguage(false);
     Zad.setRouteHash(currentView);
     document.dispatchEvent(new CustomEvent('zad:route', {
@@ -382,8 +469,12 @@
       }
       return
     }
+    const tb = e.target.closest('[data-taf-open]');
+    if (tb) { tafsirState.book = tb.dataset.tafOpen; tafsirState.surah = 1; render('tafsir'); fillTafsirReader(); return }
+    if (e.target.closest('[data-taf-back]')) { tafsirState.book = ''; render('tafsir'); return }
     const v = e.target.closest('[data-v21-view]');
     if (v) {
+      if (v.dataset.v21View === 'tafsir') tafsirState.book = '';
       render(v.dataset.v21View);
       return
     }
@@ -404,6 +495,9 @@
       return
     }
 
+  });
+  shell.addEventListener('change', e => {
+    if (e.target.matches('[data-taf-surah]')) { tafsirState.surah = Number(e.target.value) || 1; fillTafsirReader() }
   });
   shell.addEventListener('keydown', e => {
     if ((e.key === 'Enter' || e.key === ' ') && e.target.matches('[data-v21-view]')) {

@@ -98,6 +98,11 @@ class PortablePage(HTMLParser):
     def tag(self, name, attrs, self_closed=False):
         attrs = list(attrs)
         values = dict(attrs)
+        if name == 'meta' and (values.get('name')=='robots'):
+            return
+        if name == 'head':
+            self.output.append('<head>')
+            return
         if name == 'html':
             attrs.append(('data-portable-build', '1'))
         if name == 'meta' and values.get('http-equiv', '').lower() == 'content-security-policy':
@@ -113,12 +118,13 @@ class PortablePage(HTMLParser):
         if name == 'script' and values.get('src'):
             if re.match(r'^[a-z]+:', values['src'], re.I):
                 raise ValueError('Remote scripts must be reviewed separately')
-            self.scripts.append((values['src'], self.catalog if values['src'] == 'assets/js/i18n-catalog.js' else inline_js(values['src'])))
+            self.scripts.append((values['src'], self.catalog if values['src'] == 'assets/js/i18n-catalog.js' else portable_targets(inline_js(values['src']))))
             self.in_external_script = True
             return
         for i, (key, value) in enumerate(attrs):
             if key in ('src', 'href') and value and value.startswith('assets/icons/'):
                 attrs[i] = (key, data_url(ROOT / value))
+        attrs = [(k, portable_targets(v) if k in ('href','src') and v and not re.match(r'^(?:[a-z]+:|//|#)',v) else v) for k,v in attrs]
         rendered = ''.join(' ' + key + ('' if value is None else '="' + html.escape(value, quote=True) + '"') for key, value in attrs)
         self.output.append('<' + name + rendered + ('/>' if self_closed else '>'))
 
@@ -167,22 +173,69 @@ class PortablePage(HTMLParser):
                 directives[parts[0]] = parts[1:]
         for name, texts in [('script-src', [s for _, s in self.scripts]), ('style-src', self.styles)]:
             policy = directives.setdefault(name, ["'self'"])
-            # Preserve the homepage's legacy event-handler policy. Strict pages use exact hashes.
-            if "'unsafe-inline'" not in policy:
-                policy.extend(fingerprint(text) for text in texts)
+            if any(x in policy for x in ("'unsafe-inline'", "'unsafe-eval'")):
+                raise ValueError(f'Unsafe source policy: {name}')
+            policy.extend(fingerprint(text) for text in texts)
         font_policy = directives.setdefault('font-src', ["'self'"])
         if 'data:' not in font_policy:
             font_policy.append('data:')
         policy = '; '.join(name + (' ' + ' '.join(values) if values else '') for name, values in directives.items())
         meta = '<meta http-equiv="Content-Security-Policy" content="' + html.escape(policy, quote=True) + '">'
-        document = ''.join(self.output).replace('<!-- PORTABLE_CSP -->', meta)
+        document = ''.join(self.output).replace('<!-- PORTABLE_CSP -->', meta).replace('</head>','<meta name="robots" content="noindex,nofollow"></head>')
         return document
 
 
+
+def portable_targets(text):
+    # Prefix only literal relative documents, leaving the public canonical URL,
+    # PDFs, assets and fragment routes alone. All editions share the same PDFs.
+    return re.sub(r'(?<![\w/.-])(index|admin|reader|seerah)\.html\b',r'portable-\1.html',text)
+
+def save_bundle(group, contents, suffix):
+    digest=hashlib.sha256(contents.encode()).hexdigest()[:16]
+    return_file=Path('assets/pages')/f'{group}.{digest}.{suffix}'
+    output=ROOT/return_file
+    output.parent.mkdir(parents=True,exist_ok=True)
+    output.write_text(contents,encoding='utf-8')
+    integrity='sha384-'+base64.b64encode(hashlib.sha384(contents.encode()).digest()).decode()
+    return return_file.as_posix(),integrity
+
+def hosted(template, name):
+    # Keep vendor, the shared stylesheet and cross-page foundations cacheable.
+    js_re=re.compile(r'<script\b[^>]*\bsrc="([^"]+)"[^>]*>\s*</script>', re.I)
+    css_re=re.compile(r'<link\b(?=[^>]*\brel="stylesheet")(?=[^>]*\bhref="([^"]+)")[^>]*>',re.I)
+    labels={'foundation.js':'core','i18n-catalog.js':'locale','i18n.js':'ui','appearance.js':'ui','supabase-2.110.8.js':'vendor'}
+    def rewrite(pattern,page,kind):
+        found=list(pattern.finditer(page))
+        if not found:return page
+        groups=[]
+        for match in found:
+            src=match.group(1);file=Path(src).name
+            group=(('design' if file=='design-system.css' else name[:-5]+'-styles') if kind=='css' else labels.get(file,name[:-5]+'-app'))
+            if not groups or groups[-1][0]!=group:groups.append((group,[]))
+            groups[-1][1].append(src)
+        tags=[]
+        for group,sources in groups:
+            pieces=[]
+            for source in sources:
+                content=portable_catalog(template,name) if source=='assets/js/i18n-catalog.js' else (ROOT/source).read_text(encoding='utf-8')
+                if kind=='css' and Path(source).parent!=Path('assets/css'):raise ValueError('Unexpected CSS asset base')
+                pieces.append(content)
+            content=('\n;\n' if kind=='js' else '\n').join(pieces)
+            f,h=save_bundle(group,content,kind)
+            tag=f'<script defer src="{f}" integrity="{h}"></script>' if kind=='js' else f'<link rel="stylesheet" href="{f}" integrity="{h}">'
+            tags.append(tag)
+        k=iter(['\n'.join(tags)]+['']*(len(found)-1));return pattern.sub(lambda _:next(k),page)
+    return rewrite(js_re, rewrite(css_re,template,'css'),'js')
+
 if __name__ == '__main__':
-    subprocess.run(['node', str(ROOT / 'tests/quran-integrity.cjs')], cwd=ROOT, check=True)
+    subprocess.run(['node',str(ROOT/'tests/quran-integrity.cjs')],cwd=ROOT,check=True)
+    home=subprocess.check_output(['node',str(ROOT/'scripts/home-markup.cjs')],cwd=ROOT,text=True)
+    for stale in (ROOT/'assets/pages').glob('*.*.*'):
+        if re.fullmatch(r'[a-z-]+\.[0-9a-f]{16}\.(?:js|css)',stale.name):stale.unlink()
     for name in PAGES:
-        page = PortablePage((ROOT / 'source-pages' / name).read_text(encoding='utf-8'), name)
-        output = ROOT / name
-        output.write_text(page.render(), encoding='utf-8')
-        print(f'{name}: {len(page.styles)} styles, {len(page.scripts)} scripts, {output.stat().st_size:,} bytes')
+        text=(ROOT/'source-pages'/name).read_text(encoding='utf-8').replace('<!-- ZAD_HOME -->',home)
+        (ROOT/name).write_text(hosted(text,name),encoding='utf-8')
+        standalone=PortablePage(text,name).render()
+        (ROOT/('portable-'+name)).write_text(standalone,encoding='utf-8')
+        print(name, (ROOT/name).stat().st_size,'bytes; portable',len(standalone.encode()),'bytes')

@@ -1,0 +1,74 @@
+/* Fixed UI commands for the legacy controls. Only code named here can run;
+   user-visible strings and DOM attributes are never evaluated as JavaScript. */
+(() => {
+  'use strict';
+  function dispatch(event) {
+    const key = 'data-ui-' + event.type;
+    const el = event.target.closest?.('[' + key + ']');
+    if (!el || el.disabled || ('uiSelf' in el.dataset && event.target !== el)) return;
+    if (event.type === 'submit') event.preventDefault();
+    const arg = el.dataset.uiArg;
+    switch (el.getAttribute(key)) {
+      case 'changeAyahReciter': return window.changeAyahReciter?.(el.value);
+      case 'changeDailyAmount': return window.changeDailyAmount?.(el.value);
+      case 'changeFullSurahReciter': return window.changeFullSurahReciter?.(el.value);
+      case 'changePortion': return window.changePortion?.(Number(arg));
+      case 'clearProgress': return window.clearProgress?.();
+      case 'clearQuranCache': return window.clearQuranCache?.();
+      case 'closeZadHelp': return window.closeZadHelp?.();
+      case 'hadithClearSearch': return window.hadithClearSearch?.();
+      case 'hadithCopy': return window.hadithCopy?.(arg);
+      case 'hadithQuickSearch': return window.hadithQuickSearch?.(arg);
+      case 'hadithRenderOffline': return window.hadithRenderOffline?.();
+      case 'hadithSearchOfficial': return window.hadithSearchOfficial?.();
+      case 'hadithVerify': return window.hadithVerify?.(arg);
+      case 'heartAnotherRemedy': return window.heartAnotherRemedy?.(arg);
+      case 'heartChooseAzkar': return window.heartChooseAzkar?.(arg);
+      case 'heartChooseMood': return window.heartChooseMood?.(arg);
+      case 'heartChooseTasbih': return window.heartChooseTasbih?.(arg);
+      case 'heartCompleteDaily': return window.heartCompleteDaily?.();
+      case 'heartCopyDaily': return window.heartCopyDaily?.();
+      case 'heartCopyDhikr': return window.heartCopyDhikr?.(arg);
+      case 'heartCopyRemedy': return window.heartCopyRemedy?.(arg);
+      case 'heartDhikrAdd': return window.heartDhikrAdd?.(arg);
+      case 'heartRenderGharib': return window.heartRenderGharib?.();
+      case 'heartShowPage': return window.heartShowPage?.(arg);
+      case 'heartTasbihAdd': return window.heartTasbihAdd?.();
+      case 'heartTasbihResetSession': return window.heartTasbihResetSession?.();
+      case 'heartTasbihUndo': return window.heartTasbihUndo?.();
+      case 'playAyahAudio': return window.playAyahAudio?.(Number(arg), Number(el.dataset.uiExtra));
+      case 'playFullSurah': return window.playFullSurah?.(Number(arg));
+      case 'resetTodayStart': return window.resetTodayStart?.();
+      case 'saveSettings': return window.saveSettings?.();
+      case 'searchQuran': return window.searchQuran?.();
+      case 'showPage': return window.showPage?.(arg);
+      case 'switchMainApp': return window.switchMainApp?.(arg);
+      case 'toggleTafsir': return window.toggleTafsir?.(Number(arg), Number(el.dataset.uiExtra));
+      case 'zaFilterLibrary': return window.zaFilterLibrary?.();
+      case 'zadAuthSignIn': return window.zadAuthSignIn?.();
+      case 'zadAuthSignOut': return window.zadAuthSignOut?.();
+      case 'zadAuthSignUp': return window.zadAuthSignUp?.();
+      case 'zadChangePassword': return window.zadChangePassword?.(arg === 'true');
+      case 'zadChangeUsername': return window.zadChangeUsername?.(arg === 'true');
+      case 'zadClaimAzkarPoints': return window.zadClaimAzkarPoints?.(arg, el);
+      case 'zadCloseAuth': return window.zadCloseAuth?.();
+      case 'zadCloseLeaderboard': return window.zadCloseLeaderboard?.();
+      case 'zadCloseMyPanelPage': return window.zadCloseMyPanelPage?.();
+      case 'zadClosePointsPanel': return window.zadClosePointsPanel?.();
+      case 'zadCloseStats': return window.zadCloseStats?.();
+      case 'zadCompleteWirdForPoints': return window.zadCompleteWirdForPoints?.(Number(arg));
+      case 'zadCopyMessage': return window.zadCopyMessage?.(arg);
+      case 'zadGoPage': return window.zadGoPage?.(Number(arg));
+      case 'zadMyPanelGoBack': return window.zadMyPanelGoBack?.();
+      case 'zadMyPanelShow': return window.zadMyPanelShow?.(arg);
+      case 'zadOpenPanelAccountSettings': return window.zadOpenPanelAccountSettings?.();
+      case 'zadPanelSignIn': return window.zadPanelSignIn?.();
+      case 'zadPanelSignOut': return window.zadPanelSignOut?.();
+      case 'zadPanelSignUp': return window.zadPanelSignUp?.();
+      case 'zadShowAuthScreen': return window.zadShowAuthScreen?.(arg, el.dataset.uiExtra === 'true');
+      case 'zadToggleFavorite': return window.zadToggleFavorite?.(arg);
+      case 'zadTogglePointsPanel': return window.zadTogglePointsPanel?.(event);
+    }
+  }
+  for (const type of ['click','input','change','submit']) document.addEventListener(type, dispatch);
+})();

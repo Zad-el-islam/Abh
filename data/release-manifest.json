@@ -6,13 +6,13 @@
   },
   {
     "file": "README.md",
-    "bytes": 11783,
-    "sha256": "6be549312fda6b078c7bedd45763a177157f08a97e6e932e623979db4eb121b9"
+    "bytes": 1788,
+    "sha256": "bd5229bee4db0e95f3c577a203046da502ba909ced1b0fcf62e2ac7671e5d0fb"
   },
   {
     "file": "admin.html",
-    "bytes": 703419,
-    "sha256": "6b4b892de35d45da8028789160338ba156ec4fa00e4b3754973f84a555b07d05"
+    "bytes": 7040,
+    "sha256": "d1d02f8b37da220055c8bde796de943c6d51fb2ce2d503a37de473cf495879dc"
   },
   {
     "file": "al_aqidah_al_wasitiyyah.pdf",
@@ -31,28 +31,33 @@
   },
   {
     "file": "assets/css/design-system.css",
-    "bytes": 39310,
-    "sha256": "15c50d0ffc207783144188b4fd0da07037c122d944622d96ac8f0232b8337fca"
+    "bytes": 44068,
+    "sha256": "0921032bc8cf44e73786cff39f1b05afd3e1cb69745a3a0b6dcc3237b422f3d8"
   },
   {
     "file": "assets/css/modules.css",
-    "bytes": 17015,
-    "sha256": "45d2b4614b4542bac76d1082b14fa5588e9bf4e36193f727d5029d364fbde725"
+    "bytes": 18107,
+    "sha256": "dec91a86e35bd05b34b40e13766064fc150ee4ab8314d3a5c39d1585e942c867"
   },
   {
     "file": "assets/css/reader.css",
-    "bytes": 18345,
-    "sha256": "0bbdea74b624b0f43318d9583dc855a96ce32c928f476339c8020f63220545b1"
+    "bytes": 18559,
+    "sha256": "761deecf139749f46c5924cf5fc14ae7426b71e26bff861d6a321567a64ee43f"
   },
   {
     "file": "assets/css/rouh.css",
-    "bytes": 5598,
-    "sha256": "8cf04fc63107f45e10467d97cb54de5ed51ffb4c02524437619106cd0cc97759"
+    "bytes": 12704,
+    "sha256": "66438ca56eb9b899ca0ca9f01b7ba6349d5839e8184d68913decf6dd58172e04"
   },
   {
     "file": "assets/css/talk.css",
-    "bytes": 13247,
-    "sha256": "c4f7ed65845a8d0b5bb2ba99e534b64338f1967d312182a64e9fd18087744618"
+    "bytes": 13493,
+    "sha256": "5f5a44f867f2fa3b1a9ed9e407fc8b8835f26ae2ef9f6cf1d6e2d1246817ae47"
+  },
+  {
+    "file": "assets/fonts/UthmanicHafs1Ver18.woff2",
+    "bytes": 87760,
+    "sha256": "8c00e7a7d5f773bcfb1642fdcfba505dbd81975fef39f14718827a32d075020c"
   },
   {
     "file": "assets/fonts/amiri-arabic-400-normal.woff2",
@@ -68,6 +73,11 @@
     "file": "assets/fonts/noto-sans-arabic-latin-wght-normal.woff2",
     "bytes": 31416,
     "sha256": "fed070abc960c5f214fcb02b7b178cdab751ef7facd79a899f571bc21d38b8f8"
+  },
+  {
+    "file": "assets/icons/courtyard.svg",
+    "bytes": 4032,
+    "sha256": "95f7501245afd42013fddc975d66f71a8fff53322f3fd2e5b37ba276e26a77c3"
   },
   {
     "file": "assets/icons/crescent.svg",
@@ -91,8 +101,8 @@
   },
   {
     "file": "assets/js/account-panel.js",
-    "bytes": 7191,
-    "sha256": "bccccc35e6443ac52a89bd362c6d76c2e0babcf601a4bd46915178ecebe1ae73"
+    "bytes": 7168,
+    "sha256": "fd395e7b68dd2868d3f4411e07ec81fb618aa6cf06df18c0a06756a13eabaeba"
   },
   {
     "file": "assets/js/account-security.js",
@@ -101,13 +111,13 @@
   },
   {
     "file": "assets/js/account-statistics.js",
-    "bytes": 2612,
-    "sha256": "baeaa88df189e1c6d38199f6d21c2a2a5127fa129cdd44ffde19919cbb616b3c"
+    "bytes": 2589,
+    "sha256": "39a734d3137c1f9cf43342cdb5d21b2ab51f59d23a71c97827efb9243e2220db"
   },
   {
     "file": "assets/js/account-sync.js",
-    "bytes": 18255,
-    "sha256": "74ea2eb45b5733ce4ce88644fa714be2b4ea5e31fa771d463edcc82773e5e06f"
+    "bytes": 18232,
+    "sha256": "e131238b62c5431c7861c12cd35abdc72cddeba5cc4c3d927368691feedb0a8e"
   },
   {
     "file": "assets/js/account.js",
@@ -131,8 +141,8 @@
   },
   {
     "file": "assets/js/documents.js",
-    "bytes": 3801,
-    "sha256": "d0f51f2fa98987ffaf0f53af55155b99385b5cb6e85882ebbd24bf9fd8db3ca6"
+    "bytes": 3779,
+    "sha256": "44b3d7b68018c23949cde33308ae337f64dfdc1085d6c313e686d2a96d44d426"
   },
   {
     "file": "assets/js/foundation.js",
@@ -141,28 +151,33 @@
   },
   {
     "file": "assets/js/gateways.js",
-    "bytes": 37707,
-    "sha256": "6da8a5c122d51be13d87b8c6f33ae612e5a2834d70a49265545cf765d9d13e9c"
+    "bytes": 41186,
+    "sha256": "531657bddfd3e14631b0681f5f3d97ab1059aef128e18b0813340b796f9a66c2"
   },
   {
     "file": "assets/js/heart-hadith.js",
-    "bytes": 64896,
-    "sha256": "14a0514524a0c62ba8c2e3c85f208e4c6558dcc028f82f3a6773b975c0caaa39"
+    "bytes": 64953,
+    "sha256": "15c13c519c0322fb7f0a3c360b064f0585b4c43cacf515e245105e308aa6aae2"
   },
   {
     "file": "assets/js/heart-remedies.js",
-    "bytes": 49080,
-    "sha256": "b07e0af53a121f9c182dcd96ea44258f76274cad8e177ffd188ec7e03378bd7d"
+    "bytes": 49090,
+    "sha256": "7d9cfece550af54cfc892182f1cd432993c8aefd23d757a55bd3d415253187c3"
+  },
+  {
+    "file": "assets/js/home.js",
+    "bytes": 3453,
+    "sha256": "7c0f22124fd7677dd4f1b7cafd39d19da8a41f95236d14d8f8053185818735fa"
   },
   {
     "file": "assets/js/i18n-catalog.js",
-    "bytes": 435041,
-    "sha256": "b611b8a9fb64b5d5c6deee8b50f59ab0c151b8141ee80e8c536d59caf348eeb2"
+    "bytes": 435587,
+    "sha256": "a7ab02e3385fc649a79582fb9a3d81df1068fc24ac4fd9a8f66472fc50c0f3db"
   },
   {
     "file": "assets/js/i18n.js",
-    "bytes": 3142,
-    "sha256": "912b7d4eb0185f2baec442a9e0517c0060c52a51784c3671cadf02cc1870173d"
+    "bytes": 3385,
+    "sha256": "a3b845c7ef6ec99cefe9796c1fbe811a9e42834f45a8f2463420db5df22e7c51"
   },
   {
     "file": "assets/js/navigation.js",
@@ -176,18 +191,18 @@
   },
   {
     "file": "assets/js/progress-display.js",
-    "bytes": 7477,
-    "sha256": "bb1b43466aaef62200f4f27705f42d4ff2fc1df7b207eade9962483fc6b2b989"
+    "bytes": 7454,
+    "sha256": "e0ba692e07c9f00a463ade25cb91c85e0ac2e8d2cfc9cac6c39c0e1541a9e2b8"
   },
   {
     "file": "assets/js/progress.js",
-    "bytes": 6828,
-    "sha256": "bfd877a9e6b77bf2591e2e255a42203dfc317906e55a2b7b86e80131ea48a76a"
+    "bytes": 6805,
+    "sha256": "4b2c5f9dfd30c0c7151c61c3f17e1acc50760e25b86a2ba3d3b8e7bd98b0eebf"
   },
   {
     "file": "assets/js/quran-reader.js",
-    "bytes": 38996,
-    "sha256": "c19e4d3bddf502ba3ceae5d2b1ad5801f8e3511f397b26c1c871a15d739e7fa5"
+    "bytes": 48399,
+    "sha256": "b92b822e6ca0b8632a85930e03c3c6fea69d1bf0655d1117c34003982bb4cde4"
   },
   {
     "file": "assets/js/quran-sources.js",
@@ -196,23 +211,18 @@
   },
   {
     "file": "assets/js/quran.js",
-    "bytes": 38211,
-    "sha256": "1fd616d9a0a55c2da9740b9773cb48cca243d801846e55fb3d5ab6e744a842e7"
-  },
-  {
-    "file": "assets/js/reading-links.js",
-    "bytes": 489,
-    "sha256": "3e44f6163fe63c5fe03a0c20a42330907ec8c8453de3330e5d35b6d5a1b340f2"
+    "bytes": 47201,
+    "sha256": "48a920049ae59499637ef9e4e33d6d3ec73b45e101ef6437759e67355ab50f67"
   },
   {
     "file": "assets/js/rouh-data.js",
-    "bytes": 5560,
-    "sha256": "6a042b11ac0a56f8842bbd6e03c6c442eec46f563d24349162480dbb0e31eebd"
+    "bytes": 15570,
+    "sha256": "3eba4329055ad6f11ed5d1ac88b996e8141b48c3f52a716c00e64c514ddfbf2a"
   },
   {
     "file": "assets/js/rouh.js",
-    "bytes": 13658,
-    "sha256": "2159a76024e6bd8b2f4f46910135ce120416531751506483da761a890e3b2b57"
+    "bytes": 13696,
+    "sha256": "2f66febc281945419d437ea7637e30c5c741b865d5e831ebf1de70d92f127406"
   },
   {
     "file": "assets/js/seerah.js",
@@ -226,8 +236,8 @@
   },
   {
     "file": "assets/js/steadfastness.js",
-    "bytes": 34853,
-    "sha256": "a36b777de35fcb5fa0e7b5da7c7bce582145a54f0db6c4368a05c1a23408569b"
+    "bytes": 34943,
+    "sha256": "752f9950c0fa9358b83a9819f078fa84989c83f22413172da90c95844b2b4109"
   },
   {
     "file": "assets/js/supabase-2.110.8.js",
@@ -236,8 +246,108 @@
   },
   {
     "file": "assets/js/talk.js",
-    "bytes": 38312,
-    "sha256": "c112e5583c2844c4f6a3cb07dc87b6ab3850f3fb7bb02a0316e98aeed494694a"
+    "bytes": 39183,
+    "sha256": "433eb414a2d3b1860f010f1ef2f828e4f3efabbc014aa904917e3145b4b79a03"
+  },
+  {
+    "file": "assets/js/ui-actions.js",
+    "bytes": 4800,
+    "sha256": "c0cf810e9c4a6247afcf91700959c0a3b20004d5b90bfc0a28023a53bb247da3"
+  },
+  {
+    "file": "assets/pages/admin-app.3d2d4bb97f5979e9.js",
+    "bytes": 20638,
+    "sha256": "3d2d4bb97f5979e96918e6df910541ffd42e84c618bd492e55097a52eaab9e05"
+  },
+  {
+    "file": "assets/pages/admin-styles.fb393c3ed289efab.css",
+    "bytes": 4306,
+    "sha256": "fb393c3ed289efabe9fefb96581c67661e6b9da70f1d6549daebac53c8b53118"
+  },
+  {
+    "file": "assets/pages/core.02a887a23e8ff8be.js",
+    "bytes": 7861,
+    "sha256": "02a887a23e8ff8bedb1f07b8916900f172c5e3cb7947ac3b850c7cc5ab51c6db"
+  },
+  {
+    "file": "assets/pages/design.0921032bc8cf44e7.css",
+    "bytes": 44068,
+    "sha256": "0921032bc8cf44e73786cff39f1b05afd3e1cb69745a3a0b6dcc3237b422f3d8"
+  },
+  {
+    "file": "assets/pages/index-app.250ad79b415b797a.js",
+    "bytes": 465668,
+    "sha256": "250ad79b415b797a40ee2e7fd0ac2c70644db9341e75746fb14eafd21a02f623"
+  },
+  {
+    "file": "assets/pages/index-styles.9c4b4737bd6da383.css",
+    "bytes": 76446,
+    "sha256": "9c4b4737bd6da383c2458b96f454a25e898b680c6bb0d559cc07683546a6e97d"
+  },
+  {
+    "file": "assets/pages/locale.1acfff15361839de.js",
+    "bytes": 8962,
+    "sha256": "1acfff15361839debc785abfeeffcaa0d9393366ec29efcf598923076feca743"
+  },
+  {
+    "file": "assets/pages/locale.a590ce8a18d14876.js",
+    "bytes": 15716,
+    "sha256": "a590ce8a18d14876c314eed7bff5c29e9eba1c883956b7261c9a9e615fea55bf"
+  },
+  {
+    "file": "assets/pages/locale.ab1509327d8f3b14.js",
+    "bytes": 386405,
+    "sha256": "ab1509327d8f3b1413b5d0652b2af80e8ef4a9296ef6ec9e7481a855d4265037"
+  },
+  {
+    "file": "assets/pages/locale.ed5239da2ceb83f4.js",
+    "bytes": 2288,
+    "sha256": "ed5239da2ceb83f4f4688d18750a71c892c4803cd471993725dc337a97b91cab"
+  },
+  {
+    "file": "assets/pages/reader-app.4748c7fbbc3347f1.js",
+    "bytes": 10089,
+    "sha256": "4748c7fbbc3347f10877098184a9d8c90e63bfe880ac99a21f1e4c60ec516661"
+  },
+  {
+    "file": "assets/pages/reader-styles.4ba7900e1ac8522c.css",
+    "bytes": 36667,
+    "sha256": "4ba7900e1ac8522cb1d7a9aece912a2c784ce384e189846054b5eac0c2dc72a0"
+  },
+  {
+    "file": "assets/pages/seerah-app.aa12f06e73eb5e01.js",
+    "bytes": 1191,
+    "sha256": "aa12f06e73eb5e016ca3d925513fbd75445ffab70f803e847ce6db04f783005a"
+  },
+  {
+    "file": "assets/pages/seerah-styles.dec91a86e35bd05b.css",
+    "bytes": 18107,
+    "sha256": "dec91a86e35bd05b34b40e13766064fc150ee4ab8314d3a5c39d1585e942c867"
+  },
+  {
+    "file": "assets/pages/ui.58ae3d4ea900f1e6.js",
+    "bytes": 6325,
+    "sha256": "58ae3d4ea900f1e602809148e7379876db7e923cd1143db92d15fe7fc7d2ac4a"
+  },
+  {
+    "file": "assets/pages/ui.a3b845c7ef6ec99c.js",
+    "bytes": 3385,
+    "sha256": "a3b845c7ef6ec99cefe9796c1fbe811a9e42834f45a8f2463420db5df22e7c51"
+  },
+  {
+    "file": "assets/pages/vendor.d20b0dbd554e60eb.js",
+    "bytes": 206615,
+    "sha256": "d20b0dbd554e60eb60028f069b4c04adaa55128401139f7d763ce557f0dd0dfd"
+  },
+  {
+    "file": "assets/social/zad-share.png",
+    "bytes": 258271,
+    "sha256": "7df092b4a6acc113112e65dfb944c118ecd857860d27aff1c3cf42bbb0c417c9"
+  },
+  {
+    "file": "assets/social/zad-share.svg",
+    "bytes": 48223,
+    "sha256": "81039a87d2962356d03585a1567e2e28fdf56e9043fbffed3ee3f25275e3fbb0"
   },
   {
     "file": "book.pdf",
@@ -250,9 +360,19 @@
     "sha256": "d9b5452f3db616953b2165453e958705aa4f00c0e79b409ab577478e588197c9"
   },
   {
+    "file": "data/backend-audit-2.4.json",
+    "bytes": 2500,
+    "sha256": "cb9fdcc5b93871c25be65bbb4dbe6719821c41042ae63beb8119413253a678a9"
+  },
+  {
     "file": "data/backend-release.json",
     "bytes": 1908,
     "sha256": "00b6062ee735e6d7ca35acea7dc10fb2dc336534a7cd952f511f130332cbfbfe"
+  },
+  {
+    "file": "data/baseline-sha256-2.4.0.txt",
+    "bytes": 20154,
+    "sha256": "d924d91dc8312daab9126148bfdaa2eda28315996324ec8a7458d2ab2d6eb281"
   },
   {
     "file": "data/content-integrity.json",
@@ -275,9 +395,19 @@
     "sha256": "1134224b3e177497c2f7a94cc633a67bb30671b221b511eaa83f3533af75114b"
   },
   {
+    "file": "data/pdf-audit-2.4.json",
+    "bytes": 978,
+    "sha256": "8d937d20dfadda49ee587d0367ab8a649e076a43b39366badaf837a87d37c8e8"
+  },
+  {
     "file": "data/pdf-integrity.json",
     "bytes": 726,
     "sha256": "1a581597f60b2dfa29ae2e5eb709d786f7ec3f9aab21eec8ce25d4b78d60b09c"
+  },
+  {
+    "file": "data/performance-2.4.json",
+    "bytes": 1938,
+    "sha256": "d7f9959ec225aecd46225759d1e406dca796ab59d46874d2ae1dd1bc4b9ac090"
   },
   {
     "file": "data/quran-crosscheck.json",
@@ -285,9 +415,24 @@
     "sha256": "6b951ecff07b75bf8c28edab749ef8a5858b560612b10957065a43c7fcb1f181"
   },
   {
+    "file": "data/quran-discrepancies-vs-quran-com-2026-11-30.json",
+    "bytes": 3168460,
+    "sha256": "2ae870d1b8e1018ee219ba0191b9beb7a4f8d0029e179e1fd5281fe3fa858657"
+  },
+  {
+    "file": "data/quran-unresolved-review-2026-11-30.json",
+    "bytes": 438090,
+    "sha256": "12ac2a7a3ac517857a3be3b5316156f26b69c1df4e97cde4b3304d68066c7f27"
+  },
+  {
+    "file": "data/reference-audit.json",
+    "bytes": 7881,
+    "sha256": "989839fc76f7a875c32979865f26cde4938095492a25274d0166afc00e5c213a"
+  },
+  {
     "file": "data/release-summary.json",
-    "bytes": 4460,
-    "sha256": "d14fbd8c4da43933400c15d3b6eda3b1176f40e514dbe9449e50b2c2db3f571a"
+    "bytes": 1217,
+    "sha256": "930de47a4328cefda8b727c4c91738e5191f7b2acf69f96d4f449abba8022e99"
   },
   {
     "file": "data/rouh-patch-qa.json",
@@ -300,14 +445,1159 @@
     "sha256": "1e84e77c26ac8983b22bfdc66fbaf15531a5f912eead3d71d4a5f1c89a60cee3"
   },
   {
+    "file": "data/tafsir/mukhtasar/001.json",
+    "bytes": 2244,
+    "sha256": "7714cec26194f1972a60ec1cbdd555feab61e0a508667213bdb5354e9960ae75"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/002.json",
+    "bytes": 156417,
+    "sha256": "842bbb487651b5b74b5be5148c3590778c9a338cb9ae2e7762da9fdb42d33c27"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/003.json",
+    "bytes": 87621,
+    "sha256": "002271ad3ea87acf3142f1ed2385946ac4b34dbae11b8a1430f2c7c4a383564f"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/004.json",
+    "bytes": 88921,
+    "sha256": "a9da65e8e63e22bdf9ff1338ef68ba7c7e71f3aa6fd1bc71f342ee0b5d73b2bb"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/005.json",
+    "bytes": 66273,
+    "sha256": "b30ef17eebe1a91957a774d4f6aa5bd9aee5f51b245f1570b0444c7158c94d20"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/006.json",
+    "bytes": 76023,
+    "sha256": "c50a4260a2c46cf3f958808edf8998b7651dcc84cb5cc574588713ffd987279d"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/007.json",
+    "bytes": 88608,
+    "sha256": "cea387587a982a9122ca4c8cdd0c8c8c49cf4fc9944522ea3fd51efa067da8fc"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/008.json",
+    "bytes": 35108,
+    "sha256": "6332d1795fe355b94162fcd3c449e084dc89611c2673acff27979e78c0b48c51"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/009.json",
+    "bytes": 64996,
+    "sha256": "2c65aff5d5a9717dda3b0e9b67c1ef0a965a4a10add7c3d5fbaa602cadb69e68"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/010.json",
+    "bytes": 42856,
+    "sha256": "8a1047cbcee45203fd8e74f2fd9727d2b0c020015472db28f5cf1408fc990b83"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/011.json",
+    "bytes": 44322,
+    "sha256": "6426723987b7fdd1e02dee3fd1b4e022a42121f9c787a6a4990c0ae774d4d8eb"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/012.json",
+    "bytes": 39418,
+    "sha256": "b78d7684739b5a65e4120ab8d382a2e0bfead5018be8cf62fc41d0d69d9d3200"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/013.json",
+    "bytes": 22562,
+    "sha256": "a2d439a4f0635a4e5eaf8c1a7cfa17f3d0d0698c48908d3cade7f4b92981c750"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/014.json",
+    "bytes": 21731,
+    "sha256": "c011b0bfedca269da9ba3875b65175204d06eb69e948b94c2ba2c3991635170a"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/015.json",
+    "bytes": 16005,
+    "sha256": "334c3ed7c9ba08a20754211d06209514157dc23937674335ca5553daaafd3570"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/016.json",
+    "bytes": 48344,
+    "sha256": "dbc404f86a607345fd63a8b15e08e6692a77857f14517d0199d6bc551bb62316"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/017.json",
+    "bytes": 38641,
+    "sha256": "f8a08cd7225e8e15bb4f854808b7c29728b5bab23981e22f57531eae145d7f9d"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/018.json",
+    "bytes": 36916,
+    "sha256": "8a469605399c6994f13e492b44e68dc57ebd08a1f5f79673e43dbb4faac67890"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/019.json",
+    "bytes": 22203,
+    "sha256": "c4abbc17f116cf85826cc5d0880494d4282dd934275ea1891d566ece3a95729d"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/020.json",
+    "bytes": 29659,
+    "sha256": "25a31a3ab39c8d1968dad17ba18222a61224c08a5662c206af463a80a8dcbaab"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/021.json",
+    "bytes": 29034,
+    "sha256": "b08ca41c789556912e0f411fa5de343cdc2a2b8c3143b5ffd5fa34f0a9f57faa"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/022.json",
+    "bytes": 30444,
+    "sha256": "58e3dde04fb224c8512b65f569b89552147a28102815ee6d09210ffad3a1076c"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/023.json",
+    "bytes": 25732,
+    "sha256": "e0100cb337e9bc15d20c5822aaf7a7f4b19910b5e84b7eab9090c1bdecc00ceb"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/024.json",
+    "bytes": 28739,
+    "sha256": "e40fc3d2efac6cfb27cada22544845d52e47d44f040025a00f270a7e97a00ff0"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/025.json",
+    "bytes": 21654,
+    "sha256": "2573144bc3f468e03a7f86c695f04e864fb60c46ca0b8640aed1061a0c31cad6"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/026.json",
+    "bytes": 33146,
+    "sha256": "aa4c5a70113c7377e114b10b9dfff4d1b4ef4984ba74a28bfb234f0cc4a25ef7"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/027.json",
+    "bytes": 25966,
+    "sha256": "49dcd0cbd798a87fa1c6ddc0e3cedcedce41395a9dc6663784aef64f4626599b"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/028.json",
+    "bytes": 31799,
+    "sha256": "72fceea948932cd93df5f2a981283cea728c7faed6b21720ca4f14ee9b4dffbe"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/029.json",
+    "bytes": 24858,
+    "sha256": "5a768ebf9c1898a8c7d16283081898f62dd8b18f37693afee79938b1156ba76a"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/030.json",
+    "bytes": 20084,
+    "sha256": "db54a15a448d9150f004c78647b06958f1a63528a75195400ee1a6f4fc4517f4"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/031.json",
+    "bytes": 11864,
+    "sha256": "56521ff557cb364d419e94074d3c93726f3051317aca97d3fdd9df633a42a8b4"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/032.json",
+    "bytes": 9584,
+    "sha256": "d71185a20f16df7f8c0fd4d3a8416c1286fd6c6da2f0863bbdd62790262b991b"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/033.json",
+    "bytes": 33010,
+    "sha256": "132437356fb1e444e64867cd472f245868707eb81e508f6c4b4fcc6482b8f28c"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/034.json",
+    "bytes": 21926,
+    "sha256": "5164cd16a3fc57753d37fb3a718dc9df5d0afcc9cb4b4e3136e713cdc5c879ba"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/035.json",
+    "bytes": 18092,
+    "sha256": "44830869995b14d3782616246bd95f81e2fcdfe4b1ebfb0c3db89342dab2c84f"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/036.json",
+    "bytes": 22666,
+    "sha256": "818d1f94c02b25d7614f956ec95ac7e11406ce807217a6825f55e210684cc1ec"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/037.json",
+    "bytes": 30717,
+    "sha256": "659bcdb11c93a50a56f14c5926e6b285777a522371f05ae4d3f3efcd1c67428d"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/038.json",
+    "bytes": 19688,
+    "sha256": "4e4fdedff44babd429c08def1b5d999203054d722941110712feca729c454736"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/039.json",
+    "bytes": 27403,
+    "sha256": "ed0a88c23f084283bc4ad20fa1f8f047af7eb1da14359917e945fb4522e5e613"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/040.json",
+    "bytes": 28598,
+    "sha256": "e396875dcb24a3434976ed6f97b186830e53ba72413cba8a8cfc9ac578ffd649"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/041.json",
+    "bytes": 18670,
+    "sha256": "9cf93efa57b1dbff62daeca1f05dd6b10ead9a7fa0d7d97c8e95f5cda27b5e65"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/042.json",
+    "bytes": 20457,
+    "sha256": "2db693f0a0ca37d4bfe1e0c09061e762983fd4bdc6ec64c1d881d3bfe554fcaf"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/043.json",
+    "bytes": 20089,
+    "sha256": "cdff8085519e99c9c97ad8bc068346594adef0f8b8e7d806e7fff81bebd627c4"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/044.json",
+    "bytes": 8674,
+    "sha256": "d0340a5f2077db502b1c1b83665e0a2b4620f521d27e77936210575b76baec65"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/045.json",
+    "bytes": 11572,
+    "sha256": "bf36c1c5ffddb1b1896092a1f6493dbaf2ab9a8296c7232ad858370c128f9536"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/046.json",
+    "bytes": 14437,
+    "sha256": "890057b2576228544746d070b0cc4d7e0cb44621d1c587e320de03f55cca4215"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/047.json",
+    "bytes": 14087,
+    "sha256": "7ad28279855335fd98e2d57f196a3051195e9c543a74b32be9540d739ff15e19"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/048.json",
+    "bytes": 13725,
+    "sha256": "c7197ad208b46d38e3cd1c9cd0600c8188ce48c5d37ee4c57ffd73b78a8f50c1"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/049.json",
+    "bytes": 8456,
+    "sha256": "4e602b4b5293d92526da0cc4df4b0de41022f3ec39e238d64d812a4b97cf37b4"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/050.json",
+    "bytes": 8705,
+    "sha256": "4738a4b31d6c35676535d37d24ac61744c154cc6f34ee86e387925b1a1a1b120"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/051.json",
+    "bytes": 9282,
+    "sha256": "c9509611d9791e695da18af65088570317c70abf66313d86cadd3287b957f5df"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/052.json",
+    "bytes": 8111,
+    "sha256": "4dce4b2b24e15695111a151275cd41266e299fa195e15bad0c094e46050725d9"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/053.json",
+    "bytes": 8889,
+    "sha256": "6aab31ba4a1daba2d8ad075f8aa68da843cf2f50f9797ef005bce33f8968d592"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/054.json",
+    "bytes": 9205,
+    "sha256": "2ac91e87525e648f6324d6ed614b8542bb4ae583decfb5db5ad24be929622cae"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/055.json",
+    "bytes": 9056,
+    "sha256": "40fb32508347de287b6189d5701cd543d02b8fe5e459e252b00aedf713ef79b8"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/056.json",
+    "bytes": 10314,
+    "sha256": "8d9701c534a5e57a0cd5db50967762b8a18a286c78a02d3c2defc6737e2cbfe3"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/057.json",
+    "bytes": 13097,
+    "sha256": "8b9432273b87eb94b8ee3f459c30ba1e50b71d5b5d206702708afb2b724333d1"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/058.json",
+    "bytes": 11573,
+    "sha256": "790924e164b93dcf44851d0486b03a3c69be7f885ad3aaeaefe8fb5f4779f3d6"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/059.json",
+    "bytes": 11785,
+    "sha256": "bae05d98724c5cddbd597cfff9f806625302ef23fe38c6a743d33b7e4a50d88d"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/060.json",
+    "bytes": 7529,
+    "sha256": "d8c651e97a4f21c1da587e32976c3895719b9be980cf87b2c4a40154cc0278f9"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/061.json",
+    "bytes": 4774,
+    "sha256": "d8c14f0f3c6862eb3af401d552f45b5276bdac22b5174dfc2dc356f32cc16f8c"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/062.json",
+    "bytes": 4477,
+    "sha256": "875be87d993f34b33c556c203d9c1127bb824f8985a517e6901ddf6f43d36eb8"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/063.json",
+    "bytes": 4366,
+    "sha256": "e0c9101ccd0f6d7ee1f9f7e9b5e06748420912a94f8fab6910e85156a99ed003"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/064.json",
+    "bytes": 6760,
+    "sha256": "8cdef991a92b84aef7a212a1ab969bd09991ad5505c863397d113a7c4227e854"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/065.json",
+    "bytes": 6309,
+    "sha256": "6f60e4b065c538a740a44b92047219df68aecf40483f5e1b23af5100de7308a0"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/066.json",
+    "bytes": 5515,
+    "sha256": "8c197e4272af8801ce07832126a9c150f4e89f2f06541d4b704a46494a37f474"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/067.json",
+    "bytes": 7579,
+    "sha256": "16f2f3ef41c65f339c2ba85e1105f84aba80167e1cff2ecd66c640383f97091c"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/068.json",
+    "bytes": 7488,
+    "sha256": "0699e3af7f8d40a82171055c29c12c5e823cd57a3f6f01157315a74ff26e1ddc"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/069.json",
+    "bytes": 5920,
+    "sha256": "c3e5b77185a205c686f0b1eb76be2da11d03c12037587dd6d4cdcc8dfa6be0af"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/070.json",
+    "bytes": 5654,
+    "sha256": "ab2648461d224de071ccaf094213c8fa34866dfa2f59e411d3ea6cfaf2a332b4"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/071.json",
+    "bytes": 5284,
+    "sha256": "8072f3b67e98f89ea53cdf3225320f870602d4eeaadbea34a59e7d267df92235"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/072.json",
+    "bytes": 6519,
+    "sha256": "3a0a07117670207052b4c0b9f25b4e572357541f84ed6c8857dc0df1d03c99be"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/073.json",
+    "bytes": 4237,
+    "sha256": "7e9b4bcaf175666b5441ee9d6bf31e6e209c0a1be1f31e5e4c1360b896b64993"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/074.json",
+    "bytes": 6609,
+    "sha256": "87009b81019d03e965993408fcbc06753d681d67065e25bb19ee5b22c8a94129"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/075.json",
+    "bytes": 4388,
+    "sha256": "fca15a91f95df36d6af664c619582f76a3f6367071dae6b272da1c89f95a4dbc"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/076.json",
+    "bytes": 6031,
+    "sha256": "34e49b4b32d1e8e274ab76b8dddb0f314b30ec7481de6e5b7ea54f9745057702"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/077.json",
+    "bytes": 5415,
+    "sha256": "9871d5a95343feb254b3d262dd53c1d34f4f608a80d910f0e6e3fcb804b900d2"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/078.json",
+    "bytes": 4823,
+    "sha256": "6a8672d07971583ed241753898357399c22077fb668ef0518161db9b1051446b"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/079.json",
+    "bytes": 5216,
+    "sha256": "f4adfcc47688da9714ec84173ae676929831e1153ffd2360067ca410c93c8ab3"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/080.json",
+    "bytes": 3548,
+    "sha256": "bbc988b4bfd423ab3d91fc24125fa86ef5396d6b16e86f6063116ac9dda434bb"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/081.json",
+    "bytes": 2805,
+    "sha256": "3e9020d687e92fd8269efdc2f240dc1875255e3815215156afb02280cd199630"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/082.json",
+    "bytes": 1822,
+    "sha256": "0f0df348f2cdb6fcafa03f12d6d668bc01f7229681cbed855383b99f1e67d004"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/083.json",
+    "bytes": 4385,
+    "sha256": "bdf67e34a6f77cec1f74feb64acd5be37be922432880f18d32ff7fa8f05891f5"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/084.json",
+    "bytes": 2316,
+    "sha256": "c7029e717bc164c48188dfe8598efc3b7af071df93f90f210a2988aa619fdb77"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/085.json",
+    "bytes": 2994,
+    "sha256": "41ba1d96fb9cf5fb660ee72ee5615afd0b219aa0065d6973753c9e2e06a98013"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/086.json",
+    "bytes": 2013,
+    "sha256": "6e49facaf4b58be883f491453eee363a1c0db5a8ad8bd871064ca061d060556b"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/087.json",
+    "bytes": 2433,
+    "sha256": "cf09bfd0669d36b917d869d69511a13ae2965128987dce3f536f567c67333a2a"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/088.json",
+    "bytes": 2705,
+    "sha256": "8d8f07a99d60d26a97c532e6f22aca410e45e6a1ea7f3b0daf8358f29fa4f80f"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/089.json",
+    "bytes": 4038,
+    "sha256": "cdda4387bf3cce0ec8c6d3317255c5ef5eb3ec9295b69f4a403e1cdc1cdf5713"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/090.json",
+    "bytes": 2079,
+    "sha256": "329207199eca0dfcbba5751c8e8b7f51f9b0c6c4006d9cd58ab1abe102ad43bb"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/091.json",
+    "bytes": 1733,
+    "sha256": "4db71a87817a43d76f0e33a3028c333b0e32f8384303ea4aa2914568f3bd1292"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/092.json",
+    "bytes": 2237,
+    "sha256": "196bf195e666e4d2ed8a05632832eb20e26b2c4b71580897dcb69e905e832be5"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/093.json",
+    "bytes": 1062,
+    "sha256": "473e1cce0f5e8277bda0bc88f2724f28eb41021b33fa39dc09f09b3ee240190d"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/094.json",
+    "bytes": 834,
+    "sha256": "9b03af642efc36e595945f8dbc591c069a86ef25aab046bf25425262d2320c95"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/095.json",
+    "bytes": 1365,
+    "sha256": "82fc379891efe86eec86b4233e8be514e3786665215fd18b440e1d3afca0bc78"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/096.json",
+    "bytes": 2453,
+    "sha256": "91489a21daffe4ed05951d90f817aa6392996c35ef931d0d96ac734c639a4325"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/097.json",
+    "bytes": 849,
+    "sha256": "6fabf26df09ebac71c4fb4cfe66ac72580333efae5fa70c0a06035e844e0cd02"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/098.json",
+    "bytes": 2004,
+    "sha256": "9c9555593b0a05c888d34fef7ae83f4a27d17a392ce88bcf2e68e2f3c4f3ca45"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/099.json",
+    "bytes": 854,
+    "sha256": "c665ad46cf3c188f0a74968cf81df561b5480525ea05b5e8ad05435354cf6800"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/100.json",
+    "bytes": 1240,
+    "sha256": "f3f1b2387dfd82b92e9e904ccc8cb34cbdb2974a7a0d4a534dc88a2b0e0eeb07"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/101.json",
+    "bytes": 963,
+    "sha256": "60c2dede3ed1830d721426ab3db49bc64226471916a0d9bfab13c501f84a3cb9"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/102.json",
+    "bytes": 825,
+    "sha256": "20b0034faf8c310d6e513d37b99ed4fdf4032f15436ec4ef081c7f83f24f286a"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/103.json",
+    "bytes": 380,
+    "sha256": "062c37f02fe52be1b6b01b226e7d000081c4754f8d79256e83d1a36a3904166a"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/104.json",
+    "bytes": 854,
+    "sha256": "e1c5802d34b4835476bae72b5f83f7b381c9882f2e8fb0238964c1597852f56a"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/105.json",
+    "bytes": 580,
+    "sha256": "18720625a4207946807414d34d9a9d1af79372973de0de78152678fc2fee2b39"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/106.json",
+    "bytes": 467,
+    "sha256": "f4e8a7e8cf84abf69439ddee0f3ca8d751598df93e934f9c21e32cb1b892dfc5"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/107.json",
+    "bytes": 730,
+    "sha256": "2326a77adb52ede8c5d57f874a52d60e05f369945ac65a326bb392d9eaa132a4"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/108.json",
+    "bytes": 445,
+    "sha256": "9babc5ce331cfdb3c8e0e7fcf08ee98c2f8d0f5501894bda47bb143dcbb6c415"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/109.json",
+    "bytes": 524,
+    "sha256": "0dca5a4deea8cc1dda9227bc87c409a7a2f5962013c4f64a8e8a5bd713434833"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/110.json",
+    "bytes": 511,
+    "sha256": "bdb2af968abbfffea5934d804e5eb5af07898883485b89e43e2dbfd74f8af0f0"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/111.json",
+    "bytes": 674,
+    "sha256": "63febafa14de2b6731d2e0331a9c002464b199e22ad4830233542646e3064930"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/112.json",
+    "bytes": 425,
+    "sha256": "7abb6b4fec3721039d4486f0461f5aad51e00be5850bf651dbc81ec90c6ddb39"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/113.json",
+    "bytes": 440,
+    "sha256": "e0183bb8e8bd489485e1665dc7a7e17bf0fb2e7aa654f9d8720e04a23116301e"
+  },
+  {
+    "file": "data/tafsir/mukhtasar/114.json",
+    "bytes": 521,
+    "sha256": "2e8d1227b4a41a0dedeaa24428a93df1992418771bd0e5a6ae6adae40c93a7cf"
+  },
+  {
+    "file": "data/tafsir/muyassar/001.json",
+    "bytes": 3947,
+    "sha256": "908d141a74c85691e973bcfe3aab4e5fee5c8a13170ca1e7a99365498138913d"
+  },
+  {
+    "file": "data/tafsir/muyassar/002.json",
+    "bytes": 154190,
+    "sha256": "f35b77e1c31408d86e8b03286b217b3c8e0db33dd1ca8c92b6926de4e26d87c0"
+  },
+  {
+    "file": "data/tafsir/muyassar/003.json",
+    "bytes": 86153,
+    "sha256": "81568bb77a3eeeacf8144234566687c2f2d87f70c0a64306b1c4e36dc668b8b8"
+  },
+  {
+    "file": "data/tafsir/muyassar/004.json",
+    "bytes": 86165,
+    "sha256": "2e36aa33a40b86a06d8c864a2577e05b59a28443a4ba30f872a0ddc5514294bb"
+  },
+  {
+    "file": "data/tafsir/muyassar/005.json",
+    "bytes": 66113,
+    "sha256": "e5cda908f0e91d0d7327842e6ca062c164c899c528ce4bec1318c64942728aae"
+  },
+  {
+    "file": "data/tafsir/muyassar/006.json",
+    "bytes": 78450,
+    "sha256": "759dc3ef0a427f1a57fe885a58b76add121be774b4953a4fc2bf0b6ba537d10c"
+  },
+  {
+    "file": "data/tafsir/muyassar/007.json",
+    "bytes": 86780,
+    "sha256": "efa88bb673270d392a41c7ba5bedb784edda2e8fab67fba4cd83fda59fdcb37e"
+  },
+  {
+    "file": "data/tafsir/muyassar/008.json",
+    "bytes": 32588,
+    "sha256": "6fa5e5fbd81835acf2fa81b67f4d8b6c43084717f8cf8d7031d9560af9224d55"
+  },
+  {
+    "file": "data/tafsir/muyassar/009.json",
+    "bytes": 59826,
+    "sha256": "1e01613f284aa407967b26a1efb34677a45c97a0357f28d00aba60f9c2194176"
+  },
+  {
+    "file": "data/tafsir/muyassar/010.json",
+    "bytes": 45003,
+    "sha256": "84f76725f56b064eeb108c7767248774354f69196ac4b26defb0c16143cd663f"
+  },
+  {
+    "file": "data/tafsir/muyassar/011.json",
+    "bytes": 47260,
+    "sha256": "d0c11c153bcd08d4214ccb0fe591077f28d2d8f3506b2b543c277ae4d3f1dd84"
+  },
+  {
+    "file": "data/tafsir/muyassar/012.json",
+    "bytes": 39120,
+    "sha256": "13bf88939e2e47694860eb8834b561a6df3507a385a2e4ae8002f1f625af18f2"
+  },
+  {
+    "file": "data/tafsir/muyassar/013.json",
+    "bytes": 20441,
+    "sha256": "fe28771aa19dd7679c8b3175fd02ebec0964fadbf517c3f23507b81131821a64"
+  },
+  {
+    "file": "data/tafsir/muyassar/014.json",
+    "bytes": 21353,
+    "sha256": "27f9678773641c87000f53cec692ce3b7621f155e0831b79c1f9bd087f4a16e1"
+  },
+  {
+    "file": "data/tafsir/muyassar/015.json",
+    "bytes": 29253,
+    "sha256": "6b6ac2c94c7871aeeaf03866a43ea13b0a47bc5cb6aa1c707a61db438c030df7"
+  },
+  {
+    "file": "data/tafsir/muyassar/016.json",
+    "bytes": 51603,
+    "sha256": "5ab7bdecfc42d6c57f3b2499f13a0dad9c7f661cf2e3aaffc47edcd35cf7dc67"
+  },
+  {
+    "file": "data/tafsir/muyassar/017.json",
+    "bytes": 41259,
+    "sha256": "16ddd88394691ca6dca6ff28a357d254d94612da5c32a23a41f30bee1d598a8d"
+  },
+  {
+    "file": "data/tafsir/muyassar/018.json",
+    "bytes": 38257,
+    "sha256": "016247c146d161a59b53011237c187177ae38ed89c8913b26def2d7b416d99fc"
+  },
+  {
+    "file": "data/tafsir/muyassar/019.json",
+    "bytes": 22616,
+    "sha256": "924faecf26f7d9dd71bedc5d6c879d840ac00a6603d0d53f3a26fa7eb8aec8de"
+  },
+  {
+    "file": "data/tafsir/muyassar/020.json",
+    "bytes": 40065,
+    "sha256": "944f61c0d15c317e9e716672cc5da7e43d1e2aec4fd192990983c601129045f4"
+  },
+  {
+    "file": "data/tafsir/muyassar/021.json",
+    "bytes": 33376,
+    "sha256": "54a65c4fc959cee92deceb56897b812024bae99faffc70c1099f14f85f5bf58f"
+  },
+  {
+    "file": "data/tafsir/muyassar/022.json",
+    "bytes": 43520,
+    "sha256": "c315adecf5c6f9114f7dfe1994e6f91f57ce37e944741981df2ec04f6c54b6ec"
+  },
+  {
+    "file": "data/tafsir/muyassar/023.json",
+    "bytes": 26573,
+    "sha256": "8668d719f5a5040801f01f664d1a8dcb57b5bbeb1f1ac0ae4cc933eabe37290f"
+  },
+  {
+    "file": "data/tafsir/muyassar/024.json",
+    "bytes": 30733,
+    "sha256": "3b6b3b38f9d26544d2bb42dfb66904c284f37a797e8099bbc0b9a1593241607d"
+  },
+  {
+    "file": "data/tafsir/muyassar/025.json",
+    "bytes": 31625,
+    "sha256": "3a1e2ab34932b397bccb11eb4e31e96d436d3a03c00c322650a2fb991aaaf5b8"
+  },
+  {
+    "file": "data/tafsir/muyassar/026.json",
+    "bytes": 80915,
+    "sha256": "a7a83f1f7a536bfa73e8408e940873a5403bc54d56e82ff2fec6133a3155c7e3"
+  },
+  {
+    "file": "data/tafsir/muyassar/027.json",
+    "bytes": 41687,
+    "sha256": "d9f4185d923f4c35470dc232e5dd32515b95d5bb3d29f2fda4a83ad0c5c22202"
+  },
+  {
+    "file": "data/tafsir/muyassar/028.json",
+    "bytes": 32034,
+    "sha256": "fbca624e4d99a899dd41af52fcf3cce662fd90fc803d3b49adb93fb3a7f9e528"
+  },
+  {
+    "file": "data/tafsir/muyassar/029.json",
+    "bytes": 26255,
+    "sha256": "3e24cfd301326eb8009ce5c9976ce9f848b4bc5b6a3ab467307c8fe33816271c"
+  },
+  {
+    "file": "data/tafsir/muyassar/030.json",
+    "bytes": 23925,
+    "sha256": "4575d682bf9b6387c9e052a0f6df299b4e4fbe69a927a165280e9014e436fcbb"
+  },
+  {
+    "file": "data/tafsir/muyassar/031.json",
+    "bytes": 12353,
+    "sha256": "b97de147f6242205c8d1537d58d821ad5b9ae3960686b96493ba47b8407a85b8"
+  },
+  {
+    "file": "data/tafsir/muyassar/032.json",
+    "bytes": 10183,
+    "sha256": "f8dcf1f03af182e782a37008349de6daf1031854e2136503e31a2c78effd4841"
+  },
+  {
+    "file": "data/tafsir/muyassar/033.json",
+    "bytes": 36422,
+    "sha256": "8fabeb0329a3e7f1f728f9f5cdedc19f49dd2c55cc1df9735eab42c0ff9202fe"
+  },
+  {
+    "file": "data/tafsir/muyassar/034.json",
+    "bytes": 22106,
+    "sha256": "eb4c5d1779b7c9f8df7161a5c0db70ceb79c51b866ecd61c6e36d01809eef9a3"
+  },
+  {
+    "file": "data/tafsir/muyassar/035.json",
+    "bytes": 24291,
+    "sha256": "7a9902b6def31c4bfbd9f58ce1196bac0d5fd13860938d3eaa27d5df410d543e"
+  },
+  {
+    "file": "data/tafsir/muyassar/036.json",
+    "bytes": 23122,
+    "sha256": "1b719069d1033e6d8cd4573c6eb43c12f618104e1f06254ce2c5df958b35a9bf"
+  },
+  {
+    "file": "data/tafsir/muyassar/037.json",
+    "bytes": 45963,
+    "sha256": "61168348e1fc3fb354d711ab1bd982f62ace37e97b51bc513fd246d47af4a91f"
+  },
+  {
+    "file": "data/tafsir/muyassar/038.json",
+    "bytes": 27158,
+    "sha256": "f45e03298fc2fe6e55ccce68d870f705eacc25178d7d482066155f57791aa67b"
+  },
+  {
+    "file": "data/tafsir/muyassar/039.json",
+    "bytes": 33036,
+    "sha256": "8fc101f5f55076849a395964c00d257b08296e2ab79d01403e4972d53e273b25"
+  },
+  {
+    "file": "data/tafsir/muyassar/040.json",
+    "bytes": 33861,
+    "sha256": "663b787de1341d4687a92f761dc4d3b102c01a773b9cca45dd63134a9b910687"
+  },
+  {
+    "file": "data/tafsir/muyassar/041.json",
+    "bytes": 23132,
+    "sha256": "2713376be1f688c90fa125c05cbb84b61e76152fbad2673fec6dbaf5255818e6"
+  },
+  {
+    "file": "data/tafsir/muyassar/042.json",
+    "bytes": 23660,
+    "sha256": "0f982c60268123e01ef7e8f46e8f5c9dd163e077183951cb5768cde8b3ddaf85"
+  },
+  {
+    "file": "data/tafsir/muyassar/043.json",
+    "bytes": 32476,
+    "sha256": "b0820f87c70545d09be2a58f2f0dfc9e5ae1b2bb2b43f225e961197106de7a2c"
+  },
+  {
+    "file": "data/tafsir/muyassar/044.json",
+    "bytes": 24603,
+    "sha256": "2823ab0758fba6e354633a06c6ad45387337de94c4b230863fe495496bf755a8"
+  },
+  {
+    "file": "data/tafsir/muyassar/045.json",
+    "bytes": 12846,
+    "sha256": "41d9c24ac87f7d2abd52910ac484eda5f80ee7e83a120769e0608dacd8d0023c"
+  },
+  {
+    "file": "data/tafsir/muyassar/046.json",
+    "bytes": 13606,
+    "sha256": "2d766f29a4bbff6874853ae83e5312b412d1bc5de8d9c63cd05d81cdbb104678"
+  },
+  {
+    "file": "data/tafsir/muyassar/047.json",
+    "bytes": 17873,
+    "sha256": "bda6611275ce519557a80d9ff45e0cc1d93a0ee24b8b9e612283bc42f61e6d0c"
+  },
+  {
+    "file": "data/tafsir/muyassar/048.json",
+    "bytes": 18831,
+    "sha256": "cd420dd43e86e98b362c48a21518fb13773a1af860566e09d9cb1f358da93ac3"
+  },
+  {
+    "file": "data/tafsir/muyassar/049.json",
+    "bytes": 7906,
+    "sha256": "3b171a8a1a623294d6889411d3e96b6b06085a54316cd5e92a0340786867d830"
+  },
+  {
+    "file": "data/tafsir/muyassar/050.json",
+    "bytes": 12578,
+    "sha256": "406f8e1a4e144fd5de3cdb826118ad525376a244b5b333fb8526e932507e0d37"
+  },
+  {
+    "file": "data/tafsir/muyassar/051.json",
+    "bytes": 18164,
+    "sha256": "380a49b120e85445be04d9e994f604b7788e7de231875e36791cd338ea684f81"
+  },
+  {
+    "file": "data/tafsir/muyassar/052.json",
+    "bytes": 17257,
+    "sha256": "2f810c448e74faf8adef053f4c21af3adb0d3085752e43ba1a7487db8dabc542"
+  },
+  {
+    "file": "data/tafsir/muyassar/053.json",
+    "bytes": 28234,
+    "sha256": "c398937531ebec43382d0f514b009cf27eb9e18f9deec3f3d18d4ff7116d12fa"
+  },
+  {
+    "file": "data/tafsir/muyassar/054.json",
+    "bytes": 13627,
+    "sha256": "5d72fdba13625f61595657e44f08b89eb78708a7127b44a9cf87d732ee4d5adf"
+  },
+  {
+    "file": "data/tafsir/muyassar/055.json",
+    "bytes": 13487,
+    "sha256": "751b918f971052c1f53119726e56c451329e16445404f4aac4b3d0591fa3ab77"
+  },
+  {
+    "file": "data/tafsir/muyassar/056.json",
+    "bytes": 25590,
+    "sha256": "b26677c1186b81a4bcce224fc8cd60995f7f2387cea681cd2a3b6b9c02e0c156"
+  },
+  {
+    "file": "data/tafsir/muyassar/057.json",
+    "bytes": 12801,
+    "sha256": "680328b68690f36b2c2bb8cf058ffbdfd47c333257b98dc78fd1dd388b8ba34e"
+  },
+  {
+    "file": "data/tafsir/muyassar/058.json",
+    "bytes": 11225,
+    "sha256": "37acb8aa7c9ffd37ae7343a52c9549be5ef91bc66ce57e5bb15f8adfcb6d977a"
+  },
+  {
+    "file": "data/tafsir/muyassar/059.json",
+    "bytes": 11228,
+    "sha256": "4b1a064e50a8c05b3347fd1c61e3eee04e0e5f1be7136a243e53faea86a919e8"
+  },
+  {
+    "file": "data/tafsir/muyassar/060.json",
+    "bytes": 7730,
+    "sha256": "247746d8edf95c264f87ad37a9a359db60ca2506fa5c208e43e672a64aa86914"
+  },
+  {
+    "file": "data/tafsir/muyassar/061.json",
+    "bytes": 5325,
+    "sha256": "4fa601fb29df05290178289e39fd531c37f56e820c772e567a2293cc87c9ebbf"
+  },
+  {
+    "file": "data/tafsir/muyassar/062.json",
+    "bytes": 4850,
+    "sha256": "ed730cf868663699c18f0cc1271960cb6d50833c1e9e950523e3e781289c55f8"
+  },
+  {
+    "file": "data/tafsir/muyassar/063.json",
+    "bytes": 4937,
+    "sha256": "799feef886349ad96d4d3d56baec5131f1d05caad12586c0099b7c1ea85466f5"
+  },
+  {
+    "file": "data/tafsir/muyassar/064.json",
+    "bytes": 6224,
+    "sha256": "2a37a04d2526b015caffc3224d1222adda64b55467474fdd547f6e7b778bd942"
+  },
+  {
+    "file": "data/tafsir/muyassar/065.json",
+    "bytes": 8622,
+    "sha256": "df24b3e39997df60ef6d6e813ff41b0782e7c515a4324b6cb83d88e7b8674ef0"
+  },
+  {
+    "file": "data/tafsir/muyassar/066.json",
+    "bytes": 6048,
+    "sha256": "532d93ed88429e27dcd29b8159aac1025507a761321aad97ec8b7f002c4241a7"
+  },
+  {
+    "file": "data/tafsir/muyassar/067.json",
+    "bytes": 11815,
+    "sha256": "533456633d040a93c6665dbcf7bf1dad18c53cc6f2b3d20c14f7e7d613b00786"
+  },
+  {
+    "file": "data/tafsir/muyassar/068.json",
+    "bytes": 31374,
+    "sha256": "4ef9b7306218b045e80e69409932d96e4e8bc8c5f9c1d088b5e65a2859bfffbe"
+  },
+  {
+    "file": "data/tafsir/muyassar/069.json",
+    "bytes": 26619,
+    "sha256": "e6871ca235e99a54a6e1c336c577d0ac9cc2311eccff7b8ff8746161cb808bb0"
+  },
+  {
+    "file": "data/tafsir/muyassar/070.json",
+    "bytes": 27188,
+    "sha256": "56d864431931fcde664817e7a9c2084b483635a248fbbe09c26dfa716690142e"
+  },
+  {
+    "file": "data/tafsir/muyassar/071.json",
+    "bytes": 27092,
+    "sha256": "f9472ab251d17e4ab2d5192eb5d59bf63aceb591e135ed508c1cc706bb9ad9ab"
+  },
+  {
+    "file": "data/tafsir/muyassar/072.json",
+    "bytes": 12478,
+    "sha256": "792dcdb422a33260ac5ff8ef640fead3c442c1f1b23cb379ba3f45db014942f0"
+  },
+  {
+    "file": "data/tafsir/muyassar/073.json",
+    "bytes": 7091,
+    "sha256": "cb6490f4f3cbcbb90871b64367b388603a4a4a20d184b8d8810adc5f3fdb3bb8"
+  },
+  {
+    "file": "data/tafsir/muyassar/074.json",
+    "bytes": 34526,
+    "sha256": "c692939f1c9d0d319fbbafb3991f624b6f041fa7c965d4a5f40e9c09af53a770"
+  },
+  {
+    "file": "data/tafsir/muyassar/075.json",
+    "bytes": 15817,
+    "sha256": "c9bfd55b0a25b249238beb5e71b1924c180974a4fbd9b156678e913925593b31"
+  },
+  {
+    "file": "data/tafsir/muyassar/076.json",
+    "bytes": 16659,
+    "sha256": "bcf38dd53010fa1409b0a74935edc5cd0870e84c8192500552dfcde39900d305"
+  },
+  {
+    "file": "data/tafsir/muyassar/077.json",
+    "bytes": 23948,
+    "sha256": "9c7d15da395cffb92ae7d1c532e17270d7e29703e426357ea1f9abdabcdfecb4"
+  },
+  {
+    "file": "data/tafsir/muyassar/078.json",
+    "bytes": 13615,
+    "sha256": "3b28eae88a71b2379dea85915a5af8400030bc77eab7b1a60592f9b34924b77c"
+  },
+  {
+    "file": "data/tafsir/muyassar/079.json",
+    "bytes": 20614,
+    "sha256": "49eaaa57b8042a40cb57eed5acb06a3fee5dd8fee6602eef02942ca1caf4e206"
+  },
+  {
+    "file": "data/tafsir/muyassar/080.json",
+    "bytes": 19177,
+    "sha256": "554e2c3bbd1eeac8edad53c95450f495d8a1fd7fc5092db454b08cd62338498a"
+  },
+  {
+    "file": "data/tafsir/muyassar/081.json",
+    "bytes": 22792,
+    "sha256": "241b225e27aa2cb5d794353e429d4617e0f8b4fe87a3352b99b28acb26f4a47d"
+  },
+  {
+    "file": "data/tafsir/muyassar/082.json",
+    "bytes": 6392,
+    "sha256": "3fa91b698b67b8bae4369a9af0e479c8d5fc95c5291fbdf052b75b95a6b0d80f"
+  },
+  {
+    "file": "data/tafsir/muyassar/083.json",
+    "bytes": 20352,
+    "sha256": "4a4ac58e437df1b73f3e99675da01c750bcc92a5eb9250a3d29d1ccdd6d5e7be"
+  },
+  {
+    "file": "data/tafsir/muyassar/084.json",
+    "bytes": 12259,
+    "sha256": "fa140828cd9c3bddc31efdfa774beb552386365ec8fc6c1774ee06245752d950"
+  },
+  {
+    "file": "data/tafsir/muyassar/085.json",
+    "bytes": 16800,
+    "sha256": "04ac519142475afd9bc32719e1efe939d99dc077ff54ba5cad3e6ccd202b1731"
+  },
+  {
+    "file": "data/tafsir/muyassar/086.json",
+    "bytes": 6413,
+    "sha256": "2ef8a9cd7f98afecef721cbcd21be8f8d63915305d37f2b33f98a254441a729d"
+  },
+  {
+    "file": "data/tafsir/muyassar/087.json",
+    "bytes": 7002,
+    "sha256": "bf016439c0aed607a781e01217fcc9f974e5da835c595202bffd1da1eb0fb35b"
+  },
+  {
+    "file": "data/tafsir/muyassar/088.json",
+    "bytes": 9548,
+    "sha256": "f52e0ed49bb40c8dfdcb18cbb4d93bc8ba7dd72b2476803b39d38433325279a2"
+  },
+  {
+    "file": "data/tafsir/muyassar/089.json",
+    "bytes": 9645,
+    "sha256": "0cff4188cc4db82a9c10049391b1663cc4ab03b7544e82204a4c661a253bea93"
+  },
+  {
+    "file": "data/tafsir/muyassar/090.json",
+    "bytes": 4871,
+    "sha256": "19f9bc449b341c3b644145d1f137790f03c83de811dd85ab1e36cb9b72f824fe"
+  },
+  {
+    "file": "data/tafsir/muyassar/091.json",
+    "bytes": 10511,
+    "sha256": "c95e1827fcbe9e51fae1e29186f3d42fb3a119af1c4138d38dc5f613e3d73ad5"
+  },
+  {
+    "file": "data/tafsir/muyassar/092.json",
+    "bytes": 5527,
+    "sha256": "14fd76934b92def3edabc755196315bda2d21e165d9d3741909de5aeaccae1c2"
+  },
+  {
+    "file": "data/tafsir/muyassar/093.json",
+    "bytes": 3514,
+    "sha256": "580662160eb5860df907b20665d1a6a5c7e9845f3ea6c40889f417c95a5fb4d5"
+  },
+  {
+    "file": "data/tafsir/muyassar/094.json",
+    "bytes": 1281,
+    "sha256": "8d8dfc285a6a446d656eba5905709e6bafa6b368e899ac3d45ab04d227217700"
+  },
+  {
+    "file": "data/tafsir/muyassar/095.json",
+    "bytes": 4019,
+    "sha256": "8566899c43345d57380311452437b747e257d1e8d622348c5c330de25ca151b4"
+  },
+  {
+    "file": "data/tafsir/muyassar/096.json",
+    "bytes": 10942,
+    "sha256": "4050d2b71eeda8c47e569a8b59c17bee2244f70f550af8fc1019898b88b3ecc9"
+  },
+  {
+    "file": "data/tafsir/muyassar/097.json",
+    "bytes": 661,
+    "sha256": "b2778ffa31a83aaaabccc1eca7e415fd1d1b65b8b855ff5407a09b59cb910aa0"
+  },
+  {
+    "file": "data/tafsir/muyassar/098.json",
+    "bytes": 2025,
+    "sha256": "0a8ac68f7ecf2de0e1ebe74b0ea2a7488cf88a46213f8aea1b7eeb73e3c5db5b"
+  },
+  {
+    "file": "data/tafsir/muyassar/099.json",
+    "bytes": 1527,
+    "sha256": "b35bad606f5e634e46011207016262f86af48b386788166e2663f4debd0142f1"
+  },
+  {
+    "file": "data/tafsir/muyassar/100.json",
+    "bytes": 1329,
+    "sha256": "93cf33019ef155fca0ef51c47092c9254b050a8ae3e548865b3808ae52746720"
+  },
+  {
+    "file": "data/tafsir/muyassar/101.json",
+    "bytes": 1046,
+    "sha256": "4acbd6dc195d462d318afb1f335f28cc2c79197a2328b97dcb9517d8114fa826"
+  },
+  {
+    "file": "data/tafsir/muyassar/102.json",
+    "bytes": 1885,
+    "sha256": "e606f5683fe27cbc1f9749dc615a1f67299172feb6d39e3721bba70c224ee986"
+  },
+  {
+    "file": "data/tafsir/muyassar/103.json",
+    "bytes": 774,
+    "sha256": "0e5b94624e0219ddce748e3f76af24c0047e180b705adef9109e301d429fa58d"
+  },
+  {
+    "file": "data/tafsir/muyassar/104.json",
+    "bytes": 1028,
+    "sha256": "b99adabe8dd170f911b362a2a40cbfd8b4d3868ee92d993c985e8178f4eaf99c"
+  },
+  {
+    "file": "data/tafsir/muyassar/105.json",
+    "bytes": 649,
+    "sha256": "4918db836fde194a684291a0c9d8c4e6c29c5025c65dfeaeed7d19872305bab1"
+  },
+  {
+    "file": "data/tafsir/muyassar/106.json",
+    "bytes": 841,
+    "sha256": "77449d38087e7bd722e0f3dd89c1ec9b606405a7d1c10def3db23dd526cffe9e"
+  },
+  {
+    "file": "data/tafsir/muyassar/107.json",
+    "bytes": 984,
+    "sha256": "17f942b77a6356061e710a1854162d1b1e3d9016c1e9a565fef972e51cfff62e"
+  },
+  {
+    "file": "data/tafsir/muyassar/108.json",
+    "bytes": 488,
+    "sha256": "8f195776110c130a09d0289d540946740ab4a309cdbd27f6e1eacaa94ae284cb"
+  },
+  {
+    "file": "data/tafsir/muyassar/109.json",
+    "bytes": 772,
+    "sha256": "61582676c92885e03ba83de1bed7972e06b89482be5887aa856603b0b8797399"
+  },
+  {
+    "file": "data/tafsir/muyassar/110.json",
+    "bytes": 509,
+    "sha256": "32c4a1b0de6c63e17969a9ee03f134fba662168188660a27b23bf41caf33b24d"
+  },
+  {
+    "file": "data/tafsir/muyassar/111.json",
+    "bytes": 815,
+    "sha256": "9944cdc29df548015b826969cffed5444dd5bf530a0b1e45ad44e84d8cff18e5"
+  },
+  {
+    "file": "data/tafsir/muyassar/112.json",
+    "bytes": 597,
+    "sha256": "dcd49086f96e84f733f0d3641832abda07d047b9a97b5a94acfe2d7703995ca4"
+  },
+  {
+    "file": "data/tafsir/muyassar/113.json",
+    "bytes": 560,
+    "sha256": "ea37f0acbc3ab6091520c678a7756c503fff2ccbc3548f15b386d360d67afecb"
+  },
+  {
+    "file": "data/tafsir/muyassar/114.json",
+    "bytes": 508,
+    "sha256": "2340ffd9efbe06de5f7ccaa2eec064493a1cc5eac4ceaa431be54c6d5b9d390f"
+  },
+  {
+    "file": "data/tajweed-alignment-coverage-2026-11-30.json",
+    "bytes": 32197,
+    "sha256": "63a81a22841b6c30f8e696a9805a988d62d6b5feabb3bd10abefd1e5bb57f457"
+  },
+  {
     "file": "data/ui-inventory.json",
-    "bytes": 393439,
-    "sha256": "4b77e82d24e1ad3eb3eeeaf8fefccb207df3211551e34f02034fa3ae2b7d11fc"
+    "bytes": 408649,
+    "sha256": "fba1b6d67647d5b9e194149f262bd5a55084de890cf61ff005b3623aebe9dcbf"
   },
   {
     "file": "data/visual-qa-status.json",
-    "bytes": 960,
-    "sha256": "d8993cc958cb140b830c21b662095972370ccc0a36c4a9ba4c1d9311edd28abb"
+    "bytes": 1321,
+    "sha256": "d328e13b5b967903f2ddc4f2a00b18852eebd6911354313d5747578f67061eed"
   },
   {
     "file": "docs/BACKEND-2.1.2.md",
@@ -316,23 +1606,28 @@
   },
   {
     "file": "docs/CHANGELOG.md",
-    "bytes": 13494,
-    "sha256": "8e890108545d4e2ec2120fecb49448b43632af3c99f39663cd747072dbafe5ad"
+    "bytes": 13808,
+    "sha256": "2f6caae52333ad9911fd3198d95743366a9561738b73f7d24c562fbe085b1b43"
   },
   {
     "file": "docs/DEPLOYMENT.md",
-    "bytes": 5256,
-    "sha256": "7f653b59b746095f12e0a3aa3c02213cf8bb3127e72f92a0f68b6c28d51dd63c"
+    "bytes": 2871,
+    "sha256": "8d8faf94d5dd87514a445b8f5dfacbd5fcf4d89be849aad19d6a5b8d1b64b54e"
   },
   {
     "file": "docs/LOCALIZATION.md",
-    "bytes": 6893,
-    "sha256": "02e25ccb97dfc2a14204b4ad8db3ab9000f8c9937ebc9aa6f3a191083ab95884"
+    "bytes": 7058,
+    "sha256": "f1da8cd7ba2fa4c15f35b112cff6a6913eb2e8c8b898d0f8a0e32066e8b14c67"
+  },
+  {
+    "file": "docs/MASTER-AUDIT.md",
+    "bytes": 13753,
+    "sha256": "d5799d51b58dc6616a25a798981526c99b080ed114f981923cf2d2c5d83f8fd0"
   },
   {
     "file": "docs/NEXT-EDIT-PROMPT.md",
-    "bytes": 1416,
-    "sha256": "400fc3426613cf4264d242520b6dad8672fa20d2f961cee45d5ba590b518c396"
+    "bytes": 1721,
+    "sha256": "4100678fc7ff4707478752833d29e9620eebb5be13e00a5fb2b3d54a8e74604a"
   },
   {
     "file": "docs/OWNER-SOCIAL-2.2.0.md",
@@ -346,13 +1641,13 @@
   },
   {
     "file": "docs/PREMIUM-RELEASE.md",
-    "bytes": 3566,
-    "sha256": "e1f529b55c975d5913ff9e5e7f64f1f68a022876efc32fd9b90f7a53b73ff54c"
+    "bytes": 3731,
+    "sha256": "b4638222a421dbed469a28cdc2e13047a006d4ad0a6527ec0c4bb04be3aded98"
   },
   {
     "file": "docs/QA.md",
-    "bytes": 14544,
-    "sha256": "e23959cfa0b07c76e6486a720cb28fe3f8071ab56a3056b1a23f24d262ecea87"
+    "bytes": 14709,
+    "sha256": "c59ff8b5078ce306a5d35ba46d68954249fd9f5288acb77485e04ffcdb897e36"
   },
   {
     "file": "docs/ROUH-GATEWAY-2.2.1.md",
@@ -370,6 +1665,16 @@
     "sha256": "78b90f489c596e986ce27074caea9742e7f205b8d3e51581681be344a46bc9ce"
   },
   {
+    "file": "docs/WORK-REPORT-2026-11-30.md",
+    "bytes": 19741,
+    "sha256": "6998b93691fee48981b40c096b5badab727eb6bf07d086f53bd0d4b8a98ebd98"
+  },
+  {
+    "file": "docs/licenses/KFGQPC-UthmanicHafs-license.txt",
+    "bytes": 2048,
+    "sha256": "593e4c796baf3adab54017c95c552ea2b53dda8c943f6e19907879f11b4ca5cc"
+  },
+  {
     "file": "docs/licenses/amiri-OFL.txt",
     "bytes": 4690,
     "sha256": "1833b55414d413b07e5b4ea64710c2832ad4cb2a24484d30febdf992819b09ed"
@@ -381,8 +1686,8 @@
   },
   {
     "file": "index.html",
-    "bytes": 1608398,
-    "sha256": "6711d94bc7a1d1d1ede034e0d66b1062de3acd4394f3c1f06367670c0904f002"
+    "bytes": 62260,
+    "sha256": "e6dee70ce89a581cee4ddecc76a20cb8e46cf904a3a9ccbab311d092f6ff0623"
   },
   {
     "file": "kitab_al_tawhid.pdf",
@@ -392,12 +1697,32 @@
   {
     "file": "package-lock.json",
     "bytes": 22650,
-    "sha256": "6f7382ce65fb3b3b2de53155e82189b568656f47f2d755ba001f967e6385c43e"
+    "sha256": "cdee5ccbcf42fc85ab878b5ff4e31289b4b5a83de709b53ef812056bd7332d18"
   },
   {
     "file": "package.json",
-    "bytes": 1186,
-    "sha256": "8555914870334a330ea2e6a7a7f83dc50ddc5397b9450058503d55e355984771"
+    "bytes": 1239,
+    "sha256": "066fac71089d18ff2a5fab7406f34d5a18aec4b2c9d129112ed5058f9d383c87"
+  },
+  {
+    "file": "portable-admin.html",
+    "bytes": 830815,
+    "sha256": "2f251cb546831307c9965944dadff4b5ce06b5e8d2efc324d6d4dc97951b905b"
+  },
+  {
+    "file": "portable-index.html",
+    "bytes": 1794912,
+    "sha256": "08abf63eac913f42b973b6a21e81551e80a3171e5d5e5f36340df016da006fee"
+  },
+  {
+    "file": "portable-reader.html",
+    "bytes": 661561,
+    "sha256": "c62d7f24364ffb188fb5c3534141891182407e498058a008036f1522ede5ad30"
+  },
+  {
+    "file": "portable-seerah.html",
+    "bytes": 627890,
+    "sha256": "be317ecd7895b45ae27a3a7719868b1b7080050ef7ed6dd5b077e688348108c6"
   },
   {
     "file": "quran.pdf",
@@ -406,13 +1731,18 @@
   },
   {
     "file": "reader.html",
-    "bytes": 531232,
-    "sha256": "e1b9859891bb3643896638ef527f0d279f43acd88203c0d6de94127fbe147d0f"
+    "bytes": 4673,
+    "sha256": "93b1a0ff31cacbdf23cdd460a396575673a93e9bb4de37e7cf286576501e23de"
   },
   {
     "file": "scripts/build_portable.py",
-    "bytes": 8340,
-    "sha256": "d73ce183f3acaf8f8aec455dfd01f5e1dc07501b311f5b5a82410156e537c261"
+    "bytes": 11523,
+    "sha256": "193716a56fb16b8e01c158db4ada329cc532c8b2eceb53abaf6551100e1360c1"
+  },
+  {
+    "file": "scripts/home-markup.cjs",
+    "bytes": 533,
+    "sha256": "5848288a1e43b8db994deda1bc26cf7c6a7a217ad1865c7487e9d0cfaa38d2ef"
   },
   {
     "file": "scripts/localization_inventory.cjs",
@@ -421,13 +1751,13 @@
   },
   {
     "file": "scripts/package_release.py",
-    "bytes": 2692,
-    "sha256": "dfea7bfe6b4a1424d552f0823f461a865e36b1cd1c20b2cae225be5344112f7d"
+    "bytes": 3050,
+    "sha256": "8e382bfeaa0471ea35fa4de35ae01e3e5d32118d5a06114415df3293b00948d6"
   },
   {
     "file": "seerah.html",
-    "bytes": 497684,
-    "sha256": "d3390c067b84db73f44cbc0c9e1e887c76910d92e17856e0f525bde221ce87bd"
+    "bytes": 6526,
+    "sha256": "9d7df299def2ee498f0699aeb011c8502a6877d194becf92c41d885233c9424f"
   },
   {
     "file": "source-pages/admin.html",
@@ -436,18 +1766,18 @@
   },
   {
     "file": "source-pages/index.html",
-    "bytes": 56229,
-    "sha256": "f844f50b82929a9c6fbe77c8050cb37334296fb5f0df13994e5df79d86e1fab8"
+    "bytes": 56986,
+    "sha256": "283b2a5fcfb3b7320ba3bc12083f844ecb5b76170aa89c3f6e272b498635d2e2"
   },
   {
     "file": "source-pages/reader.html",
-    "bytes": 2721,
-    "sha256": "fa2d67a0684c7b2738d1d636b8bb746a80d291157426df463bcba8d2cb8b79a8"
+    "bytes": 4242,
+    "sha256": "bb870c81a8c0eb4b2abde90eb76990fb3d55eb062775a0072f41d2db295f9b67"
   },
   {
     "file": "source-pages/seerah.html",
-    "bytes": 4371,
-    "sha256": "4b8002b76d8dc6e2c1a075c52b042dcca24583700182832ec286b5ed0b802f8c"
+    "bytes": 5979,
+    "sha256": "fc59154ef3eb2c16f76990dfb0e35c8f2d54f68be0dfb1ac883f1bd089cd55a6"
   },
   {
     "file": "supabase/config.toml",
@@ -456,8 +1786,8 @@
   },
   {
     "file": "supabase/functions/_shared/runtime.ts",
-    "bytes": 10200,
-    "sha256": "8b5f5d3f763a4ecb925704d42c4fbf859a3997def5e14607056a97800dbb45d8"
+    "bytes": 10134,
+    "sha256": "e5f1db5f59141114267d4f1bf8e75a74c4d5d2b568d0e924f721343d9fd5daad"
   },
   {
     "file": "supabase/functions/zad-access-check/index.ts",
@@ -540,6 +1870,11 @@
     "sha256": "1a1df3be68ae2c06e97a95ceaafd6054b243abf1f26a025c12547d4c9dc46ff8"
   },
   {
+    "file": "supabase/proposed/20261130_revoke_admin_verify_client_access.sql",
+    "bytes": 1011,
+    "sha256": "489ddc670709adcac9eb181fe3bb58f515cc215a02b15201b125fccf003cff90"
+  },
+  {
     "file": "tests/backend-contracts.cjs",
     "bytes": 8444,
     "sha256": "93a4de87e21d87e30776ef75c6ad08f9b0d83c1d4b87594c25ed400e9dc8ab40"
@@ -566,8 +1901,8 @@
   },
   {
     "file": "tests/backend-security.cjs",
-    "bytes": 4360,
-    "sha256": "3fd3f496b9c367a2f71adda8fef508c3d04a5f3681dcd50d942a3e0fd566ef5b"
+    "bytes": 4409,
+    "sha256": "f4582e45fb0d9ab8b1dc75d30aa4a1bd58d6bf7afb95638a1e04bc23790cd514"
   },
   {
     "file": "tests/dom-harness.cjs",
@@ -617,17 +1952,27 @@
   {
     "file": "tests/localization-results.json",
     "bytes": 4418,
-    "sha256": "f9b1499b5a49ed8aa664cadc0a6b01d3513672eadd23eae2181fd3268ee2c94e"
+    "sha256": "34bcbf765de5ba633ea8ccd72a2d8acba23e6145383fc4b1bc78bcec1d7c7e52"
   },
   {
     "file": "tests/localization.cjs",
-    "bytes": 10234,
-    "sha256": "abe252dd5da5f922e0dafe8d214f44a1b8601f988e14a52a0f80a6f3d62d150a"
+    "bytes": 10202,
+    "sha256": "a11bc3725cce251037ac1cad233d7d6ea79615231f1e6745ea7d43a8cdd121f2"
+  },
+  {
+    "file": "tests/master-release-results.json",
+    "bytes": 765,
+    "sha256": "96bd6b4d1a1b6874eb88d875b4c3740678d5ca6308333e27ee5ce57004b73900"
+  },
+  {
+    "file": "tests/master-release.cjs",
+    "bytes": 4697,
+    "sha256": "c36cc3164b7a1a6e969c773dcc2c11bb9788c6205ca73ca036800b8e4e2c7113"
   },
   {
     "file": "tests/media-localization-results.json",
     "bytes": 1129,
-    "sha256": "7f3918c28577fa527a41191eb2e4f0fc394bb813fe4cf6fcfe6ece30fce13e5b"
+    "sha256": "bea02a3a5455a663dae45d68d325ae624da75c8250013e11d357e2adb3a7fba4"
   },
   {
     "file": "tests/media-localization.cjs",
@@ -641,23 +1986,23 @@
   },
   {
     "file": "tests/owner-social-ui-results.json",
-    "bytes": 1499,
-    "sha256": "22e3b4f4941370d87dab202505ed5377ea30735802ab5552bef4cb9caebcb74c"
+    "bytes": 1498,
+    "sha256": "b676149ab6e0c046c2d8a1a069ffcb9ebc62d7b3e4f7aa10b0ac6e555b3bf6a8"
   },
   {
     "file": "tests/owner-social-ui.cjs",
-    "bytes": 10691,
-    "sha256": "ea2c2476ab6b2677fab37bc8dcd7faa457e49de995ea72b1904619cef77b66e9"
+    "bytes": 10900,
+    "sha256": "a4d4eee162815a0c77614fa82119ba1a32ced972744955525c63c67e8fa80b0b"
   },
   {
     "file": "tests/palettes-paths-results.json",
     "bytes": 65189,
-    "sha256": "dd11c2d2479316358465ee31eedbe0f125eba0e676d4f041990b67e53f426a3e"
+    "sha256": "6ad4f7ca0192533b9238c39bcf330e38489b4d15fcd4895960c2ecfa7510f8d6"
   },
   {
     "file": "tests/palettes-paths.cjs",
-    "bytes": 5482,
-    "sha256": "1e031ae1124bc66db2bd2175a8af5a24d9434315492a4adacc8e75f1de5d1086"
+    "bytes": 5486,
+    "sha256": "21bc005d390b06be1fd7de2140b15a57df9aa69206fedcac2d3d76f68aa14695"
   },
   {
     "file": "tests/premium-responsive.html",
@@ -682,7 +2027,7 @@
   {
     "file": "tests/quran-integrity-results.json",
     "bytes": 1252,
-    "sha256": "c90eecd13d017e67d023ab7e9eb82cb2f5fbd2c64fdff2aecd0d937fabac79c8"
+    "sha256": "444fc995b31f7045a23f19e339f75a2e39637bec88566cf99fd0406e6d66ea20"
   },
   {
     "file": "tests/quran-integrity.cjs",
@@ -690,9 +2035,14 @@
     "sha256": "a8dbb836822bb377e25fb642d11be4b85d7b0a3497fe87d2d19e160a1d08f141"
   },
   {
+    "file": "tests/reference-audit.py",
+    "bytes": 4631,
+    "sha256": "a1339aedd0fb2bd6fa809b28186150d95f649239c835f26458b67453825ee5a7"
+  },
+  {
     "file": "tests/regression.cjs",
-    "bytes": 24199,
-    "sha256": "42fcbbf9380671623f15e2ab10eff1d9c0bfa3ec6dbc621640ad6c83569c5b98"
+    "bytes": 24226,
+    "sha256": "bc9a466bb6d06ff2b1129a77461232f5fdef889ff49e5b8280321729e2660d09"
   },
   {
     "file": "tests/results.json",
@@ -701,18 +2051,18 @@
   },
   {
     "file": "tests/rouh-gateway-results.json",
-    "bytes": 8389,
-    "sha256": "bb153b77ee08695d60e3190b79a8a3a50e2bf545880ab25154de4216a77a32f0"
+    "bytes": 16594,
+    "sha256": "d083344e810215e56deedec68fc77c16169e8dd773878da32b718415fac01b11"
   },
   {
     "file": "tests/rouh-gateway.cjs",
-    "bytes": 14934,
-    "sha256": "9c6b844f1040e1301d0289dfe7acdc77932a3ee9e1a9a514cd836bbf08139436"
+    "bytes": 15094,
+    "sha256": "d204cfb66fcecdb135ffc8bccc3ecdd3ca1cf77a643ca1792d67bf58c3a6239d"
   },
   {
     "file": "tests/scoped-colors-results.json",
     "bytes": 1105,
-    "sha256": "6e059b5e42d92093d438ebca3f832042e714c495fdeaa296d341b992bd5b435d"
+    "sha256": "1f7ae3c28a624fec20d3b85b3c61f36deb485a972142b0e97a65893fa0bb1d07"
   },
   {
     "file": "tests/scoped-colors.cjs",
@@ -721,8 +2071,8 @@
   },
   {
     "file": "tests/static-check.cjs",
-    "bytes": 7858,
-    "sha256": "52d6186f701683c6b52d550f24009d50e09484f82666287761d7080174e04cf4"
+    "bytes": 8383,
+    "sha256": "7729fa5f42aad6b3b306b4365fd08e3e2bd5316eb3d9bc22b2fabad4a7d43c31"
   },
   {
     "file": "tests/static-results.json",
@@ -821,8 +2171,8 @@
   },
   {
     "file": "tests/wird-reader/tajweed-class-inventory.json",
-    "bytes": 5109,
-    "sha256": "e9e2fb7b0cf6bc9cccf3190c1b2f4639ac96d317b3252020a0dbb6ac43a348c0"
+    "bytes": 7263,
+    "sha256": "42b776c3e055febab5ec16b7362ba222c4043d9e8680e4ef10ed8017fd50a8a2"
   },
   {
     "file": "tests/wird-reader/tajweed-colors.json",
@@ -831,18 +2181,18 @@
   },
   {
     "file": "tests/wird-reader/translation-keys.json",
-    "bytes": 4385,
-    "sha256": "214d978450d2d2796951e118a351d7302ba325ee3095f5399c204ead8b795645"
+    "bytes": 5725,
+    "sha256": "c8daa21e11b082b056f73f06d817902ae75cbf3f52419ed4003da1d768756006"
   },
   {
     "file": "tests/wird-reader-results.json",
-    "bytes": 4319,
-    "sha256": "ffb1c2118d828353b6ac67a994b32be799b4fc27742f705f05fcbc7062205415"
+    "bytes": 4383,
+    "sha256": "af0efceed06c6ef9de5d4b85db831db40efc4a1e8f9d19676315bb8e0afc59b4"
   },
   {
     "file": "tests/wird-reader.cjs",
-    "bytes": 19730,
-    "sha256": "13a57558b687045d846e3317d6091a1a35dd93e2437224ac6f770b62d259167e"
+    "bytes": 21164,
+    "sha256": "bf0ad8391240130b832a3c83bc98e90b6c2e1aa490b07a9b0f877c0ec461902b"
   },
   {
     "file": "thalathat_al_usul.pdf",

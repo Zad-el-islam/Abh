@@ -69,3 +69,87 @@
 .rouhFeatured{align-items:center;background:var(--tint);border:1px solid var(--line)}.rouhFeatured .rouhCopy{padding:clamp(18px,3vw,35px)}.rouhFeatured .rouhCopy h3{font-size:clamp(1.22rem,2vw,1.68rem)}
 .rouhActions{gap:6px 10px}.rouhActions a{min-height:40px;display:inline-flex;align-items:center}.rouhActions button:focus-visible{outline-offset:-2px}
 @media(min-width:1010px){.rouhGrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+/* Zad El-Islam identity layer (2.5.0): warm ivory surfaces, charcoal text, one restrained accent per palette.
+   Uses only semantic tokens, so all seven palettes and both themes inherit it. Quran text is not touched. */
+:root{
+  --id-ivory:color-mix(in srgb,var(--color-bg) 82%,#f6efe1);
+  --id-hair:color-mix(in srgb,var(--color-border) 70%,transparent);
+  --id-ease:cubic-bezier(.2,.7,.2,1);
+  --id-nav-h:64px;
+}
+:root[data-theme=dark]{--id-ivory:var(--color-bg)}
+body{background:var(--id-ivory);background-image:radial-gradient(1200px 420px at 50% -120px,color-mix(in srgb,var(--color-brand) 9%,transparent),transparent 70%);background-repeat:no-repeat}
+/* Header: quiet, hairline, no heavy top bar */
+.site-header{border-block-start:0;border-block-end:1px solid var(--id-hair);background:var(--color-surface);position:sticky;inset-block-start:0;z-index:40}
+.site-brand strong{letter-spacing:0}
+.primary-nav{background:transparent;gap:2px;padding:0}
+.primary-nav a{border-radius:10px;color:var(--color-muted);transition:color .18s var(--id-ease),background .18s var(--id-ease)}
+.primary-nav a:hover{background:var(--color-surface-alt);color:var(--color-text)}
+.primary-nav a[aria-current=page]{background:transparent;box-shadow:inset 0 -2px 0 var(--color-accent);border-radius:0;color:var(--color-text);font-weight:700}
+/* Hero: calm editorial block, art kept but framed, no loud gradient */
+.riwaq-hero{border-radius:20px;border:1px solid var(--id-hair);background:linear-gradient(135deg,var(--color-surface) 0%,color-mix(in srgb,var(--color-surface-alt) 70%,var(--color-surface)) 100%);box-shadow:0 1px 0 #fff8 inset,0 30px 70px -40px color-mix(in srgb,var(--color-brand) 45%,transparent)}
+.riwaq-copy h1{font-size:clamp(2.5rem,5vw,4.6rem);letter-spacing:-.01em}
+.riwaq-copy h1 span+span{color:var(--color-brand)}
+.riwaq-kicker{letter-spacing:.04em}
+.riwaq-actions .button{border-radius:12px;min-height:50px;font-weight:700;background:var(--color-brand);color:var(--color-surface);border-color:var(--color-brand);transition:transform .18s var(--id-ease),background .18s}
+.riwaq-actions .button:hover{background:var(--color-brand-hover);color:var(--color-surface);transform:translateY(-1px)}
+.riwaq-actions .riwaq-secondary{background:transparent;color:var(--color-text);border-color:var(--color-border)}
+.riwaq-actions .riwaq-secondary:hover{background:var(--color-surface-alt);color:var(--color-text)}
+.riwaq-art{border-radius:16px;overflow:hidden;margin:14px}
+/* Four equal gateways: one row on wide screens, numbered, flat cards with a single accent edge */
+.gateway-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+@media(max-width:1100px){.gateway-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.gateway-grid{grid-template-columns:1fr;gap:10px}}
+.gateway-card{border-radius:16px;background:var(--color-surface);border:1px solid var(--id-hair);padding:22px;grid-template-columns:1fr;transition:transform .2s var(--id-ease),border-color .2s,box-shadow .2s}
+.gateway-card-top{grid-column:1;grid-row:1;justify-content:space-between;width:100%;flex-direction:row}
+.gateway-card h2{grid-row:2;grid-column:1;font-size:1.7rem}
+.gateway-card p{grid-row:3;grid-column:1;color:var(--color-muted)}
+.gateway-card .gateway-topics{grid-row:4;grid-column:1}
+.gateway-card .gateway-open{grid-row:5;grid-column:1}
+.gateway-emblem{width:52px;border-radius:14px}
+.gateway-number{color:var(--color-muted);letter-spacing:.08em}
+.gateway-card:hover,.gateway-card:focus-within{transform:translateY(-3px);box-shadow:0 24px 40px -28px color-mix(in srgb,var(--gate,var(--color-brand)) 60%,transparent)}
+.section-label h2{letter-spacing:-.01em}
+/* Cards and controls elsewhere: smaller radius, hairlines instead of shadows */
+.card,.module-card,.panel{border-color:var(--id-hair)}
+button,.button{transition:background .18s var(--id-ease),border-color .18s,transform .18s var(--id-ease)}
+:focus-visible{outline:3px solid color-mix(in srgb,var(--color-accent) 80%,var(--color-text));outline-offset:3px;border-radius:6px}
+/* Mobile: primary navigation becomes a bottom tab bar (app feel, thumb reach, safe-area aware) */
+@media(max-width:680px){
+  body{padding-block-end:calc(var(--id-nav-h) + env(safe-area-inset-bottom))}
+  .site-header{backdrop-filter:none;-webkit-backdrop-filter:none}
+  .site-header .header-inner{flex-wrap:nowrap;justify-content:space-between;min-height:56px}
+  .primary-nav{position:fixed;inset-inline:0;inset-block-end:0;z-index:60;display:grid;grid-template-columns:repeat(5,1fr);gap:0;height:calc(var(--id-nav-h) + env(safe-area-inset-bottom));padding:0 4px env(safe-area-inset-bottom);background:var(--color-surface);border-block-start:1px solid var(--id-hair);overflow:visible;border-radius:0;margin:0}
+  .primary-nav a{flex-direction:column;justify-content:center;min-height:56px;padding:6px 2px;font-size:.74rem;line-height:1.25;text-align:center;border-radius:12px;white-space:normal}
+  .primary-nav a[aria-current=page]{box-shadow:none;background:color-mix(in srgb,var(--color-brand) 13%,transparent);color:var(--color-brand);border-radius:12px}
+  .greeting-note,.site-toast,.heartToast{bottom:calc(var(--id-nav-h) + env(safe-area-inset-bottom) + 12px)}
+  .riwaq-hero{grid-template-columns:1fr;min-height:0;border-radius:18px}
+  .riwaq-copy{padding:26px 22px 8px}
+  .riwaq-copy h1{font-size:2.35rem}
+  .riwaq-art{min-height:190px;margin:8px 12px 12px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.gateway-card:hover{transform:none}}
+
+/* Zad Talk on phones: one clip per screen with snap scrolling (reel-style). Desktop keeps the card grid. */
+@media(max-width:650px){
+  .zadTalkFeedShell{display:block;height:calc(100dvh - var(--id-nav-h) - 215px);min-height:400px;overflow-y:auto;overscroll-behavior-y:contain;scroll-snap-type:y mandatory;scrollbar-width:none}
+  .zadTalkFeedShell::-webkit-scrollbar{display:none}
+  .zadTalkClip{height:100%;min-height:100%;max-width:none;scroll-snap-align:start;scroll-snap-stop:always;margin:0 0 10px;border-radius:16px;overflow:hidden}
+  .zadTalkClip video{height:100%;max-height:none;aspect-ratio:auto;object-fit:contain}
+}
+@media(min-width:651px){
+  .zadTalkClip{grid-template-columns:minmax(0,1.1fr) minmax(220px,.9fr);grid-template-rows:auto auto 1fr;max-width:760px;overflow:hidden}
+  .zadTalkFeedShell{height:auto;min-height:0;overflow:visible;scroll-snap-type:none;max-width:1100px}
+  .zadTalkClip{height:auto;min-height:0}
+  .zadTalkClip video{grid-row:1 / 4;height:auto;max-height:min(70vh,560px);aspect-ratio:9/14}
+  .zadTalkClipOverlay{grid-row:1;align-self:start;padding:22px 20px 10px}
+  .ztActionRail{grid-row:2;align-self:start;padding:0 20px 20px}
+}
+@media(max-width:650px){
+  .zadTalkClip{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto auto}
+  .zadTalkClip video{grid-column:1;grid-row:1}
+  .zadTalkClipOverlay{grid-column:1;grid-row:2;padding:10px 14px 4px}
+  .ztActionRail{grid-column:1;grid-row:3;flex-direction:row;justify-content:space-around;align-self:auto;padding:4px 10px 10px}
+  .ztAction{width:auto;flex:1}
+}

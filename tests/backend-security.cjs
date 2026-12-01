@@ -13,7 +13,7 @@ const request=(body,headers={})=>new Request('https://test.invalid',{method:'POS
 (async()=>{
  await test('CORS validates the complete origin, including preflight',async()=>{
   runtime.serve(async()=>({ok:true}));
-  for(const origin of ['null','http://localhost.evil.test','http://127.0.0.1.evil.test','https://zad-el-islam.github.io.evil.test']){
+  for(const origin of ['null','http://localhost:54321','http://127.0.0.1:3000','http://localhost.evil.test','http://127.0.0.1.evil.test','https://zad-el-islam.github.io.evil.test']){
    const r=await handler(new Request('https://test.invalid',{method:'OPTIONS',headers:{Origin:origin}}));assert.equal(r.status,403);assert.equal(r.headers.get('access-control-allow-origin'),null);
   }
   assert.equal((await handler(new Request('https://test.invalid',{method:'OPTIONS',headers:{Origin:'https://zad-el-islam.github.io'}}))).status,204);

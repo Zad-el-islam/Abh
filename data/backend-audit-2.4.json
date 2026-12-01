@@ -1,0 +1,96 @@
+{
+  "edition": "2.4.0",
+  "readOnlySnapshot": "2026-11-27",
+  "status": "ACTIVE_HEALTHY",
+  "publicTablesRls": {
+    "enabled": 15,
+    "total": 15
+  },
+  "activeEdgeFunctions": 12,
+  "buckets": {
+    "zad-talk-media": "private",
+    "zad-profile-avatars": "public"
+  },
+  "publicApi": {
+    "/auth/v1/settings GET": {
+      "http": 200,
+      "allowedOrigin": "https://zad-el-islam.github.io",
+      "signupEnabled": true,
+      "emailEnabled": true,
+      "anonymousSignIns": false
+    },
+    "/functions/v1/zad-talk-feed POST": {
+      "http": 200,
+      "allowedOrigin": "https://zad-el-islam.github.io",
+      "ok": true,
+      "count": 2,
+      "keys": [
+        "creator_avatar",
+        "creator_name",
+        "creator_user_id",
+        "creator_username",
+        "description",
+        "id",
+        "media_url",
+        "published_at",
+        "storage_path",
+        "submitter_name",
+        "submitter_user_id",
+        "title"
+      ],
+      "topLevelKeys": [
+        "has_more",
+        "items",
+        "next_offset",
+        "ok",
+        "profile"
+      ]
+    },
+    "/functions/v1/zad-talk-leaderboard POST": {
+      "http": 200,
+      "allowedOrigin": "https://zad-el-islam.github.io",
+      "ok": true,
+      "count": 3,
+      "keys": [
+        "avatar_url",
+        "comment_count",
+        "display_name",
+        "like_count",
+        "score",
+        "share_count",
+        "user_id",
+        "username",
+        "video_count"
+      ],
+      "topLevelKeys": [
+        "formula",
+        "ok",
+        "users"
+      ],
+      "nonBlankDisplay": 3,
+      "nonBlankUsername": 3
+    },
+    "/functions/v1/zad-talk-feed OPTIONS": {
+      "http": 204,
+      "allowedOrigin": "https://zad-el-islam.github.io"
+    }
+  },
+  "advisoryCounts": {
+    "rls_enabled_no_policy": 12,
+    "anon_security_definer_function_executable": 4,
+    "authenticated_security_definer_function_executable": 8,
+    "auth_leaked_password_protection": 1
+  },
+  "deployedChanges": [],
+  "accountChanges": [],
+  "migrationsApplied": [],
+  "sourceChange": "Remove local development origins from Edge runtime CORS allowlist; normal tests allow the two configured HTTPS Pages origins only. Reviewed source only, not deployed.",
+  "untestedLive": [
+    "Sign-up or credential sign-in",
+    "role changes",
+    "moderation or deletion",
+    "upload or private object access as a test user",
+    "writing comments/replies/likes"
+  ],
+  "notes": "Counts and field names only; no personal records or signed URLs."
+}

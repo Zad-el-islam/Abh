@@ -98,11 +98,10 @@
   margin-top: 20px;
   overflow: hidden;
 }
-.v22QTrack i {
-  display: block;
-  height: 100%;
-  background: var(--color-brand);
-}
+.v22QTrack {display:block; width:100%; border:0; appearance:none; accent-color:var(--color-brand)}
+.v22QTrack::-webkit-progress-bar {background:var(--line)}
+.v22QTrack::-webkit-progress-value {background:var(--color-brand)}
+.v22QTrack::-moz-progress-bar {background:var(--color-brand)}
 #v22TajweedLegend {
   display: none;
   padding: 16px;
@@ -632,7 +631,7 @@ tajweed.idgh_ghn,tajweed.idgh_w_ghn,tajweed.idgh_mus,tajweed.idgh_mus_shfw {
   position: static;
   transform: none;
   vertical-align: baseline;
-  font-family: var(--font-quran);
+  font-family: Amiri,'Traditional Arabic',serif; /* verse-number badge keeps its plain numerals */
   font-size: .55em;
   font-weight: 400;
   line-height: 1.9;
@@ -796,10 +795,7 @@ tajweed.idgh_ghn,tajweed.idgh_w_ghn,tajweed.idgh_mus,tajweed.idgh_mus_shfw {
   word-spacing: inherit;
   vertical-align: baseline;
 }
-#wirdModule .wird-mushaf-text .wird-verse-text[data-quran-font="opening"] {
-  font-family: 'Zad Sans', Tahoma, sans-serif;
-  font-weight: 400;
-}
+/* Opening letters (e.g. Alif Lam Mim) now use the Quran.com font like every other verse. */
 
 /* Change the furniture around the text; keep verse shaping, openings and Tajweed geometry intact. */
 #wirdModule #v22ReaderWorkspace{border:1px solid var(--line);border-radius:18px;background:var(--card);padding:clamp(12px,3vw,34px)}

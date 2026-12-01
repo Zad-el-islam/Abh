@@ -70,8 +70,17 @@ check('HTML IDs are unique, document language is Arabic, and local links/assets 
       const local = decodeURIComponent(value.split(/[?#]/)[0]);
       assert(fs.existsSync(path.join(root, local)), `${file}: missing ${local}`);
     }
-    assert.equal(doc.documentElement.dataset.portableBuild, '1', `${file}: expected a portable build`);
-    assert.equal(doc.querySelectorAll('script[src],link[rel="stylesheet"]').length, 0, `${file}: application assets must be embedded`);
+    assert(!doc.documentElement.hasAttribute('data-portable-build'));
+    const assets=[...doc.querySelectorAll('script[src],link[rel="stylesheet"]')];
+    assert(assets.length>=3, file+' must share cacheable application resources');
+    for(const el of assets){
+      const url=el.getAttribute('src')||el.getAttribute('href');
+      assert.match(url,/^assets\/pages\/[a-z-]+\.[a-f0-9]{16}\.(?:js|css)$/);
+      const buf=fs.readFileSync(path.join(root,url));
+      assert.equal(el.integrity || el.getAttribute('integrity'),'sha384-'+crypto.createHash('sha384').update(buf).digest('base64'));
+      if(url.endsWith('.js')) parser.parse(buf.toString());
+    }
+    assert.equal(doc.querySelectorAll('script:not([src]),style').length,0,'hosted editorial pages have no inline code');
     const sourceDoc = new JSDOM(read('source-pages/' + file));
     assert.equal(sourceDoc.window.document.querySelectorAll('script:not([src])').length, 0, `${file}: keep editable templates modular`);
     sourceDoc.window.close();
@@ -80,7 +89,7 @@ check('HTML IDs are unique, document language is Arabic, and local links/assets 
 });
 check('Portable pages embed valid CSS/JS/fonts/icons and strict-page CSP hashes match exactly', () => {
   for (const file of ['index.html', 'admin.html', 'reader.html', 'seerah.html']) {
-    const dom = new JSDOM(read(file)), doc = dom.window.document;
+    const dom = new JSDOM(read('portable-'+file)), doc = dom.window.document;
     const policy = new Map(doc.querySelector('meta[http-equiv="Content-Security-Policy"]').content.split(';').map(v => v.trim().split(/\s+/)).map(([key, ...values]) => [key, values]));
     for (const [selector, directive] of [['script', 'script-src'], ['style', 'style-src']]) {
       const values = policy.get(directive) || [];
@@ -91,7 +100,7 @@ check('Portable pages embed valid CSS/JS/fonts/icons and strict-page CSP hashes 
         const hash = "'sha256-" + crypto.createHash('sha256').update(el.textContent).digest('base64') + "'";
         assert(values.includes("'unsafe-inline'") || values.includes(hash), `${file}: CSP would block ${el.dataset.source}`);
       }
-      if (file !== 'index.html') assert(!values.includes("'unsafe-inline'"), `${file}: retain strict-page policy`);
+      assert(!values.includes("'unsafe-inline'"), `${file}: retain strict-page policy`);
     }
     assert(policy.get('font-src').includes('data:'));
     assert(doc.querySelector('style').textContent.includes('data:font/woff2;base64,'));

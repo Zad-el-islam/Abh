@@ -66,13 +66,13 @@
     "es": "Qalqala (eco)"
   },
   "quran-reader.wird-tafkhim": {
-    "ar": "التفخيم",
-    "en": "Tafkhim (heavy)",
-    "fr": "Tafkhim (emphase)",
-    "id": "Tafkhim (tebal)",
-    "tr": "Tefhim (kalın okuma)",
-    "ur": "تفخیم",
-    "es": "Tafkhim (énfasis)"
+    "ar": "التفخيم (حروف خ ص ض غ ط ق ظ، قاعدة من التطبيق)",
+    "en": "Tafkhim (letters خ ص ض غ ط ق ظ, the app's own rule)",
+    "fr": "Tafkhim (lettres خ ص ض غ ط ق ظ, règle propre à l'application)",
+    "id": "Tafkhim (huruf خ ص ض غ ط ق ظ, aturan dari aplikasi)",
+    "tr": "Tefhim (خ ص ض غ ط ق ظ harfleri, uygulamanın kendi kuralı)",
+    "ur": "تفخیم (حروف خ ص ض غ ط ق ظ، ایپ کا اپنا قاعدہ)",
+    "es": "Tafkhim (letras خ ص ض غ ط ق ظ, regla propia de la app)"
   },
   "quran-reader.wird-fallback": {
     "ar": "تعذر تحميل ألوان التجويد كاملةً؛ تُعرض الآيات غير المتاحة بدون تلوين.",
@@ -82,6 +82,15 @@
     "tr": "Bazı tecvid renkleri yüklenemedi. İlgili ayetler renksiz Osmanî metinle gösteriliyor.",
     "ur": "تجوید کے بعض رنگ لوڈ نہیں ہو سکے۔ متعلقہ آیات بغیر رنگ کے رسمِ عثمانی میں دکھائی جا رہی ہیں۔",
     "es": "No se pudieron cargar algunos colores de tajwid. Los versículos afectados conservan el texto uthmani sin colores."
+  },
+  "quran-reader.wird-provider": {
+    "ar": "وضع التجويد يعرض نص Quran.com بألوانه. قد يختلف الرسم عن النص العادي في بعض العلامات. نص المصحف الأصلي في التطبيق لم يتغير.",
+    "en": "Tajweed mode shows Quran.com text with its colors. Some marks may be written differently from the plain text. The app's own Quran text is unchanged.",
+    "fr": "Le mode tajwid affiche le texte de Quran.com avec ses couleurs. Certains signes peuvent différer du texte simple. Le texte coranique de l'application n'est pas modifié.",
+    "id": "Mode tajwid menampilkan teks Quran.com berwarna. Beberapa tanda bisa berbeda dari teks biasa. Teks Al-Qur'an di aplikasi tidak diubah.",
+    "tr": "Tecvid modu Quran.com metnini renkleriyle gösterir. Bazı işaretler düz metinden farklı yazılmış olabilir. Uygulamanın kendi Kur'an metni değişmedi.",
+    "ur": "تجوید موڈ Quran.com کا متن رنگوں کے ساتھ دکھاتا ہے۔ بعض علامات سادہ متن سے مختلف ہو سکتی ہیں۔ ایپ کا اپنا قرآنی متن تبدیل نہیں ہوا۔",
+    "es": "El modo tajwid muestra el texto de Quran.com con sus colores. Algunas marcas pueden diferir del texto simple. El texto coránico de la app no se modifica."
   },
   "quran-reader.wird-legend": {
     "ar": "ألوان التجويد",
@@ -284,12 +293,14 @@
 
   /* ===== Quran API helpers ===== */
   const qCache = new Map();
+  let tajweedDeniedUntil = 0;
   async function translations(ch, code) {
     return ZadQuranSources.translations(ch, code);
   }
   async function tajweed(ch) {
     ch = Number(ch);
     if (qCache.has(ch)) return qCache.get(ch);
+    if (Date.now() < tajweedDeniedUntil) return new Map();
     const pending = (async () => {
       const map = new Map(), rejected = new Set(), visitedPages = new Set();
       const chapter = quran.surahs.find(s => Number(s.number) === ch);
@@ -303,7 +314,10 @@
           url.searchParams.set('chapter_number', String(ch));
           if (page > 1) url.searchParams.set('page', String(page));
           const response = await Zad.fetch(url.href, {cache: 'force-cache'});
-          if (!response.ok) break;
+          if (!response.ok) {
+            if (response.status === 401 || response.status === 403) tajweedDeniedUntil = Date.now() + 10 * 60 * 1000;
+            break;
+          }
           const json = await response.json();
           if (!Array.isArray(json.verses)) break;
           // Identity comes only from verse_key. A bad/missing record must not
@@ -334,14 +348,14 @@
   // API madda_permissible also covers permitted stopping lengths, not only separated madd.
   const TAJWEED_RULES = Object.freeze({
     ham_wasl: 'silent', slnt: 'silent', laam_shamsiyah: 'silent',
-    idgh_w_ghn: 'silent', idgham_wo_ghunnah: 'silent', idgh_mus: 'silent',
+    idgh_w_ghn: 'silent', idgham_wo_ghunnah: 'silent', idgh_mus: 'silent', idgham_mutajanisayn: 'silent', idgham_mutaqaribayn: 'silent',
     madda_normal: 'normal-madd', madda_permissible: 'separated-madd',
-    madda_obligatory: 'connected-madd', madda_necessary: 'necessary-madd',
+    madda_obligatory: 'connected-madd', madda_obligatory_mottasel: 'connected-madd', madda_obligatory_monfasel: 'separated-madd', madda_necessary: 'necessary-madd',
     ghn: 'ghunnah-ikhfa', ghunnah: 'ghunnah-ikhfa',
-    ikhf: 'ghunnah-ikhfa', ikhfa: 'ghunnah-ikhfa', ikhf_shfw: 'ghunnah-ikhfa',
-    idghm_shfw: 'ghunnah-ikhfa', idgh_ghn: 'ghunnah-ikhfa', idgham_ghunnah: 'ghunnah-ikhfa',
+    ikhf: 'ghunnah-ikhfa', ikhfa: 'ghunnah-ikhfa', ikhf_shfw: 'ghunnah-ikhfa', ikhafa: 'ghunnah-ikhfa', ikhafa_shafawi: 'ghunnah-ikhfa',
+    idghm_shfw: 'ghunnah-ikhfa', idgham_shafawi: 'ghunnah-ikhfa', idgh_ghn: 'ghunnah-ikhfa', idgham_ghunnah: 'ghunnah-ikhfa',
     iqlb: 'ghunnah-ikhfa', iqlab: 'ghunnah-ikhfa',
-    qlq: 'qalqala', qalqalah: 'qalqala', tafkhim: 'tafkhim'
+    qlq: 'qalqala', qalqalah: 'qalqala', qalaqah: 'qalqala', tafkhim: 'tafkhim'
   });
   const ruleLabel = rule => ZadI18n.t('quran-reader.wird-' + rule);
 
@@ -401,7 +415,129 @@
       if (run.nodeType === 3) run.data += char;
       else run.append(document.createTextNode(char));
     }
-    return fragment.textContent === original ? fragment : null;
+    return fragment.textContent === original ? addTafkhim(fragment) : null;
+  }
+
+  // Tajweed mode shows Quran.com's own text (user's choice). The project's Quran text is never edited;
+  // this fragment is built only from the sanitized provider markup and is used for display in this mode.
+  // Display-only mark fixes for Quran.com Tajweed text. Letters are never added, removed or reordered; only marks, signs and spacing characters change.
+  // Each rule was checked against Quran.com's own plain Uthmani text (see docs/WORK-REPORT-2026-11-30.md, 2.7.2).
+  function normalizeProviderMarks(root) {
+    const chars = [];
+    const nodes = [];
+    const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+    for (let n = walker.nextNode(); n; n = walker.nextNode()) {
+      const slnt = !!n.parentElement?.closest('tajweed.slnt');
+      const idx = nodes.push(n) - 1;
+      for (const ch of n.data) chars.push({node: idx, ch, slnt});
+    }
+    chars.forEach(c => { if (c.slnt && c.ch === '\u0652') c.ch = '\u06DF'; });
+    // Apply a regex to the live characters; fn returns the replacement text. Extra characters are inserted next to the match, missing ones are dropped.
+    function apply(re, fn) {
+      let live = chars.filter(c => c.ch !== '');
+      const text = live.map(c => c.ch).join('');
+      const out = [];
+      let m;
+      re.lastIndex = 0;
+      while ((m = re.exec(text))) {
+        if (!m[0].length) { re.lastIndex++; continue; }
+        out.push({start: m.index, len: m[0].length, repl: fn(...m)});
+      }
+      // map text index -> live index (all characters here are single UTF-16 units)
+      for (let k = out.length - 1; k >= 0; k--) {
+        const {start, len, repl} = out[k];
+        for (let i = 0; i < len; i++) live[start + i].ch = i < repl.length ? repl[i] : '';
+        if (repl.length > len) {
+          const last = live[start + len - 1];
+          const extra = repl.slice(len).split('').map(ch => ({node: last.node, ch, slnt: last.slnt}));
+          const pos = chars.indexOf(last);
+          chars.splice(pos + 1, 0, ...extra);
+          live = chars.filter(c => c.ch !== '');
+        }
+      }
+    }
+    const TAN = {'\u064E': '\u064B', '\u064F': '\u064C', '\u0650': '\u064D'};
+    apply(/[\u0672\u066E>]/g, c => c === '\u066E' ? '\u0649' : c === '\u0672' ? '\u0670' : '');
+    apply(/\u0640{2,}/g, () => '\u0640');
+    apply(/[\u064E\u064F\u0650](?=[\u06E2\u06ED])/g, c => TAN[c]);
+    apply(/\u0627((?:[\u064B\u0651]){1,2}[\u06E2\u06ED]?)/g, (a, marks) => marks + '\u0627');
+    apply(/\u0627\u0652/g, () => '\u0627\u06DF');
+    apply(/((?<!\u0633\u0650)[\u0646\u0644]|(?<=\u064A)\u0631)(\u0651?\u064E\u0651?\u0627)\u06DF/g, (a, l, r) => l + r + '\u06E0');
+    apply(/[\u06D6-\u06DA]((?:\u200C?[^\s\u200C\u06D6-\u06DA])+)/g, (a, rest) => rest.replace(/\u200C/g, '') + '\u200C' + a[0]);
+    apply(/(?<=[^\s\u200C])[\u06D6-\u06DA]/g, s => '\u200C' + s);
+    apply(/([\u0649\u0648])([\u064B-\u0654\u0656-\u065F\u0670]*)\u0655/g, (a, seat, marks) => (seat === '\u0649' ? '\u0626' : '\u0624') + marks);
+    apply(/\u0625\u064D\u0650/g, () => '\u0625\u0650');
+    const parts = nodes.map(() => '');
+    chars.forEach(c => { parts[c.node] += c.ch; });
+    nodes.forEach((n, i) => { if (n.data !== parts[i]) n.data = parts[i]; });
+  }
+
+  // Tafkhim is NOT in Quran.com's data. It is the app's own display rule, from the owner's list of heavy letters (خ ص ض غ ط ق ظ).
+  // Rule: every such letter (with its own marks) that Quran.com has not already coloured with a rule of its own is coloured as tafkhim.
+  // Letters already inside a Quran.com rule (for example qalqala on ق ط with sukun, or a silent letter) keep that colour. Letters and marks are never changed.
+  const TAFKHIM_RE = /[\u062E\u0635\u0636\u063A\u0637\u0642\u0638][\u064B-\u065F\u0670\u06D6-\u06ED]*/gu;
+  function addTafkhim(fragment) {
+    const walker = document.createTreeWalker(fragment, NodeFilter.SHOW_TEXT);
+    const targets = [];
+    for (let n = walker.nextNode(); n; n = walker.nextNode()) {
+      let p = n.parentNode, inside = false;
+      while (p && p !== fragment) { if (p.nodeType === 1 && p.tagName === 'TAJWEED') { inside = true; break; } p = p.parentNode; }
+      if (!inside && n.data.search(TAFKHIM_RE) >= 0) targets.push(n);
+    }
+    for (const node of targets) {
+      const out = document.createDocumentFragment();
+      let at = 0;
+      for (const m of node.data.matchAll(TAFKHIM_RE)) {
+        if (m.index > at) out.append(document.createTextNode(node.data.slice(at, m.index)));
+        const el = document.createElement('tajweed');
+        el.className = 'tafkhim';
+        el.dataset.tajweedRule = 'tafkhim';
+        el.dataset.ownRule = 'app';
+        el.title = ruleLabel('tafkhim');
+        el.textContent = m[0];
+        out.append(el);
+        at = m.index + m[0].length;
+      }
+      if (at < node.data.length) out.append(document.createTextNode(node.data.slice(at)));
+      node.replaceWith(out);
+    }
+    return fragment;
+  }
+
+  function providerFragment(markup, ayah) {
+    const doc = new DOMParser().parseFromString(Zad.tajweedHTML(markup), 'text/html');
+    const ends = [...doc.body.querySelectorAll('span.end')];
+    if (ends.length > 1) return null;
+    if (ends.length) {
+      const end = ends[0];
+      const n = [...end.textContent.trim()].map(c => '٠١٢٣٤٥٦٧٨٩'.includes(c) ? '٠١٢٣٤٥٦٧٨٩'.indexOf(c) : c).join('');
+      if (n !== String(ayah.numberInSurah) || end.parentNode !== doc.body || end.nextSibling?.textContent.trim()) return null;
+      if (end.previousSibling?.nodeType === 3) end.previousSibling.textContent = end.previousSibling.textContent.replace(/\s+$/, '');
+      end.remove();
+    }
+    normalizeProviderMarks(doc.body);
+    const fragment = document.createDocumentFragment();
+    let valid = true;
+    function walk(node, target) {
+      // Quran.com's Tajweed markup writes the small (dagger) alif as U+0672; every Hafs-style font draws that code point as a full letter or ring.
+      // Show it as the standard small alif U+0670 (display only, provider verses only; the app's own text is untouched).
+      if (node.nodeType === 3) { target.append(document.createTextNode(node.textContent.replace(/\u0672/g, '\u0670'))); return; }
+      if (node.nodeType !== 1) return;
+      let next = target;
+      if (node.tagName === 'TAJWEED') {
+        const classes = [...node.classList];
+        if (classes.length !== 1 || !Object.hasOwn(TAJWEED_RULES, classes[0])) { valid = false; return; }
+        next = document.createElement('tajweed');
+        next.className = classes[0];
+        next.dataset.tajweedRule = TAJWEED_RULES[classes[0]];
+        next.title = ruleLabel(TAJWEED_RULES[classes[0]]);
+        target.append(next);
+      }
+      for (const child of node.childNodes) walk(child, next);
+    }
+    for (const child of doc.body.childNodes) walk(child, fragment);
+    if (!valid || !fragment.textContent.trim()) return null;
+    return addTafkhim(fragment);
   }
 
   function canonicalUnits(units) {
@@ -636,14 +772,8 @@
     const first = arr[0] || {};
     const surahTitle = first.surahName || surahName(first.surahNumber) || ZadI18n.t("document-reader.355bd9c0e1");
     const rec = getSelectedAyahReciter();
-    const recOptions = [
-      ['husary_mujawwad', 'محمود خليل الحصري — مجوّد'],
-      ['minshawi_mujawwad', 'محمد صديق المنشاوي — مجوّد'],
-      ['muhammad_ayyoub_murattal', 'محمد أيوب — مرتل'],
-      ['yasser_dossari_murattal', 'ياسر الدوسري — مرتل'],
-      ['alafasy_murattal', 'مشاري راشد العفاسي — مرتل']
-    ].map(([v, l]) => `<option value="${v}" ${v===rec?'selected':''}>${l}</option>`).join('');
-    return ("<div class=\"v22QTop\">\n   <div class=\"v22QMetaRow\">\n     <div class=\"zaQuranSurahTitle\"><small>" + ZadI18n.html("gateways.c15b3a94c1") + "</small><strong>" + (esc(surahTitle)) + "</strong></div>\n     <div class=\"v22QMeta\">\n       <span>" + (x(T.pageLabel)) + " " + (digits(m.page)) + "</span>\n       <span>" + (x(T.juzLabel)) + " " + (digits(m.juz)) + "</span>\n       <span>" + (x(T.hizbLabel)) + " " + (digits(m.hizb)) + "</span>\n     </div>\n   </div>\n   <div class=\"v22QModes zaStableQuranControls\">\n     <button type=\"button\" data-toggle=\"tajweed\" aria-pressed=\"" + state.tajweed + "\" class=\"" + (state.tajweed?'active':'') + "\">" + (ruleLabel(state.tajweed ? 'enabled' : 'disabled')) + "</button>\n     <button type=\"button\" class=\"v22Gold\" data-legend aria-controls=\"v22TajweedLegend\" aria-expanded=\"" + state.legendOpen + "\">" + (ruleLabel('legend')) + "</button>\n     <div class=\"zaReaderReciter\">\n       <label for=\"v22AyahReciter\">" + ZadI18n.html("quran-reader.19deea1081") + "</label>\n       <select id=\"v22AyahReciter\" aria-label=\"" + ZadI18n.html("quran-reader.30c636a4e4") + "\">" + (recOptions) + "</select>\n     </div>\n   </div>\n   " + (makeLegend()) + "\n   <div class=\"v22QProgress\">\n     <div class=\"v22QProgressText\">\n       <strong>" + (x(T.today)) + " — " + (x(T.portion)) + " " + (digits(cp)) + " " + (x(T.of)) + " " + (digits(total)) + "</strong>\n       <small>" + (esc(rangeMeta(currentPortionAyahs()))) + "</small>\n     </div>\n     <div class=\"v22QProgressActions\">\n       <select id=\"v22DailyAmount\" aria-label=\"" + ZadI18n.html("quran-reader.ea526c4555") + "\">\n         <option value=\"1\" " + (getDailyAmount()===1?'selected':'') + ">" + (x(T.oneHizb)) + "</option>\n         <option value=\"2\" " + (getDailyAmount()===2?'selected':'') + ">" + (x(T.twoHizb)) + "</option>\n       </select>\n       <button type=\"button\" data-portion=\"-1\">" + (x(T.previous)) + "</button>\n       <button type=\"button\" data-portion=\"1\">" + (x(T.next)) + "</button>\n     </div>\n     <p class=\"reading-progress-note\">" + (ZadI18n.t("quran-reader.aafcc5303b")) + ": " + (digits(completed)) + " / " + (digits(total)) + "</p><div class=\"v22QTrack\" role=\"progressbar\" aria-label=\"" + (ZadI18n.t("quran-reader.3061ffb341")) + "\" aria-valuemin=\"0\" aria-valuemax=\"100\" aria-valuenow=\"" + (Math.round(pct)) + "\"><i style=\"width:" + (pct) + "%\"></i></div>\n   </div>\n </div>")
+    const recOptions = renderAyahReciterOptions();
+    return ("<div class=\"v22QTop\">\n   <div class=\"v22QMetaRow\">\n     <div class=\"zaQuranSurahTitle\"><small>" + ZadI18n.html("gateways.c15b3a94c1") + "</small><strong>" + (esc(surahTitle)) + "</strong></div>\n     <div class=\"v22QMeta\">\n       <span>" + (x(T.pageLabel)) + " " + (digits(m.page)) + "</span>\n       <span>" + (x(T.juzLabel)) + " " + (digits(m.juz)) + "</span>\n       <span>" + (x(T.hizbLabel)) + " " + (digits(m.hizb)) + "</span>\n     </div>\n   </div>\n   <div class=\"v22QModes zaStableQuranControls\">\n     <button type=\"button\" data-toggle=\"tajweed\" aria-pressed=\"" + state.tajweed + "\" class=\"" + (state.tajweed?'active':'') + "\">" + (ruleLabel(state.tajweed ? 'enabled' : 'disabled')) + "</button>\n     <button type=\"button\" class=\"v22Gold\" data-legend aria-controls=\"v22TajweedLegend\" aria-expanded=\"" + state.legendOpen + "\">" + (ruleLabel('legend')) + "</button>\n     <div class=\"zaReaderReciter\">\n       <label for=\"v22AyahReciter\">" + ZadI18n.html("quran-reader.19deea1081") + "</label>\n       <select id=\"v22AyahReciter\" aria-label=\"" + ZadI18n.html("quran-reader.30c636a4e4") + "\">" + (recOptions) + "</select>\n     </div>\n   </div>\n   " + (makeLegend()) + "\n   <div class=\"v22QProgress\">\n     <div class=\"v22QProgressText\">\n       <strong>" + (x(T.today)) + " — " + (x(T.portion)) + " " + (digits(cp)) + " " + (x(T.of)) + " " + (digits(total)) + "</strong>\n       <small>" + (esc(rangeMeta(currentPortionAyahs()))) + "</small>\n     </div>\n     <div class=\"v22QProgressActions\">\n       <select id=\"v22DailyAmount\" aria-label=\"" + ZadI18n.html("quran-reader.ea526c4555") + "\">\n         <option value=\"1\" " + (getDailyAmount()===1?'selected':'') + ">" + (x(T.oneHizb)) + "</option>\n         <option value=\"2\" " + (getDailyAmount()===2?'selected':'') + ">" + (x(T.twoHizb)) + "</option>\n       </select>\n       <button type=\"button\" data-portion=\"-1\">" + (x(T.previous)) + "</button>\n       <button type=\"button\" data-portion=\"1\">" + (x(T.next)) + "</button>\n     </div>\n     <p class=\"reading-progress-note\">" + (ZadI18n.t("quran-reader.aafcc5303b")) + ": " + (digits(completed)) + " / " + (digits(total)) + "</p><progress class=\"v22QTrack\" max=\"100\" value=\"" + (pct) + "\" role=\"progressbar\" aria-label=\"" + (ZadI18n.t("quran-reader.3061ffb341")) + "\" aria-valuemin=\"0\" aria-valuemax=\"100\" aria-valuenow=\"" + (Math.round(pct)) + "\"></progress>\n   </div>\n </div>")
   }
 
   function getDailyAmount() {
@@ -704,14 +834,20 @@
       const sources = [...new Set([...trMaps.values()].map(m => m?.source).filter(Boolean))];
       note.textContent = sources.length ? (ZadI18n.t("quran-reader.ec5e92d77c")) + sources.join(' · ') : state.translation ? (ZadI18n.t("quran-reader.0330ae042a")) : '';
     }
-    let unavailable = false;
+    let unavailable = false, usedProvider = false;
     for (const a of arr) {
       const k = key(a),
         h = tajMaps.get(Number(a.surahNumber))?.get(k);
       if (state.tajweed) {
         const el = document.querySelector(`#v22ReaderContent [data-verse-key="${CSS.escape(k)}"] [data-ar]`);
-        const annotated = h ? annotatedOriginal(h, a) : null;
-        if (el && annotated) el.replaceChildren(arabicContent(a, annotated));
+        const fromProvider = h ? providerFragment(h, a) : null;
+        const annotated = fromProvider ? null : (h ? annotatedOriginal(h, a) : null);
+        if (el && fromProvider) {
+          const {opening} = openingParts(a);
+          // Quran.com omits the unnumbered surah-opening basmalah; keep the app's own opening line, then the provider text.
+          if (opening && !fromProvider.textContent.replace(/[\uFEFF\u0640]/g, '').startsWith('\u0628\u0650\u0633')) fromProvider.prepend(document.createTextNode(opening));
+          el.replaceChildren(arabicContent(a, fromProvider)); el.dataset.textSource = 'quran.com'; usedProvider = true; }
+        else if (el && annotated) el.replaceChildren(arabicContent(a, annotated));
         else unavailable = true;
       }
       if (state.translation) document.querySelectorAll(`#v22ReaderContent [data-key="${CSS.escape(k)}"] [data-tr]`).forEach(el => {
@@ -721,8 +857,8 @@
     }
     const warning = document.getElementById('wirdTajweedStatus');
     if (warning) {
-      warning.hidden = !state.tajweed || !unavailable;
-      warning.textContent = warning.hidden ? '' : ruleLabel('fallback');
+      warning.hidden = !state.tajweed || !(unavailable || usedProvider);
+      warning.textContent = warning.hidden ? '' : (unavailable ? ruleLabel('fallback') + ' ' : '') + (usedProvider ? ruleLabel('provider') : '');
     }
   }
 
@@ -750,7 +886,7 @@
     if (toggle) { toggle.classList.toggle('active', state.tajweed); toggle.textContent = ruleLabel(state.tajweed ? 'enabled' : 'disabled'); }
     for (const a of arr) {
       const el = document.querySelector(`#v22ReaderContent [data-verse-key="${CSS.escape(key(a))}"] [data-ar]`);
-      if (el) el.replaceChildren(arabicContent(a));
+      if (el) { el.replaceChildren(arabicContent(a)); delete el.dataset.textSource; }
     }
     const warning = document.getElementById('wirdTajweedStatus');
     if (warning) { warning.hidden = true; warning.textContent = ''; }

@@ -46,7 +46,7 @@ const sourceURL = 'https://bzrhrvgddtnhctcdlgmy.supabase.co/storage/v1/object/si
   });
   await test('The downloaded HTML boots alone on file/HTTPS URLs with all separate assets unavailable', async () => {
     for (const documentURL of ['file:///isolated/index.html', 'https://test.invalid/isolated/index.html']) {
-      const isolated = await boot({documentURL, denyAssets: true});
+      const isolated = await boot({file:'portable-index.html',documentURL, denyAssets: true});
       const doc = isolated.w.document;
       assert.deepEqual(isolated.resources, []);
       assert.deepEqual(isolated.errors, []);

@@ -12,6 +12,15 @@
   font-display: swap;
 }
 @font-face {
+  font-family: 'Uthmanic Hafs';
+  src: url('../fonts/UthmanicHafs1Ver18.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+  /* This font draws a dotted ring for U+0610-061A, U+0658-065D, U+065F, U+0672, U+06DF, U+06E3 and U+06EB.
+     Those code points are left out of its range so they fall back to Amiri, as before. Text is never changed. */
+  unicode-range: U+0600-060F,U+061B-0657,U+065E,U+0660-0671,U+0673-06DE,U+06E0-06E2,U+06E4-06EA,U+06EC-06FF,U+0750-077F,U+08A0-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FEFF;
+}
+@font-face {
   font-family: Amiri;
   src: url('../fonts/amiri-arabic-400-normal.woff2') format('woff2');
   font-weight: 400;
@@ -45,7 +54,7 @@
   --shadow-sm: 0 3px 14px #162b1e08;
   --shadow-lg: 0 18px 65px #10281a25;
   --font-ui: 'Zad Sans',Tahoma,Arial,sans-serif;
-  --font-quran: Amiri,'Traditional Arabic',serif;
+  --font-quran: 'Uthmanic Hafs',Amiri,'Traditional Arabic',serif;
   --font-size-reader: 1.75rem;
   --font-size-content: 1rem;
   --content-width-wide: 1120px;
@@ -1435,3 +1444,52 @@ dialog,.v21LangCard,.zadModalCard,.zadAuthShell,.zadPointsPanel{border-radius:20
 @media(max-width:1000px){.site-header .header-inner{flex-wrap:wrap;justify-content:space-between;gap:4px 10px}.header-actions{margin-inline-start:auto}.primary-nav{order:3;flex-basis:100%;justify-content:flex-start;border:0;background:transparent;padding:3px 0;overflow-x:auto;gap:6px}.primary-nav a{flex:none;white-space:nowrap}.primary-nav a[aria-current=page]{background:var(--tint);box-shadow:none}}
 @media(max-width:680px){.site-header .header-inner{min-height:0;padding-block:5px;gap:2px 7px}.primary-nav{gap:2px}.primary-nav a{font-size:.82rem;padding-inline:12px}.site-brand strong{font-size:1.12rem}.header-actions{gap:1px}.riwaq-hero{grid-template-columns:minmax(0,1fr);min-height:0;border-radius:17px}.riwaq-copy{padding:22px 21px 0}.riwaq-copy h1{font-size:clamp(2.18rem,7.6vw,3rem);margin-bottom:8px}.riwaq-blurb{margin-bottom:15px}.riwaq-kicker{margin-bottom:9px}.riwaq-art{height:clamp(106px,33vw,165px);margin:0 12px 0;background-position:left bottom}html[dir=ltr] .riwaq-art{background-position:right bottom}.riwaq-actions{gap:7px}.riwaq-actions .button{font-size:.86rem;padding:8px 12px}.gateway-grid{grid-template-columns:minmax(0,1fr);gap:13px}.gateway-card{gap:5px 12px;padding:18px}.gateway-card-top{margin:0}.section-label{flex-wrap:wrap;gap:2px 12px;margin-block:25px 12px}.gateway-emblem{width:61px}.quiet-links{gap:10px;flex-wrap:wrap}.module-card{padding:16px;gap:11px}.module-open{min-width:39px}.page-heading{flex-wrap:wrap;gap:6px 16px}.riwaq-heading .icon{width:31px;height:31px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+/* The courtyard is an illustrated plate beside a typographic introduction.
+   Scope colors supply the paper, line, and ink; only the illustration has fixed inks. */
+.riwaq-hero{position:relative;isolation:isolate;display:grid;grid-template-columns:minmax(0,1.12fr) minmax(275px,.88fr);min-height:365px;overflow:hidden;background:var(--color-surface);color:var(--color-text);border:1px solid var(--color-border);border-radius:22px;box-shadow:none}
+.riwaq-copy{align-self:center;padding:clamp(26px,4vw,64px);max-width:48rem}
+.riwaq-kicker{display:flex;gap:12px;align-items:center;color:var(--color-accent);font-weight:600}
+.riwaq-kicker::before{content:"";inline-size:32px;border-block-start:2px solid currentColor}
+.riwaq-copy h1,.riwaq-copy h1 span{color:var(--color-text)}
+.riwaq-copy h1 span:last-child{color:var(--color-brand)}
+.riwaq-copy .riwaq-blurb{color:var(--color-muted);max-inline-size:40ch}
+.riwaq-actions .button{background:var(--color-brand);border-color:var(--color-brand);color:var(--color-surface);border-radius:9px;font-weight:600}
+.riwaq-actions .button:hover{background:var(--color-brand-hover);color:var(--color-surface)}
+.riwaq-actions .riwaq-secondary{background:var(--color-surface);border-color:var(--color-border);color:var(--color-text)}
+.riwaq-actions .riwaq-secondary:hover{background:var(--color-surface-alt);color:var(--color-brand);border-color:var(--color-brand)}
+.riwaq-actions :focus-visible{outline-color:var(--color-brand)}
+.riwaq-art{align-self:stretch;position:relative;min-height:280px;margin:0;background:#193441 url('../icons/courtyard.svg') center 62%/contain no-repeat;border-inline-start:1px solid #47606b}
+.riwaq-stamp{position:absolute;bottom:12px;inset-inline-end:18px;direction:ltr;color:#f2dfb9;font:600 .7rem/1.25 var(--font-ui);letter-spacing:.18em}
+.gateway-card{position:relative;overflow:hidden;box-shadow:none;background:var(--color-surface);border-radius:15px;align-items:start}
+.gateway-card::before{content:"";position:absolute;inset-block:18px;inset-inline-start:0;width:3px;border-radius:2px;background:var(--gate)}
+.gateway-card .gateway-open{border-top:1px solid var(--color-border)}
+.primary-nav a[aria-current=page]{box-shadow:inset 0 -2px var(--color-brand)}
+.quiet-links{display:flex;align-items:center;gap:10px 22px;flex-wrap:wrap;background:var(--color-surface-alt);border:1px solid var(--color-border)}
+.quiet-links strong{margin-inline-end:auto;color:var(--color-text);font-size:.94rem}
+.quiet-links a{display:inline-flex;gap:8px;align-items:center;color:var(--color-brand)}
+@media(max-width:680px){
+ .riwaq-hero{grid-template-columns:minmax(0,1fr);min-height:0;border-radius:16px}
+ .riwaq-copy{padding:23px 22px 20px;max-width:none;align-self:start}
+ .riwaq-art,html[dir=ltr] .riwaq-art{height:clamp(120px,35vw,170px);min-height:0;margin:0;background-size:auto 135%;background-position:50% 74%;border-inline:0}
+ .riwaq-stamp{font-size:.63rem;bottom:10px}.quiet-links{gap:3px 15px}.quiet-links strong{flex-basis:100%}
+}
+button.v21TafsirReadNow {
+  cursor: pointer;
+  color: var(--color-brand-contrast, #fff);
+  background: var(--color-brand);
+  border: 1px solid var(--color-brand);
+  padding: 8px 18px;
+  border-radius: 8px;
+  font: inherit;
+  font-weight: 700;
+}
+.v21TafsirReaderBar { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; justify-content: space-between; margin: 12px 0; }
+.v21TafsirReaderBar h2 { margin: 0; flex: 1 1 200px; }
+.v21TafsirReaderBar select { max-width: 100%; font: inherit; padding: 6px 10px; }
+.v21TafsirCredit { color: var(--muted); font-size: .9rem; margin: 0 0 16px; }
+.v21TafsirAyah { border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; margin: 0 0 12px; }
+.v21TafsirAyahHead { display: flex; gap: 12px; align-items: flex-start; }
+.v21TafsirAyahNo { flex: 0 0 auto; min-width: 2em; height: 2em; display: inline-grid; place-items: center; border: 1px solid var(--color-brand); border-radius: 50%; color: var(--color-brand); font-size: .85rem; }
+.v21TafsirQuranText { font-family: "Amiri Quran", "UthmanicHafs", serif; font-size: 1.35rem; line-height: 2; }
+.v21TafsirText { margin: 10px 0 0; line-height: 1.9; font-size: 1.02rem; }

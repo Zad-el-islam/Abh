@@ -71,6 +71,15 @@
     "ur": "تفخیم",
     "es": "Tafkhim (énfasis)"
   },
+  "quran-reader.wird-provider": {
+    "ar": "وضع التجويد يعرض نص Quran.com بألوانه. قد يختلف الرسم عن النص العادي في بعض العلامات. نص المصحف الأصلي في التطبيق لم يتغير.",
+    "en": "Tajweed mode shows Quran.com text with its colors. Some marks may be written differently from the plain text. The app's own Quran text is unchanged.",
+    "fr": "Le mode tajwid affiche le texte de Quran.com avec ses couleurs. Certains signes peuvent différer du texte simple. Le texte coranique de l'application n'est pas modifié.",
+    "id": "Mode tajwid menampilkan teks Quran.com berwarna. Beberapa tanda bisa berbeda dari teks biasa. Teks Al-Qur'an di aplikasi tidak diubah.",
+    "tr": "Tecvid modu Quran.com metnini renkleriyle gösterir. Bazı işaretler düz metinden farklı yazılmış olabilir. Uygulamanın kendi Kur'an metni değişmedi.",
+    "ur": "تجوید موڈ Quran.com کا متن رنگوں کے ساتھ دکھاتا ہے۔ بعض علامات سادہ متن سے مختلف ہو سکتی ہیں۔ ایپ کا اپنا قرآنی متن تبدیل نہیں ہوا۔",
+    "es": "El modo tajwid muestra el texto de Quran.com con sus colores. Algunas marcas pueden diferir del texto simple. El texto coránico de la app no se modifica."
+  },
   "quran-reader.wird-fallback": {
     "ar": "تعذر تحميل ألوان التجويد كاملةً؛ تُعرض الآيات غير المتاحة بدون تلوين.",
     "en": "Some Tajweed colors could not be loaded. Unavailable verses remain in plain Uthmani text.",

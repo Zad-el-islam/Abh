@@ -826,7 +826,7 @@
 
   function l() {
     const e = document.getElementById("heartMoodGrid");
-    e && (e.innerHTML = Object.entries(t).map(([t, e]) => `<button id="heartMood-${t}" onclick="heartChooseMood('${t}')">${e.icon} ${e.label}</button>`).join(""))
+    e && (e.innerHTML = Object.entries(t).map(([t, e]) => `<button id="heartMood-${t}" data-ui-click="heartChooseMood" data-ui-arg="${t}">${e.icon} ${e.label}</button>`).join(""))
   }
 
   let selectedMood=null;
@@ -837,7 +837,7 @@
     if (!e || !o) return;
     const s = window.scrollX,
       r = window.scrollY;
-    document.querySelectorAll("#heartMoodGrid button").forEach(t => t.classList.remove("active")), document.getElementById("heartMood-" + t)?.classList.add("active"), o.innerHTML = ("<h3>" + (e.icon) + " " + (e.label) + "</h3><div class=\"heartActionBox\"><b>" + ZadI18n.html("heart-remedies.bb16aada9b") + "</b><div class=\"verse\" style=\"margin-top:8px\">" + ZadI18n.source(e.verse) + "</div><div class=\"status\" style=\"text-align:center;margin-top:5px\">" + ZadI18n.source(e.source) + "</div></div><div class=\"heartActionBox\"><b>" + ZadI18n.html("heart-remedies.a5fd899a29") + "</b><br>" + ZadI18n.source(e.hadith) + "<div class=\"status\" style=\"margin-top:5px\">" + ZadI18n.source(e.hadithSource) + "</div></div><div class=\"heartActionBox\"><b>" + ZadI18n.html("heart-hadith.4927cd5a6c") + "</b><br>" + ZadI18n.source(e.dua) + "<div class=\"status\" style=\"margin-top:5px\">" + ZadI18n.source(e.duaSource) + "</div></div><div class=\"heartActionBox\"><b>" + ZadI18n.html("heart-hadith.dd6d1d1a82") + "</b><br>" + (ZadI18n.ui(e.action)) + "</div><div class=\"row\" style=\"margin-top:11px\"><button onclick=\"heartAnotherRemedy('" + (t) + "')\">" + ZadI18n.html("heart-hadith.45ce0ac48f") + "</button><button class=\"secondary\" onclick=\"heartCopyRemedy('" + (t) + "')\">" + ZadI18n.html("heart-hadith.8ce4f331de") + "</button></div>"), requestAnimationFrame(() => window.scrollTo({
+    document.querySelectorAll("#heartMoodGrid button").forEach(t => t.classList.remove("active")), document.getElementById("heartMood-" + t)?.classList.add("active"), o.innerHTML = ("<h3>" + (e.icon) + " " + (e.label) + "</h3><div class=\"heartActionBox\"><b>" + ZadI18n.html("heart-remedies.bb16aada9b") + "</b><div class=\"verse\" data-layout=\"s5\">" + ZadI18n.source(e.verse) + "</div><div class=\"status\" data-layout=\"s14\">" + ZadI18n.source(e.source) + "</div></div><div class=\"heartActionBox\"><b>" + ZadI18n.html("heart-remedies.a5fd899a29") + "</b><br>" + ZadI18n.source(e.hadith) + "<div class=\"status\" data-layout=\"s12\">" + ZadI18n.source(e.hadithSource) + "</div></div><div class=\"heartActionBox\"><b>" + ZadI18n.html("heart-hadith.4927cd5a6c") + "</b><br>" + ZadI18n.source(e.dua) + "<div class=\"status\" data-layout=\"s12\">" + ZadI18n.source(e.duaSource) + "</div></div><div class=\"heartActionBox\"><b>" + ZadI18n.html("heart-hadith.dd6d1d1a82") + "</b><br>" + (ZadI18n.ui(e.action)) + "</div><div class=\"row\" data-layout=\"s13\"><button data-ui-click=\"heartAnotherRemedy\" data-ui-arg=\"" + (t) + "\">" + ZadI18n.html("heart-hadith.45ce0ac48f") + "</button><button class=\"secondary\" data-ui-click=\"heartCopyRemedy\" data-ui-arg=\"" + (t) + "\">" + ZadI18n.html("heart-hadith.8ce4f331de") + "</button></div>"), requestAnimationFrame(() => window.scrollTo({
       left: s,
       top: r,
       behavior: "auto"

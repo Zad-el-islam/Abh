@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-21T11:48:28.033Z",
+  "generated": "2026-12-01T09:04:39.446Z",
   "scope": "Daily Wird only",
   "testType": "DOM contracts with test media and cached documentation example; NOT live Quran.com corpus / browser rendering / live audio.",
   "passed": 32,
@@ -70,15 +70,15 @@
       "status": "passed"
     },
     {
-      "name": "Plain-text fallback for mismatch data; no invented Tajweed",
-      "status": "passed"
-    },
-    {
       "name": "Plain-text fallback for wrong-marker data; no invented Tajweed",
       "status": "passed"
     },
     {
       "name": "Plain-text fallback for unknown data; no invented Tajweed",
+      "status": "passed"
+    },
+    {
+      "name": "Provider text that differs from the project text is shown in Tajweed mode, labeled as Quran.com text; plain mode unchanged",
       "status": "passed"
     },
     {

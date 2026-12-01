@@ -2701,13 +2701,22 @@ window.ZadI18nCatalog = {
     "es": "YouTube solo se carga al pulsar reproducir para mantener el sitio ligero."
   },
   "gateways.5ad5f8154f": {
-    "ar": "قسم مخصص لكتب التفسير. ملفات الكتب غير متاحة في النسخة المرفقة بعد.",
-    "en": "Quran commentaries. The files are not yet included in this edition.",
-    "fr": "Commentaires du Coran. Les fichiers ne sont pas encore inclus.",
-    "id": "Tafsir Al-Quran. Berkas belum disertakan dalam edisi ini.",
-    "tr": "Tefsir kitapları. Dosyalar bu sürüme henüz eklenmedi.",
-    "ur": "کتبِ تفسیر۔ اس نسخے میں فائلیں ابھی شامل نہیں۔",
-    "es": "Comentarios del Corán. Los archivos aún no están incluidos."
+    "ar": "اقرأ التفسير الميسر والمختصر في تفسير القرآن الكريم آيةً آيةً، سورةً سورةً.",
+    "en": "Read Al-Muyassar and Al-Mukhtasar commentary verse by verse, surah by surah.",
+    "fr": "Lisez le Muyassar et le Mukhtasar verset par verset, sourate par sourate.",
+    "id": "Baca tafsir Al-Muyassar dan Al-Mukhtashar ayat demi ayat, surah demi surah.",
+    "tr": "Müyesser ve Muhtasar tefsirini ayet ayet, sure sure okuyun.",
+    "ur": "المیسر اور المختصر تفسیر آیت بہ آیت، سورت بہ سورت پڑھیں.",
+    "es": "Lee el Muyassar y el Mukhtasar verso por verso, sura por sura."
+  },
+  "gateways.zadReadNow": {
+    "ar": "اقرأ الآن",
+    "en": "Read now",
+    "fr": "Lire maintenant",
+    "id": "Baca sekarang",
+    "tr": "Şimdi oku",
+    "ur": "ابھی پڑھیں",
+    "es": "Leer ahora"
   },
   "gateways.3c3ac0d11f": {
     "ar": "التفسير الميسر",
@@ -8999,5 +9008,14 @@ window.ZadI18nCatalog = {
     "tr": "Oynatıcı burada yüklenemedi. Videoyu aşağıdaki bağlantıdan izleyebilirsiniz.",
     "ur": "یہاں پلیئر لوڈ نہیں ہو سکا۔ نیچے دیے گئے لنک سے ویڈیو دیکھ سکتے ہیں۔",
     "es": "No se pudo cargar el reproductor aquí. Puedes ver el vídeo con el siguiente enlace."
+  },
+  "edition.quick": {
+    "ar": "أدوات يومية",
+    "en": "Daily tools",
+    "fr": "Outils du quotidien",
+    "id": "Alat harian",
+    "tr": "Günlük araçlar",
+    "ur": "روزمرہ کے ذرائع",
+    "es": "Herramientas diarias"
   }
 };

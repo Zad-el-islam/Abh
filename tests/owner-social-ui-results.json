@@ -1,11 +1,11 @@
 {
-  "generated": "2026-11-21T11:50:17.790Z",
+  "generated": "2026-12-01T08:59:45.495Z",
   "scope": "DOM with API test doubles. Live role enforcement is documented separately.",
   "passed": 10,
   "failed": 0,
   "results": [
     {
-      "name": "Rouh: ten unique supplied videos, stable daily choice excludes long reference",
+      "name": "Rouh: 25 unique supplied videos, stable daily choice excludes long reference",
       "status": "passed"
     },
     {

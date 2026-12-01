@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-21T11:49:14.112Z",
+  "generated": "2026-12-01T09:00:03.429Z",
   "scope": "Automated DOM and CSS breakpoint contracts; no rendered layout or YouTube playback claim",
   "widths": [
     390,
@@ -168,6 +168,126 @@
       "livePlayback": "not_verified"
     },
     {
+      "id": "7hlXvCqaps0",
+      "width": 390,
+      "domEmbed": "passed",
+      "thumbnailUrl": "passed",
+      "close": "passed",
+      "livePlayback": "not_verified"
+    },
+    {
+      "id": "hL8jtXLMDEo",
+      "width": 390,
+      "domEmbed": "passed",
+      "thumbnailUrl": "passed",
+      "close": "passed",
+      "livePlayback": "not_verified"
+    },
+    {
+      "id": "fQ10vXWQc50",
+      "width": 390,
+      "domEmbed": "passed",
+      "thumbnailUrl": "passed",
+      "close": "passed",
+      "livePlayback": "not_verified"
+    },
+    {
+      "id": "Lr_DTd0QEX4",
+      "width": 390,
+      "domEmbed": "passed",
+      "thumbnailUrl": "passed",
+      "close": "passed",
+      "livePlayback": "not_verified"
+    },
+    {
+      "id": "MO-cSAjg03U",
+      "width": 390,
+      "domEmbed": "passed",
+      "thumbnailUrl": "passed",
+      "close": "passed",
+      "livePlayback": "not_verified"
+    },
+    {
+      "id": "uw7eiB3rObM",
+      "width": 390,
+      "domEmbed": "passed",
+      "thumbnailUrl": "passed",
+      "close": "passed",
+      "livePlayback": "not_verified"
+    },
+    {
+      "id": "CVtnpgO4YIo",
+      "width": 390,
+      "domEmbed": "passed",
+      "thumbnailUrl": "passed",
+      "close": "passed",
+      "livePlayback": "not_verified"
+    },
+    {
+      "id": "kC9apfG21sw",
+      "width": 390,
+      "domEmbed": "passed",
+      "thumbnailUrl": "passed",
+      "close": "passed",
+      "livePlayback": "not_verified"
+    },
+    {
+      "id": "p5_-EiLgJdk",
+      "width": 390,
+      "domEmbed": "passed",
+      "thumbnailUrl": "passed",
+      "close": "passed",
+      "livePlayback": "not_verified"
+    },
+    {
+      "id": "4HTf-IsgP9I",
+      "width": 390,
+      "domEmbed": "passed",
+      "thumbnailUrl": "passed",
+      "close": "passed",
+      "livePlayback": "not_verified"
+    },
+    {
+      "id": "TC2Dqun0npo",
+      "width": 390,
+      "domEmbed": "passed",
+      "thumbnailUrl": "passed",
+      "close": "passed",
+      "livePlayback": "not_verified"
+    },
+    {
+      "id": "WyP5a79xQ48",
+      "width": 390,
+      "domEmbed": "passed",
+      "thumbnailUrl": "passed",
+      "close": "passed",
+      "livePlayback": "not_verified"
+    },
+    {
+      "id": "2MvaE7wnoaw",
+      "width": 390,
+      "domEmbed": "passed",
+      "thumbnailUrl": "passed",
+      "close": "passed",
+      "livePlayback": "not_verified"
+    },
+    {
+      "id": "z1Em6FG9Vhs",
+      "width": 390,
+      "domEmbed": "passed",
+      "thumbnailUrl": "passed",
+      "close": "passed",
+      "livePlayback": "not_verified"
+    },
+    {
+      "id": "CSIry2i0nTI",
+      "width": 390,
+      "domEmbed": "passed",
+      "thumbnailUrl": "passed",
+      "close": "passed",
+      "livePlayback": "not_verified"
+    },
+    {
       "id": "ZWraKKwNfpE",
       "width": 768,
       "domEmbed": "passed",
@@ -248,6 +368,126 @@
       "livePlayback": "not_verified"
     },
     {
+      "id": "7hlXvCqaps0",
+      "width": 768,
+      "domEmbed": "passed",
+      "thumbnailUrl": "passed",
+      "close": "passed",
+      "livePlayback": "not_verified"
+    },
+    {
+      "id": "hL8jtXLMDEo",
+      "width": 768,
+      "domEmbed": "passed",
+      "thumbnailUrl": "passed",
+      "close": "passed",
+      "livePlayback": "not_verified"
+    },
+    {
+      "id": "fQ10vXWQc50",
+      "width": 768,
+      "domEmbed": "passed",
+      "thumbnailUrl": "passed",
+      "close": "passed",
+      "livePlayback": "not_verified"
+    },
+    {
+      "id": "Lr_DTd0QEX4",
+      "width": 768,
+      "domEmbed": "passed",
+      "thumbnailUrl": "passed",
+      "close": "passed",
+      "livePlayback": "not_verified"
+    },
+    {
+      "id": "MO-cSAjg03U",
+      "width": 768,
+      "domEmbed": "passed",
+      "thumbnailUrl": "passed",
+      "close": "passed",
+      "livePlayback": "not_verified"
+    },
+    {
+      "id": "uw7eiB3rObM",
+      "width": 768,
+      "domEmbed": "passed",
+      "thumbnailUrl": "passed",
+      "close": "passed",
+      "livePlayback": "not_verified"
+    },
+    {
+      "id": "CVtnpgO4YIo",
+      "width": 768,
+      "domEmbed": "passed",
+      "thumbnailUrl": "passed",
+      "close": "passed",
+      "livePlayback": "not_verified"
+    },
+    {
+      "id": "kC9apfG21sw",
+      "width": 768,
+      "domEmbed": "passed",
+      "thumbnailUrl": "passed",
+      "close": "passed",
+      "livePlayback": "not_verified"
+    },
+    {
+      "id": "p5_-EiLgJdk",
+      "width": 768,
+      "domEmbed": "passed",
+      "thumbnailUrl": "passed",
+      "close": "passed",
+      "livePlayback": "not_verified"
+    },
+    {
+      "id": "4HTf-IsgP9I",
+      "width": 768,
+      "domEmbed": "passed",
+      "thumbnailUrl": "passed",
+      "close": "passed",
+      "livePlayback": "not_verified"
+    },
+    {
+      "id": "TC2Dqun0npo",
+      "width": 768,
+      "domEmbed": "passed",
+      "thumbnailUrl": "passed",
+      "close": "passed",
+      "livePlayback": "not_verified"
+    },
+    {
+      "id": "WyP5a79xQ48",
+      "width": 768,
+      "domEmbed": "passed",
+      "thumbnailUrl": "passed",
+      "close": "passed",
+      "livePlayback": "not_verified"
+    },
+    {
+      "id": "2MvaE7wnoaw",
+      "width": 768,
+      "domEmbed": "passed",
+      "thumbnailUrl": "passed",
+      "close": "passed",
+      "livePlayback": "not_verified"
+    },
+    {
+      "id": "z1Em6FG9Vhs",
+      "width": 768,
+      "domEmbed": "passed",
+      "thumbnailUrl": "passed",
+      "close": "passed",
+      "livePlayback": "not_verified"
+    },
+    {
+      "id": "CSIry2i0nTI",
+      "width": 768,
+      "domEmbed": "passed",
+      "thumbnailUrl": "passed",
+      "close": "passed",
+      "livePlayback": "not_verified"
+    },
+    {
       "id": "ZWraKKwNfpE",
       "width": 1440,
       "domEmbed": "passed",
@@ -321,6 +561,126 @@
     },
     {
       "id": "zw5hDAbYNgY",
+      "width": 1440,
+      "domEmbed": "passed",
+      "thumbnailUrl": "passed",
+      "close": "passed",
+      "livePlayback": "not_verified"
+    },
+    {
+      "id": "7hlXvCqaps0",
+      "width": 1440,
+      "domEmbed": "passed",
+      "thumbnailUrl": "passed",
+      "close": "passed",
+      "livePlayback": "not_verified"
+    },
+    {
+      "id": "hL8jtXLMDEo",
+      "width": 1440,
+      "domEmbed": "passed",
+      "thumbnailUrl": "passed",
+      "close": "passed",
+      "livePlayback": "not_verified"
+    },
+    {
+      "id": "fQ10vXWQc50",
+      "width": 1440,
+      "domEmbed": "passed",
+      "thumbnailUrl": "passed",
+      "close": "passed",
+      "livePlayback": "not_verified"
+    },
+    {
+      "id": "Lr_DTd0QEX4",
+      "width": 1440,
+      "domEmbed": "passed",
+      "thumbnailUrl": "passed",
+      "close": "passed",
+      "livePlayback": "not_verified"
+    },
+    {
+      "id": "MO-cSAjg03U",
+      "width": 1440,
+      "domEmbed": "passed",
+      "thumbnailUrl": "passed",
+      "close": "passed",
+      "livePlayback": "not_verified"
+    },
+    {
+      "id": "uw7eiB3rObM",
+      "width": 1440,
+      "domEmbed": "passed",
+      "thumbnailUrl": "passed",
+      "close": "passed",
+      "livePlayback": "not_verified"
+    },
+    {
+      "id": "CVtnpgO4YIo",
+      "width": 1440,
+      "domEmbed": "passed",
+      "thumbnailUrl": "passed",
+      "close": "passed",
+      "livePlayback": "not_verified"
+    },
+    {
+      "id": "kC9apfG21sw",
+      "width": 1440,
+      "domEmbed": "passed",
+      "thumbnailUrl": "passed",
+      "close": "passed",
+      "livePlayback": "not_verified"
+    },
+    {
+      "id": "p5_-EiLgJdk",
+      "width": 1440,
+      "domEmbed": "passed",
+      "thumbnailUrl": "passed",
+      "close": "passed",
+      "livePlayback": "not_verified"
+    },
+    {
+      "id": "4HTf-IsgP9I",
+      "width": 1440,
+      "domEmbed": "passed",
+      "thumbnailUrl": "passed",
+      "close": "passed",
+      "livePlayback": "not_verified"
+    },
+    {
+      "id": "TC2Dqun0npo",
+      "width": 1440,
+      "domEmbed": "passed",
+      "thumbnailUrl": "passed",
+      "close": "passed",
+      "livePlayback": "not_verified"
+    },
+    {
+      "id": "WyP5a79xQ48",
+      "width": 1440,
+      "domEmbed": "passed",
+      "thumbnailUrl": "passed",
+      "close": "passed",
+      "livePlayback": "not_verified"
+    },
+    {
+      "id": "2MvaE7wnoaw",
+      "width": 1440,
+      "domEmbed": "passed",
+      "thumbnailUrl": "passed",
+      "close": "passed",
+      "livePlayback": "not_verified"
+    },
+    {
+      "id": "z1Em6FG9Vhs",
+      "width": 1440,
+      "domEmbed": "passed",
+      "thumbnailUrl": "passed",
+      "close": "passed",
+      "livePlayback": "not_verified"
+    },
+    {
+      "id": "CSIry2i0nTI",
       "width": 1440,
       "domEmbed": "passed",
       "thumbnailUrl": "passed",

@@ -1,3 +1,7 @@
+# 2.4.0 — 30 نوفمبر 2026
+
+أصبحت صفحات النشر أخف، وبقيت نسخة محمولة مستقلة. شملت التحسينات البوابات وترتيب زاد توك والتجويد وفحوص النصوص. [تفاصيل النتائج وحدود المراجعة](MASTER-AUDIT.md).
+
 # 2.2.1 — 2026-09-26
 
 Promote Rouh to the fourth main gateway; responsive 2×2/one-column home; main navigation/search; accessible in-site player lifecycle and scoped CSP paths. No backend/account/content changes. See ROUH-GATEWAY-2.2.1.md for QA and explicit live playback limits.

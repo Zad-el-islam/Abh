@@ -144,9 +144,66 @@
       "ruleColorCategory": "tafkhim",
       "cssVariable": "--tajweed-tafkhim",
       "observedInDocumentationExample": false
+    },
+    {
+      "class": "idgham_mutajanisayn",
+      "ruleColorCategory": "silent",
+      "cssVariable": "--tajweed-silent",
+      "observedInDocumentationExample": false,
+      "reference": "Official Quran Foundation font-rendering class table"
+    },
+    {
+      "class": "idgham_mutaqaribayn",
+      "ruleColorCategory": "silent",
+      "cssVariable": "--tajweed-silent",
+      "observedInDocumentationExample": false,
+      "reference": "Official Quran Foundation font-rendering class table"
+    },
+    {
+      "class": "madda_obligatory_mottasel",
+      "ruleColorCategory": "connected-madd",
+      "cssVariable": "--tajweed-connected-madd",
+      "observedInDocumentationExample": false,
+      "reference": "Official Quran Foundation font-rendering class table"
+    },
+    {
+      "class": "madda_obligatory_monfasel",
+      "ruleColorCategory": "separated-madd",
+      "cssVariable": "--tajweed-separated-madd",
+      "observedInDocumentationExample": false,
+      "reference": "Official Quran Foundation font-rendering class table"
+    },
+    {
+      "class": "ikhafa",
+      "ruleColorCategory": "ghunnah-ikhfa",
+      "cssVariable": "--tajweed-ghunnah-ikhfa",
+      "observedInDocumentationExample": false,
+      "reference": "Official Quran Foundation font-rendering class table"
+    },
+    {
+      "class": "ikhafa_shafawi",
+      "ruleColorCategory": "ghunnah-ikhfa",
+      "cssVariable": "--tajweed-ghunnah-ikhfa",
+      "observedInDocumentationExample": false,
+      "reference": "Official Quran Foundation font-rendering class table"
+    },
+    {
+      "class": "idgham_shafawi",
+      "ruleColorCategory": "ghunnah-ikhfa",
+      "cssVariable": "--tajweed-ghunnah-ikhfa",
+      "observedInDocumentationExample": false,
+      "reference": "Official Quran Foundation font-rendering class table"
+    },
+    {
+      "class": "qalaqah",
+      "ruleColorCategory": "qalqala",
+      "cssVariable": "--tajweed-qalqala",
+      "observedInDocumentationExample": false,
+      "reference": "Official Quran Foundation font-rendering class table"
     }
   ],
   "sources": [
+    "https://api-docs.quran.foundation/docs/tutorials/fonts/font-rendering/#tajweed-markup-classes",
     "https://api-docs.quran.foundation/docs/content_apis_versioned/4.0.0/quran-verses-uthmani-tajweed/",
     "https://github.com/GlobalQuran/data/issues/2"
   ],

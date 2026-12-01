@@ -1,0 +1,71 @@
+{
+  "baseline": "2.3.0",
+  "candidate": "2.4.0",
+  "date": "2026-11-30",
+  "environment": "Chrome in the local Sites relay, no network/CPU throttling, medians of 3 for each width/edition/first-repeat pair; same-origin resources only, including the relay overhead. Not production field results.",
+  "rawHomepageHtmlBytes": {
+    "before": 1608398,
+    "after": 62260
+  },
+  "metrics": {
+    "390": {
+      "oldFirst": {
+        "domContentLoadedMs": 234,
+        "transferBytes": 1609910,
+        "initialCls": 0
+      },
+      "oldRepeat": {
+        "domContentLoadedMs": 117,
+        "transferBytes": 300,
+        "initialCls": 0
+      },
+      "newFirst": {
+        "domContentLoadedMs": 118,
+        "transferBytes": 1530909,
+        "initialCls": 0
+      },
+      "newRepeat": {
+        "domContentLoadedMs": 91,
+        "transferBytes": 3900,
+        "initialCls": 0
+      }
+    },
+    "1440": {
+      "oldFirst": {
+        "domContentLoadedMs": 218,
+        "transferBytes": 1609910,
+        "initialCls": 0
+      },
+      "oldRepeat": {
+        "domContentLoadedMs": 119,
+        "transferBytes": 300,
+        "initialCls": 0
+      },
+      "newFirst": {
+        "domContentLoadedMs": 120,
+        "transferBytes": 1530909,
+        "initialCls": 0
+      },
+      "newRepeat": {
+        "domContentLoadedMs": 76,
+        "transferBytes": 3900,
+        "initialCls": 0
+      }
+    }
+  },
+  "frameScope": "LCP not emitted within measurement frames; CLS zero in the initial observation window; no representative field INP measured.",
+  "topLevelSample": {
+    "viewportWidth": 1363,
+    "method": "One local top-level document per edition; buffered PerformanceObserver, a trusted click on Settings; no throttling. Single interaction, not field INP.",
+    "old": {
+      "LCPms": 588,
+      "CLS": 0.5574,
+      "settingsClickMs": 256
+    },
+    "new": {
+      "LCPms": 312,
+      "CLS": 0.0001,
+      "settingsClickMs": 64
+    }
+  }
+}

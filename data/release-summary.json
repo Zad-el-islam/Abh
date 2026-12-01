@@ -1,186 +1,46 @@
 {
-  "version": "2.3.0",
-  "date": "2026-11-21",
+  "version": "2.4.0",
+  "date": "2026-11-30",
   "package": "Zad-El-Islam-PREMIUM-FINAL.zip",
-  "checksPassed": 185,
+  "baseCommit": "8a949e903b3bdac324898583fd538c523f25287b",
+  "published": false,
+  "checksPassed": 190,
   "checksFailed": 0,
   "suites": {
-    "results": {
-      "passed": 27,
-      "failed": 0
-    },
-    "backend-results": {
-      "passed": 5,
-      "failed": 0
-    },
-    "static-results": {
-      "passed": 7,
-      "failed": 0
-    },
-    "localization-results": {
-      "passed": 31,
-      "failed": 0
-    },
-    "media-localization-results": {
-      "passed": 7,
-      "failed": 0
-    },
-    "palettes-paths-results": {
-      "passed": 16,
-      "failed": 0
-    },
-    "quran-integrity-results": {
-      "passed": 6,
-      "failed": 0
-    },
-    "scoped-colors-results": {
-      "passed": 8,
-      "failed": 0
-    },
-    "backend-security-results": {
-      "passed": 7,
-      "failed": 0
-    },
-    "owner-social-ui-results": {
-      "passed": 10,
-      "failed": 0
-    },
-    "rouh-gateway-results": {
-      "passed": 19,
-      "failed": 0
-    },
-    "wird-reader-results": {
-      "passed": 32,
-      "failed": 0
-    },
-    "premium-ui-results": {
-      "passed": 10,
-      "failed": 0
-    }
+    "localization-results": 31,
+    "scoped-colors-results": 8,
+    "rouh-gateway-results": 19,
+    "static-results": 7,
+    "media-localization-results": 7,
+    "premium-ui-results": 10,
+    "master-release-results": 5,
+    "wird-reader-results": 32,
+    "palettes-paths-results": 16,
+    "backend-results": 5,
+    "results": 27,
+    "backend-security-results": 7,
+    "owner-social-ui-results": 10,
+    "quran-integrity-results": 6
   },
-  "localization": {
-    "catalogKeys": 1000,
-    "languages": {
-      "ar": {
-        "keys": 1000,
-        "missing": 0
-      },
-      "en": {
-        "keys": 1000,
-        "missing": 0
-      },
-      "fr": {
-        "keys": 1000,
-        "missing": 0
-      },
-      "id": {
-        "keys": 1000,
-        "missing": 0
-      },
-      "tr": {
-        "keys": 1000,
-        "missing": 0
-      },
-      "ur": {
-        "keys": 1000,
-        "missing": 0
-      },
-      "es": {
-        "keys": 1000,
-        "missing": 0
-      }
-    }
-  },
+  "realBrowserChecksPassed": 253,
+  "responsiveCases": 200,
+  "languageKeys": 1001,
+  "languages": 7,
+  "missingTranslations": 0,
   "quran": {
-    "surahs": 114,
-    "ayahs": 6236,
-    "uniqueVerseKeys": 6236,
-    "duplicates": 0,
+    "chapters": 114,
+    "verses": 6236,
+    "exactRuntimeEqualsFixture": 6236,
     "missing": 0,
-    "root": "5b58aa48fb07265a53cea6abd510d226345357dd556250e30f3ba87b8a076499"
+    "duplicates": 0,
+    "tanzilBeyondSimpleTatweel": 308,
+    "quranFoundationDirectComparison": false
   },
-  "protectedReligiousStrings": 743,
-  "immutablePDFs": {
-    "al_aqidah_al_wasitiyyah.pdf": "01fd092e5a87619741c109688e3f8d9dc33a3aee76f426bac5d15b0ea8fb4764",
-    "book.pdf": "d0f64e50cb7b3e7605a33cfad2c8192507b408e8af58392577d34bbce4be6e6a",
-    "kitab_al_tawhid.pdf": "b7ef7ec69eeaba56ea558c4e2cbd8daa2fe539af45b366efaf2fb8c8a41c698d",
-    "quran.pdf": "073981fcd8550c7e1175c294a45981fdee9fc4f22bb6dd4927db24b9ae3f67ad",
-    "thalathat_al_usul.pdf": "d0f64e50cb7b3e7605a33cfad2c8192507b408e8af58392577d34bbce4be6e6a"
-  },
-  "renderedBrowserQA": {
-    "date": "2026-11-21",
-    "status": "passed",
-    "engine": "Chrome, real CSS viewport measurements in a same-origin frame",
-    "widths": [
-      360,
-      390,
-      430,
-      768,
-      1440
-    ],
-    "themes": [
-      "light",
-      "dark"
-    ],
-    "languages": [
-      "ar",
-      "en"
-    ],
-    "routes": [
-      "home",
-      "iman",
-      "ilm",
-      "library",
-      "rouh",
-      "heart",
-      "zad",
-      "hadith",
-      "wird",
-      "media"
-    ],
-    "layouts": 200,
-    "checks": 202,
-    "failed": 0,
-    "failures": [],
-    "extraChecks": [
-      "Ten curated entries in the live DOM",
-      "No uncaught application JavaScript errors during navigation"
-    ],
-    "indexSha256": "6711d94bc7a1d1d1ede034e0d66b1062de3acd4394f3c1f06367670c0904f002",
-    "testPage": "tests/premium-responsive.html",
-    "notes": [
-      "These are browser viewport tests, not tests on 5 physical devices or verification of external playback.",
-      "All seven locales were separately exercised by the DOM/localization suite."
-    ]
-  },
-  "supabase": {
-    "projectStatusAtReview": "ACTIVE_HEALTHY after resuming the existing project",
-    "liveReads": {
-      "auth-settings": {
-        "status": 200,
-        "contract": true
-      },
-      "public-feed": {
-        "status": 200,
-        "contract": true
-      }
-    },
-    "publicTablesWithRLS": 15,
-    "activeEdgeFunctions": 12,
-    "ownerAssignmentsObserved": 0,
-    "schemaChanges": false,
-    "functionChanges": false,
-    "userChanges": false,
-    "authenticatedLiveFlowsTestedThisRelease": false
-  },
-  "limitations": [
-    "No live signup, authenticated upload/moderation or admin action performed.",
-    "External recitation delivery and owner restrictions on each YouTube video were not verified end to end.",
-    "Online Quran.com corpus comparison is not part of this redesign; see data/quran-crosscheck.json for the previous result."
-  ],
-  "archivedResults": [
-    "tests/backend-live-results.json",
-    "tests/owner-live-results.json",
-    "data/rouh-patch-qa.json"
-  ]
+  "pdfFilesMatched": 5,
+  "sourceReport": "docs/MASTER-AUDIT.md",
+  "backendProductionChanges": [],
+  "entryPoints": {
+    "hosted": "index.html",
+    "directOpen": "portable-index.html"
+  }
 }

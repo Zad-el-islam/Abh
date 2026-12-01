@@ -3,6 +3,60 @@
   "note": "Source-reference index; usedIn includes explicit keys and editorial UI reference strings resolved by ui(). Entries are not another translation store.",
   "entries": [
     {
+      "key": "premium.head.first",
+      "category": "B: interface",
+      "namespace": "premium",
+      "arabicReference": "زادٌ ليومك،",
+      "definedLanguages": [
+        "ar",
+        "en",
+        "fr",
+        "id",
+        "tr",
+        "ur",
+        "es"
+      ],
+      "usedIn": [
+        "assets/js/home.js"
+      ]
+    },
+    {
+      "key": "premium.head.second",
+      "category": "B: interface",
+      "namespace": "premium",
+      "arabicReference": "وأثرٌ في قلبك.",
+      "definedLanguages": [
+        "ar",
+        "en",
+        "fr",
+        "id",
+        "tr",
+        "ur",
+        "es"
+      ],
+      "usedIn": [
+        "assets/js/home.js"
+      ]
+    },
+    {
+      "key": "premium.home.description",
+      "category": "B: interface",
+      "namespace": "premium",
+      "arabicReference": "اقرأ وردك، أو افتح كتابًا، أو استمع إلى ما يعينك اليوم.",
+      "definedLanguages": [
+        "ar",
+        "en",
+        "fr",
+        "id",
+        "tr",
+        "ur",
+        "es"
+      ],
+      "usedIn": [
+        "assets/js/home.js"
+      ]
+    },
+    {
       "key": "gateways.eeeabade98",
       "category": "B: interface",
       "namespace": "gateways",
@@ -137,6 +191,7 @@
       "usedIn": [
         "assets/js/admin.js",
         "assets/js/gateways.js",
+        "assets/js/home.js",
         "source-pages/admin.html",
         "source-pages/index.html"
       ]
@@ -156,7 +211,8 @@
         "es"
       ],
       "usedIn": [
-        "assets/js/gateways.js"
+        "assets/js/gateways.js",
+        "assets/js/rouh.js"
       ]
     },
     {
@@ -175,6 +231,7 @@
       ],
       "usedIn": [
         "assets/js/gateways.js",
+        "assets/js/home.js",
         "assets/js/navigation.js",
         "assets/js/settings.js",
         "source-pages/index.html"
@@ -196,6 +253,7 @@
       ],
       "usedIn": [
         "assets/js/gateways.js",
+        "assets/js/home.js",
         "assets/js/navigation.js",
         "assets/js/settings.js",
         "source-pages/index.html",
@@ -218,6 +276,7 @@
       ],
       "usedIn": [
         "assets/js/gateways.js",
+        "assets/js/home.js",
         "assets/js/navigation.js",
         "assets/js/settings.js",
         "assets/js/talk.js",
@@ -240,7 +299,11 @@
       ],
       "usedIn": [
         "assets/js/gateways.js",
-        "assets/js/navigation.js"
+        "assets/js/home.js",
+        "assets/js/navigation.js",
+        "assets/js/rouh.js",
+        "assets/js/settings.js",
+        "source-pages/index.html"
       ]
     },
     {
@@ -259,6 +322,7 @@
       ],
       "usedIn": [
         "assets/js/gateways.js",
+        "assets/js/home.js",
         "assets/js/navigation.js",
         "assets/js/quran-reader.js",
         "assets/js/settings.js",
@@ -281,6 +345,7 @@
       ],
       "usedIn": [
         "assets/js/gateways.js",
+        "assets/js/home.js",
         "assets/js/navigation.js",
         "assets/js/quran-reader.js",
         "assets/js/settings.js",
@@ -303,6 +368,7 @@
       ],
       "usedIn": [
         "assets/js/gateways.js",
+        "assets/js/home.js",
         "assets/js/navigation.js",
         "assets/js/quran-reader.js",
         "source-pages/index.html"
@@ -324,6 +390,7 @@
       ],
       "usedIn": [
         "assets/js/gateways.js",
+        "assets/js/home.js",
         "assets/js/navigation.js",
         "assets/js/quran-reader.js",
         "source-pages/index.html"
@@ -345,6 +412,7 @@
       ],
       "usedIn": [
         "assets/js/gateways.js",
+        "assets/js/home.js",
         "assets/js/navigation.js",
         "assets/js/settings.js",
         "source-pages/reader.html"
@@ -389,6 +457,7 @@
       ],
       "usedIn": [
         "assets/js/gateways.js",
+        "assets/js/home.js",
         "assets/js/navigation.js",
         "assets/js/seerah.js",
         "assets/js/settings.js",
@@ -450,7 +519,9 @@
       ],
       "usedIn": [
         "assets/js/gateways.js",
+        "assets/js/home.js",
         "assets/js/quran-reader.js",
+        "assets/js/rouh.js",
         "source-pages/seerah.html"
       ]
     },
@@ -470,6 +541,7 @@
       ],
       "usedIn": [
         "assets/js/gateways.js",
+        "assets/js/home.js",
         "assets/js/quran-reader.js"
       ]
     },
@@ -581,7 +653,7 @@
         "es"
       ],
       "usedIn": [
-        "assets/js/gateways.js"
+        "assets/js/home.js"
       ]
     },
     {
@@ -599,7 +671,7 @@
         "es"
       ],
       "usedIn": [
-        "assets/js/gateways.js"
+        "assets/js/home.js"
       ]
     },
     {
@@ -617,7 +689,7 @@
         "es"
       ],
       "usedIn": [
-        "assets/js/gateways.js"
+        "assets/js/home.js"
       ]
     },
     {
@@ -991,6 +1063,7 @@
         "es"
       ],
       "usedIn": [
+        "assets/js/admin.js",
         "assets/js/heart-hadith.js",
         "assets/js/quran-reader.js",
         "assets/js/steadfastness.js",
@@ -1018,6 +1091,8 @@
         "assets/js/heart-remedies.js",
         "assets/js/quran-reader.js",
         "assets/js/quran.js",
+        "assets/js/rouh-data.js",
+        "assets/js/rouh.js",
         "assets/js/steadfastness.js",
         "source-pages/admin.html",
         "source-pages/index.html",
@@ -1134,7 +1209,6 @@
         "es"
       ],
       "usedIn": [
-        "assets/js/admin.js",
         "assets/js/quran-reader.js",
         "assets/js/steadfastness.js",
         "source-pages/index.html"
@@ -1397,6 +1471,7 @@
         "es"
       ],
       "usedIn": [
+        "assets/js/home.js",
         "assets/js/quran-reader.js",
         "assets/js/steadfastness.js",
         "source-pages/admin.html",
@@ -1455,6 +1530,7 @@
         "es"
       ],
       "usedIn": [
+        "assets/js/home.js",
         "source-pages/index.html"
       ]
     },
@@ -1603,6 +1679,7 @@
         "assets/js/document-reader.js",
         "assets/js/gateways.js",
         "assets/js/navigation.js",
+        "assets/js/rouh.js",
         "assets/js/settings.js",
         "source-pages/index.html",
         "source-pages/seerah.html"
@@ -1679,7 +1756,7 @@
         "es"
       ],
       "usedIn": [
-        "assets/js/gateways.js",
+        "assets/js/home.js",
         "assets/js/settings.js",
         "source-pages/index.html"
       ]
@@ -1791,9 +1868,7 @@
         "ur",
         "es"
       ],
-      "usedIn": [
-        "assets/js/quran-reader.js"
-      ]
+      "usedIn": []
     },
     {
       "key": "quran-reader.cd2a466d9c",
@@ -1809,9 +1884,7 @@
         "ur",
         "es"
       ],
-      "usedIn": [
-        "assets/js/quran-reader.js"
-      ]
+      "usedIn": []
     },
     {
       "key": "quran-reader.7363c52767",
@@ -1827,9 +1900,7 @@
         "ur",
         "es"
       ],
-      "usedIn": [
-        "assets/js/quran-reader.js"
-      ]
+      "usedIn": []
     },
     {
       "key": "quran-reader.75d24d0a1a",
@@ -1845,9 +1916,7 @@
         "ur",
         "es"
       ],
-      "usedIn": [
-        "assets/js/quran-reader.js"
-      ]
+      "usedIn": []
     },
     {
       "key": "quran-reader.3ddb39c6ab",
@@ -1899,9 +1968,7 @@
         "ur",
         "es"
       ],
-      "usedIn": [
-        "assets/js/quran-reader.js"
-      ]
+      "usedIn": []
     },
     {
       "key": "quran-reader.80b44ac838",
@@ -1919,6 +1986,7 @@
       ],
       "usedIn": [
         "assets/js/account-security.js",
+        "assets/js/admin.js",
         "assets/js/quran-reader.js"
       ]
     },
@@ -1936,9 +2004,7 @@
         "ur",
         "es"
       ],
-      "usedIn": [
-        "assets/js/quran-reader.js"
-      ]
+      "usedIn": []
     },
     {
       "key": "settings.66dcee1f46",
@@ -2111,6 +2177,7 @@
         "es"
       ],
       "usedIn": [
+        "assets/js/rouh.js",
         "assets/js/settings.js",
         "assets/js/steadfastness.js",
         "source-pages/index.html"
@@ -2150,6 +2217,7 @@
         "es"
       ],
       "usedIn": [
+        "assets/js/rouh.js",
         "assets/js/settings.js",
         "assets/js/steadfastness.js"
       ]
@@ -2189,6 +2257,7 @@
       "usedIn": [
         "assets/js/accessibility.js",
         "assets/js/gateways.js",
+        "assets/js/rouh.js",
         "assets/js/settings.js",
         "assets/js/talk.js",
         "source-pages/index.html"
@@ -2324,8 +2393,7 @@
         "assets/js/account-sync.js",
         "assets/js/account.js",
         "assets/js/admin.js",
-        "assets/js/profile.js",
-        "assets/js/talk.js"
+        "assets/js/profile.js"
       ]
     },
     {
@@ -2378,9 +2446,7 @@
         "ur",
         "es"
       ],
-      "usedIn": [
-        "assets/js/access.js"
-      ]
+      "usedIn": []
     },
     {
       "key": "access.4587134346",
@@ -4156,6 +4222,7 @@
       "usedIn": [
         "assets/js/document-reader.js",
         "assets/js/gateways.js",
+        "assets/js/rouh.js",
         "source-pages/seerah.html"
       ]
     },
@@ -4820,7 +4887,7 @@
         "es"
       ],
       "usedIn": [
-        "assets/js/gateways.js"
+        "assets/js/home.js"
       ]
     },
     {
@@ -4837,9 +4904,7 @@
         "ur",
         "es"
       ],
-      "usedIn": [
-        "assets/js/gateways.js"
-      ]
+      "usedIn": []
     },
     {
       "key": "gateways.d752e0bb99",
@@ -4855,9 +4920,7 @@
         "ur",
         "es"
       ],
-      "usedIn": [
-        "assets/js/gateways.js"
-      ]
+      "usedIn": []
     },
     {
       "key": "gateways.5510206c61",
@@ -4873,9 +4936,7 @@
         "ur",
         "es"
       ],
-      "usedIn": [
-        "assets/js/gateways.js"
-      ]
+      "usedIn": []
     },
     {
       "key": "gateways.30b0a3390c",
@@ -4891,9 +4952,7 @@
         "ur",
         "es"
       ],
-      "usedIn": [
-        "assets/js/gateways.js"
-      ]
+      "usedIn": []
     },
     {
       "key": "gateways.1cf5ab53c1",
@@ -4909,9 +4968,7 @@
         "ur",
         "es"
       ],
-      "usedIn": [
-        "assets/js/gateways.js"
-      ]
+      "usedIn": []
     },
     {
       "key": "gateways.74c572e45c",
@@ -4928,7 +4985,7 @@
         "es"
       ],
       "usedIn": [
-        "assets/js/gateways.js"
+        "assets/js/home.js"
       ]
     },
     {
@@ -4946,7 +5003,7 @@
         "es"
       ],
       "usedIn": [
-        "assets/js/gateways.js"
+        "assets/js/home.js"
       ]
     },
     {
@@ -4964,7 +5021,7 @@
         "es"
       ],
       "usedIn": [
-        "assets/js/gateways.js"
+        "assets/js/home.js"
       ]
     },
     {
@@ -5767,9 +5824,7 @@
         "ur",
         "es"
       ],
-      "usedIn": [
-        "assets/js/gateways.js"
-      ]
+      "usedIn": []
     },
     {
       "key": "gateways.19e14982ec",
@@ -6021,6 +6076,7 @@
         "assets/js/heart-remedies.js",
         "assets/js/steadfastness.js",
         "source-pages/index.html",
+        "source-pages/reader.html",
         "source-pages/seerah.html"
       ]
     },
@@ -6101,6 +6157,7 @@
       "usedIn": [
         "assets/js/heart-hadith.js",
         "assets/js/heart-remedies.js",
+        "assets/js/rouh-data.js",
         "assets/js/steadfastness.js",
         "source-pages/index.html"
       ]
@@ -6161,6 +6218,7 @@
       "usedIn": [
         "assets/js/heart-hadith.js",
         "assets/js/heart-remedies.js",
+        "assets/js/rouh-data.js",
         "assets/js/steadfastness.js",
         "source-pages/index.html"
       ]
@@ -10357,9 +10415,7 @@
         "ur",
         "es"
       ],
-      "usedIn": [
-        "assets/js/navigation.js"
-      ]
+      "usedIn": []
     },
     {
       "key": "profile.5501b1fc9f",
@@ -11891,6 +11947,7 @@
         "assets/js/heart-hadith.js",
         "assets/js/heart-remedies.js",
         "assets/js/quran.js",
+        "assets/js/rouh-data.js",
         "assets/js/steadfastness.js",
         "source-pages/index.html",
         "source-pages/reader.html"
@@ -12738,9 +12795,7 @@
         "ur",
         "es"
       ],
-      "usedIn": [
-        "assets/js/reading-links.js"
-      ]
+      "usedIn": []
     },
     {
       "key": "settings.71b5f72781",
@@ -13630,9 +13685,7 @@
         "ur",
         "es"
       ],
-      "usedIn": [
-        "assets/js/talk.js"
-      ]
+      "usedIn": []
     },
     {
       "key": "talk.9ca4c06105",
@@ -13706,7 +13759,9 @@
         "es"
       ],
       "usedIn": [
-        "assets/js/talk.js"
+        "assets/js/admin.js",
+        "assets/js/talk.js",
+        "source-pages/admin.html"
       ]
     },
     {
@@ -13778,7 +13833,7 @@
         "es"
       ],
       "usedIn": [
-        "assets/js/talk.js"
+        "assets/js/admin.js"
       ]
     },
     {
@@ -13795,9 +13850,7 @@
         "ur",
         "es"
       ],
-      "usedIn": [
-        "assets/js/talk.js"
-      ]
+      "usedIn": []
     },
     {
       "key": "talk.b423142bd8",
@@ -13813,9 +13866,7 @@
         "ur",
         "es"
       ],
-      "usedIn": [
-        "assets/js/talk.js"
-      ]
+      "usedIn": []
     },
     {
       "key": "talk.167cee3d54",
@@ -13831,9 +13882,7 @@
         "ur",
         "es"
       ],
-      "usedIn": [
-        "assets/js/talk.js"
-      ]
+      "usedIn": []
     },
     {
       "key": "talk.72ed64e002",
@@ -13867,9 +13916,7 @@
         "ur",
         "es"
       ],
-      "usedIn": [
-        "assets/js/talk.js"
-      ]
+      "usedIn": []
     },
     {
       "key": "talk.27813f1a76",
@@ -13905,7 +13952,8 @@
       ],
       "usedIn": [
         "assets/js/admin.js",
-        "assets/js/talk.js"
+        "assets/js/talk.js",
+        "source-pages/admin.html"
       ]
     },
     {
@@ -14236,7 +14284,7 @@
       "key": "talk.aefcd2ba0d",
       "category": "B: interface",
       "namespace": "talk",
-      "arabicReference": "يمكنك الرفع بدون حساب، لكن عند تسجيل الدخول سيظهر اسم حسابك وصورتك مع الفيديو بعد اعتماده. جميع المقاطع تمر على مراجعة الإدارة قبل النشر.",
+      "arabicReference": "سجّل الدخول لرفع فيديو. سيظهر اسم حسابك وصورتك مع المقطع بعد اعتماده. تُراجع الإدارة جميع المقاطع قبل نشرها.",
       "definedLanguages": [
         "ar",
         "en",
@@ -14784,9 +14832,7 @@
         "ur",
         "es"
       ],
-      "usedIn": [
-        "source-pages/index.html"
-      ]
+      "usedIn": []
     },
     {
       "key": "index.8ad730b113",
@@ -14802,9 +14848,7 @@
         "ur",
         "es"
       ],
-      "usedIn": [
-        "source-pages/index.html"
-      ]
+      "usedIn": []
     },
     {
       "key": "index.709347d395",
@@ -14820,9 +14864,7 @@
         "ur",
         "es"
       ],
-      "usedIn": [
-        "source-pages/index.html"
-      ]
+      "usedIn": []
     },
     {
       "key": "index.8c0529b29e",
@@ -15544,6 +15586,7 @@
       "usedIn": [
         "assets/js/heart-hadith.js",
         "assets/js/heart-remedies.js",
+        "assets/js/rouh-data.js",
         "assets/js/steadfastness.js",
         "source-pages/index.html"
       ]
@@ -16955,9 +16998,7 @@
         "ur",
         "es"
       ],
-      "usedIn": [
-        "source-pages/index.html"
-      ]
+      "usedIn": []
     },
     {
       "key": "index.516e93c4eb",
@@ -16973,9 +17014,7 @@
         "ur",
         "es"
       ],
-      "usedIn": [
-        "source-pages/index.html"
-      ]
+      "usedIn": []
     },
     {
       "key": "index.a2aa1eaea5",
@@ -17208,6 +17247,7 @@
         "es"
       ],
       "usedIn": [
+        "assets/js/rouh.js",
         "source-pages/seerah.html"
       ]
     },
@@ -17226,6 +17266,7 @@
         "es"
       ],
       "usedIn": [
+        "assets/js/rouh.js",
         "source-pages/seerah.html"
       ]
     },
@@ -17591,6 +17632,695 @@
       ],
       "usedIn": [
         "assets/js/heart-hadith.js"
+      ]
+    },
+    {
+      "key": "roles.owner",
+      "category": "B: interface",
+      "namespace": "roles",
+      "arabicReference": "المالك",
+      "definedLanguages": [
+        "ar",
+        "en",
+        "fr",
+        "id",
+        "tr",
+        "ur",
+        "es"
+      ],
+      "usedIn": [
+        "assets/js/access.js",
+        "assets/js/admin.js"
+      ]
+    },
+    {
+      "key": "roles.admin",
+      "category": "B: interface",
+      "namespace": "roles",
+      "arabicReference": "مدير",
+      "definedLanguages": [
+        "ar",
+        "en",
+        "fr",
+        "id",
+        "tr",
+        "ur",
+        "es"
+      ],
+      "usedIn": [
+        "assets/js/admin.js"
+      ]
+    },
+    {
+      "key": "roles.moderator",
+      "category": "B: interface",
+      "namespace": "roles",
+      "arabicReference": "مشرف",
+      "definedLanguages": [
+        "ar",
+        "en",
+        "fr",
+        "id",
+        "tr",
+        "ur",
+        "es"
+      ],
+      "usedIn": [
+        "assets/js/admin.js"
+      ]
+    },
+    {
+      "key": "roles.user",
+      "category": "B: interface",
+      "namespace": "roles",
+      "arabicReference": "مستخدم",
+      "definedLanguages": [
+        "ar",
+        "en",
+        "fr",
+        "id",
+        "tr",
+        "ur",
+        "es"
+      ],
+      "usedIn": [
+        "assets/js/admin.js",
+        "source-pages/admin.html",
+        "source-pages/index.html"
+      ]
+    },
+    {
+      "key": "roles.panel",
+      "category": "B: interface",
+      "namespace": "roles",
+      "arabicReference": "لوحة الإدارة",
+      "definedLanguages": [
+        "ar",
+        "en",
+        "fr",
+        "id",
+        "tr",
+        "ur",
+        "es"
+      ],
+      "usedIn": [
+        "assets/js/access.js",
+        "source-pages/admin.html"
+      ]
+    },
+    {
+      "key": "social.reply",
+      "category": "B: interface",
+      "namespace": "social",
+      "arabicReference": "رد",
+      "definedLanguages": [
+        "ar",
+        "en",
+        "fr",
+        "id",
+        "tr",
+        "ur",
+        "es"
+      ],
+      "usedIn": [
+        "assets/js/admin.js",
+        "assets/js/gateways.js",
+        "assets/js/heart-hadith.js",
+        "assets/js/heart-remedies.js",
+        "assets/js/i18n.js",
+        "assets/js/quran-reader.js",
+        "assets/js/rouh-data.js",
+        "assets/js/steadfastness.js",
+        "assets/js/talk.js",
+        "source-pages/index.html"
+      ]
+    },
+    {
+      "key": "social.replies",
+      "category": "B: interface",
+      "namespace": "social",
+      "arabicReference": "الردود ({count})",
+      "definedLanguages": [
+        "ar",
+        "en",
+        "fr",
+        "id",
+        "tr",
+        "ur",
+        "es"
+      ],
+      "usedIn": [
+        "assets/js/talk.js"
+      ]
+    },
+    {
+      "key": "social.delete",
+      "category": "B: interface",
+      "namespace": "social",
+      "arabicReference": "حذف",
+      "definedLanguages": [
+        "ar",
+        "en",
+        "fr",
+        "id",
+        "tr",
+        "ur",
+        "es"
+      ],
+      "usedIn": [
+        "assets/js/admin.js",
+        "assets/js/talk.js",
+        "source-pages/admin.html"
+      ]
+    },
+    {
+      "key": "social.confirm",
+      "category": "B: interface",
+      "namespace": "social",
+      "arabicReference": "هل تريد حذف هذا التعليق؟",
+      "definedLanguages": [
+        "ar",
+        "en",
+        "fr",
+        "id",
+        "tr",
+        "ur",
+        "es"
+      ],
+      "usedIn": [
+        "assets/js/talk.js"
+      ]
+    },
+    {
+      "key": "social.cancel",
+      "category": "B: interface",
+      "namespace": "social",
+      "arabicReference": "إلغاء الرد",
+      "definedLanguages": [
+        "ar",
+        "en",
+        "fr",
+        "id",
+        "tr",
+        "ur",
+        "es"
+      ],
+      "usedIn": [
+        "assets/js/talk.js"
+      ]
+    },
+    {
+      "key": "social.more",
+      "category": "B: interface",
+      "namespace": "social",
+      "arabicReference": "عرض المزيد",
+      "definedLanguages": [
+        "ar",
+        "en",
+        "fr",
+        "id",
+        "tr",
+        "ur",
+        "es"
+      ],
+      "usedIn": [
+        "assets/js/talk.js",
+        "source-pages/admin.html"
+      ]
+    },
+    {
+      "key": "social.profile",
+      "category": "B: interface",
+      "namespace": "social",
+      "arabicReference": "الملف العام",
+      "definedLanguages": [
+        "ar",
+        "en",
+        "fr",
+        "id",
+        "tr",
+        "ur",
+        "es"
+      ],
+      "usedIn": [
+        "assets/js/talk.js"
+      ]
+    },
+    {
+      "key": "social.publisher",
+      "category": "B: interface",
+      "namespace": "social",
+      "arabicReference": "الناشر",
+      "definedLanguages": [
+        "ar",
+        "en",
+        "fr",
+        "id",
+        "tr",
+        "ur",
+        "es"
+      ],
+      "usedIn": [
+        "assets/js/admin.js",
+        "assets/js/talk.js",
+        "source-pages/admin.html"
+      ]
+    },
+    {
+      "key": "social.recent",
+      "category": "B: interface",
+      "namespace": "social",
+      "arabicReference": "المقاطع المنشورة",
+      "definedLanguages": [
+        "ar",
+        "en",
+        "fr",
+        "id",
+        "tr",
+        "ur",
+        "es"
+      ],
+      "usedIn": [
+        "assets/js/talk.js"
+      ]
+    },
+    {
+      "key": "social.failed",
+      "category": "B: interface",
+      "namespace": "social",
+      "arabicReference": "تعذر إتمام الطلب. حاول مرة أخرى.",
+      "definedLanguages": [
+        "ar",
+        "en",
+        "fr",
+        "id",
+        "tr",
+        "ur",
+        "es"
+      ],
+      "usedIn": [
+        "assets/js/talk.js"
+      ]
+    },
+    {
+      "key": "rouh.description",
+      "category": "B: interface",
+      "namespace": "rouh",
+      "arabicReference": "مقاطع مختارة للتأمل والتعلّم، تعود إليها حين تحتاجها.",
+      "definedLanguages": [
+        "ar",
+        "en",
+        "fr",
+        "id",
+        "tr",
+        "ur",
+        "es"
+      ],
+      "usedIn": [
+        "assets/js/home.js"
+      ]
+    },
+    {
+      "key": "rouh.question",
+      "category": "B: interface",
+      "namespace": "rouh",
+      "arabicReference": "ماذا يحتاج قلبك الآن؟",
+      "definedLanguages": [
+        "ar",
+        "en",
+        "fr",
+        "id",
+        "tr",
+        "ur",
+        "es"
+      ],
+      "usedIn": [
+        "source-pages/index.html"
+      ]
+    },
+    {
+      "key": "rouh.all",
+      "category": "B: interface",
+      "namespace": "rouh",
+      "arabicReference": "الكل",
+      "definedLanguages": [
+        "ar",
+        "en",
+        "fr",
+        "id",
+        "tr",
+        "ur",
+        "es"
+      ],
+      "usedIn": [
+        "assets/js/heart-hadith.js",
+        "assets/js/heart-remedies.js",
+        "assets/js/steadfastness.js",
+        "source-pages/admin.html",
+        "source-pages/index.html"
+      ]
+    },
+    {
+      "key": "rouh.saved",
+      "category": "B: interface",
+      "namespace": "rouh",
+      "arabicReference": "محفوظاتي",
+      "definedLanguages": [
+        "ar",
+        "en",
+        "fr",
+        "id",
+        "tr",
+        "ur",
+        "es"
+      ],
+      "usedIn": []
+    },
+    {
+      "key": "rouh.save",
+      "category": "B: interface",
+      "namespace": "rouh",
+      "arabicReference": "احفظه لوقت الحاجة",
+      "definedLanguages": [
+        "ar",
+        "en",
+        "fr",
+        "id",
+        "tr",
+        "ur",
+        "es"
+      ],
+      "usedIn": []
+    },
+    {
+      "key": "rouh.unsave",
+      "category": "B: interface",
+      "namespace": "rouh",
+      "arabicReference": "إزالة من المحفوظات",
+      "definedLanguages": [
+        "ar",
+        "en",
+        "fr",
+        "id",
+        "tr",
+        "ur",
+        "es"
+      ],
+      "usedIn": []
+    },
+    {
+      "key": "rouh.daily",
+      "category": "B: interface",
+      "namespace": "rouh",
+      "arabicReference": "مقطع اليوم",
+      "definedLanguages": [
+        "ar",
+        "en",
+        "fr",
+        "id",
+        "tr",
+        "ur",
+        "es"
+      ],
+      "usedIn": []
+    },
+    {
+      "key": "rouh.heart",
+      "category": "B: interface",
+      "namespace": "rouh",
+      "arabicReference": "تزكية القلب",
+      "definedLanguages": [
+        "ar",
+        "en",
+        "fr",
+        "id",
+        "tr",
+        "ur",
+        "es"
+      ],
+      "usedIn": [
+        "assets/js/home.js"
+      ]
+    },
+    {
+      "key": "rouh.worship",
+      "category": "B: interface",
+      "namespace": "rouh",
+      "arabicReference": "العبادات والذكر",
+      "definedLanguages": [
+        "ar",
+        "en",
+        "fr",
+        "id",
+        "tr",
+        "ur",
+        "es"
+      ],
+      "usedIn": [
+        "assets/js/home.js"
+      ]
+    },
+    {
+      "key": "rouh.prayer",
+      "category": "B: interface",
+      "namespace": "rouh",
+      "arabicReference": "الصلاة",
+      "definedLanguages": [
+        "ar",
+        "en",
+        "fr",
+        "id",
+        "tr",
+        "ur",
+        "es"
+      ],
+      "usedIn": [
+        "assets/js/heart-hadith.js",
+        "assets/js/heart-remedies.js",
+        "assets/js/rouh-data.js",
+        "assets/js/steadfastness.js",
+        "source-pages/index.html"
+      ]
+    },
+    {
+      "key": "rouh.quran",
+      "category": "B: interface",
+      "namespace": "rouh",
+      "arabicReference": "القرآن",
+      "definedLanguages": [
+        "ar",
+        "en",
+        "fr",
+        "id",
+        "tr",
+        "ur",
+        "es"
+      ],
+      "usedIn": [
+        "assets/js/documents.js",
+        "assets/js/gateways.js",
+        "assets/js/heart-hadith.js",
+        "assets/js/heart-remedies.js",
+        "assets/js/quran.js",
+        "assets/js/steadfastness.js",
+        "source-pages/index.html",
+        "source-pages/reader.html"
+      ]
+    },
+    {
+      "key": "rouh.repentance",
+      "category": "B: interface",
+      "namespace": "rouh",
+      "arabicReference": "التوبة والعودة",
+      "definedLanguages": [
+        "ar",
+        "en",
+        "fr",
+        "id",
+        "tr",
+        "ur",
+        "es"
+      ],
+      "usedIn": []
+    },
+    {
+      "key": "rouh.resolve",
+      "category": "B: interface",
+      "namespace": "rouh",
+      "arabicReference": "الهمة والثبات",
+      "definedLanguages": [
+        "ar",
+        "en",
+        "fr",
+        "id",
+        "tr",
+        "ur",
+        "es"
+      ],
+      "usedIn": [
+        "assets/js/home.js"
+      ]
+    },
+    {
+      "key": "rouh.weak",
+      "category": "B: interface",
+      "namespace": "rouh",
+      "arabicReference": "حين تضعف",
+      "definedLanguages": [
+        "ar",
+        "en",
+        "fr",
+        "id",
+        "tr",
+        "ur",
+        "es"
+      ],
+      "usedIn": []
+    },
+    {
+      "key": "rouh.short",
+      "category": "B: interface",
+      "namespace": "rouh",
+      "arabicReference": "مقاطع قصيرة",
+      "definedLanguages": [
+        "ar",
+        "en",
+        "fr",
+        "id",
+        "tr",
+        "ur",
+        "es"
+      ],
+      "usedIn": []
+    },
+    {
+      "key": "rouh.certainty",
+      "category": "B: interface",
+      "namespace": "rouh",
+      "arabicReference": "اليقين والرد على الشبهات",
+      "definedLanguages": [
+        "ar",
+        "en",
+        "fr",
+        "id",
+        "tr",
+        "ur",
+        "es"
+      ],
+      "usedIn": []
+    },
+    {
+      "key": "rouh.reference",
+      "category": "B: interface",
+      "namespace": "rouh",
+      "arabicReference": "مرجع مطوّل",
+      "definedLanguages": [
+        "ar",
+        "en",
+        "fr",
+        "id",
+        "tr",
+        "ur",
+        "es"
+      ],
+      "usedIn": []
+    },
+    {
+      "key": "rouh.play",
+      "category": "B: interface",
+      "namespace": "rouh",
+      "arabicReference": "شاهد المقطع",
+      "definedLanguages": [
+        "ar",
+        "en",
+        "fr",
+        "id",
+        "tr",
+        "ur",
+        "es"
+      ],
+      "usedIn": []
+    },
+    {
+      "key": "rouh.youtube",
+      "category": "B: interface",
+      "namespace": "rouh",
+      "arabicReference": "افتح في YouTube",
+      "definedLanguages": [
+        "ar",
+        "en",
+        "fr",
+        "id",
+        "tr",
+        "ur",
+        "es"
+      ],
+      "usedIn": []
+    },
+    {
+      "key": "rouh.fallback",
+      "category": "B: interface",
+      "namespace": "rouh",
+      "arabicReference": "قد يقيّد YouTube تشغيل بعض المقاطع هنا. إذا تعذر التشغيل، يمكنك فتح المقطع في YouTube.",
+      "definedLanguages": [
+        "ar",
+        "en",
+        "fr",
+        "id",
+        "tr",
+        "ur",
+        "es"
+      ],
+      "usedIn": []
+    },
+    {
+      "key": "rouh.empty",
+      "category": "B: interface",
+      "namespace": "rouh",
+      "arabicReference": "لا توجد مقاطع محفوظة بعد.",
+      "definedLanguages": [
+        "ar",
+        "en",
+        "fr",
+        "id",
+        "tr",
+        "ur",
+        "es"
+      ],
+      "usedIn": []
+    },
+    {
+      "key": "rouh.unavailable",
+      "category": "B: interface",
+      "namespace": "rouh",
+      "arabicReference": "تعذر تحميل المشغّل هنا. يمكنك مشاهدة المقطع عبر الرابط التالي.",
+      "definedLanguages": [
+        "ar",
+        "en",
+        "fr",
+        "id",
+        "tr",
+        "ur",
+        "es"
+      ],
+      "usedIn": []
+    },
+    {
+      "key": "edition.quick",
+      "category": "B: interface",
+      "namespace": "edition",
+      "arabicReference": "أدوات يومية",
+      "definedLanguages": [
+        "ar",
+        "en",
+        "fr",
+        "id",
+        "tr",
+        "ur",
+        "es"
+      ],
+      "usedIn": [
+        "assets/js/home.js"
       ]
     }
   ]

@@ -22,7 +22,7 @@ export function serviceClient() {
 function cors(req: Request): Record<string,string> {
   const origin=req.headers.get('origin');
   const allowed=new Set(['https://zad-el-islam.github.io','https://abuhurira-mz.github.io']);
-  if(origin && !allowed.has(origin) && !/^http:\/\/(localhost|127\.0\.0\.1)(:\d{1,5})?$/.test(origin)) fail(403,'origin_not_allowed');
+  if(origin && !allowed.has(origin)) fail(403,'origin_not_allowed');
   return {'Vary':'Origin',...(origin?{'Access-Control-Allow-Origin':origin}:{}),
     'Access-Control-Allow-Headers':'content-type, apikey, authorization, x-client-info',
     'Access-Control-Allow-Methods':'POST, OPTIONS'};

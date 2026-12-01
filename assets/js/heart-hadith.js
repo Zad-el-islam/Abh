@@ -804,7 +804,7 @@
     const t = u[H()],
       a = T("heartDailyPack");
     if (!a) return;
-    a.innerHTML = ("\n      <div class=\"heartDailyItem\"><small>" + ZadI18n.html("heart-hadith.d751d1f718") + "</small><p style=\"font-family:Amiri,'Traditional Arabic',serif;font-size:23px;text-align:center\">" + ZadI18n.source(t.verse) + "</p><span class=\"heartSource\">" + ZadI18n.source(t.verseSource) + "</span></div>\n      <div class=\"heartDailyItem\"><small>" + ZadI18n.html("heart-hadith.c1fe214c21") + "</small><p>" + ZadI18n.source(t.hadith) + "</p><span class=\"heartSource\">" + ZadI18n.source(t.hadithSource) + "</span></div>\n      <div class=\"heartDailyItem\"><small>" + ZadI18n.html("heart-hadith.db8f54ba6c") + "</small><p style=\"font-size:20px;text-align:center\">" + ZadI18n.source(t.dhikr) + "</p></div>\n      <div class=\"heartDailyItem\"><small>" + ZadI18n.html("heart-hadith.6e39110dc8") + "</small><p>" + (ZadI18n.ui(t.action)) + "</p></div>");
+    a.innerHTML = ("\n      <div class=\"heartDailyItem\"><small>" + ZadI18n.html("heart-hadith.d751d1f718") + "</small><p data-layout=\"s9\">" + ZadI18n.source(t.verse) + "</p><span class=\"heartSource\">" + ZadI18n.source(t.verseSource) + "</span></div>\n      <div class=\"heartDailyItem\"><small>" + ZadI18n.html("heart-hadith.c1fe214c21") + "</small><p>" + ZadI18n.source(t.hadith) + "</p><span class=\"heartSource\">" + ZadI18n.source(t.hadithSource) + "</span></div>\n      <div class=\"heartDailyItem\"><small>" + ZadI18n.html("heart-hadith.db8f54ba6c") + "</small><p data-layout=\"s10\">" + ZadI18n.source(t.dhikr) + "</p></div>\n      <div class=\"heartDailyItem\"><small>" + ZadI18n.html("heart-hadith.6e39110dc8") + "</small><p>" + (ZadI18n.ui(t.action)) + "</p></div>");
     const n = E(e, {})[L()],
       o = T("heartDailyDone");
     o && (o.classList.toggle("done", !!n), o.textContent = n ? ZadI18n.t("heart-hadith.ab1e584413") : ZadI18n.t("heart-hadith.5b01eb5142"))
@@ -812,12 +812,12 @@
 
   function R() {
     const t = T("heartMoodGrid");
-    t && (t.innerHTML = Object.entries(l).map(([t, e]) => `<button id="heartMood-${t}" onclick="heartChooseMood('${t}')">${e.icon} ${e.label}</button>`).join(""))
+    t && (t.innerHTML = Object.entries(l).map(([t, e]) => `<button id="heartMood-${t}" data-ui-click="heartChooseMood" data-ui-arg="${t}">${e.icon} ${e.label}</button>`).join(""))
   }
 
   function N(t) {
     const e = p(t);
-    e && (document.querySelectorAll("#heartMoodGrid button").forEach(t => t.classList.remove("active")), T("heartMood-" + t)?.classList.add("active"), T("heartRemedyResult").innerHTML = ("<h3>" + (e.icon) + " " + (e.title) + "</h3><div class=\"verse\">" + ZadI18n.source(e.verse) + "</div><div class=\"status\" style=\"text-align:center\">" + ZadI18n.source(e.source) + "</div><div class=\"heartActionBox\"><b>" + ZadI18n.html("heart-hadith.4927cd5a6c") + "</b><br>" + ZadI18n.source(e.dua) + "<div class=\"status\" style=\"margin-top:5px\">" + ZadI18n.source(e.duaSource) + "</div></div><div class=\"heartActionBox\"><b>" + ZadI18n.html("heart-hadith.dd6d1d1a82") + "</b><br>" + (ZadI18n.ui(e.action)) + "</div><div class=\"row\" style=\"margin-top:11px\"><button onclick=\"heartAnotherRemedy('" + (t) + "')\">" + ZadI18n.html("heart-hadith.45ce0ac48f") + "</button><button class=\"secondary\" onclick=\"heartCopyRemedy('" + (t) + "')\">" + ZadI18n.html("heart-hadith.8ce4f331de") + "</button></div>"))
+    e && (document.querySelectorAll("#heartMoodGrid button").forEach(t => t.classList.remove("active")), T("heartMood-" + t)?.classList.add("active"), T("heartRemedyResult").innerHTML = ("<h3>" + (e.icon) + " " + (e.title) + "</h3><div class=\"verse\">" + ZadI18n.source(e.verse) + "</div><div class=\"status\" data-layout=\"s11\">" + ZadI18n.source(e.source) + "</div><div class=\"heartActionBox\"><b>" + ZadI18n.html("heart-hadith.4927cd5a6c") + "</b><br>" + ZadI18n.source(e.dua) + "<div class=\"status\" data-layout=\"s12\">" + ZadI18n.source(e.duaSource) + "</div></div><div class=\"heartActionBox\"><b>" + ZadI18n.html("heart-hadith.dd6d1d1a82") + "</b><br>" + (ZadI18n.ui(e.action)) + "</div><div class=\"row\" data-layout=\"s13\"><button data-ui-click=\"heartAnotherRemedy\" data-ui-arg=\"" + (t) + "\">" + ZadI18n.html("heart-hadith.45ce0ac48f") + "</button><button class=\"secondary\" data-ui-click=\"heartCopyRemedy\" data-ui-arg=\"" + (t) + "\">" + ZadI18n.html("heart-hadith.8ce4f331de") + "</button></div>"))
   }
 
   function B() {
@@ -826,7 +826,7 @@
 
   function j() {
     const t = T("heartAzkarGroups");
-    t && (t.innerHTML = Object.keys(w).map(t => `<button class="${t===S?"active":""}" onclick="heartChooseAzkar('${t}')">${v[t]}</button>`).join("")), W()
+    t && (t.innerHTML = Object.keys(w).map(t => `<button class="${t===S?"active":""}" data-ui-click="heartChooseAzkar" data-ui-arg="${t}">${v[t]}</button>`).join("")), W()
   }
 
   function W() {
@@ -836,14 +836,14 @@
       a = f[S],
       n = T("heartAzkarIntro");
     n && a && (n.innerHTML = ("<strong>" + (ZadI18n.ui(a.title)) + "</strong>" + (ZadI18n.ui(a.benefit)) + "<br><a href=\"" + (a.url) + "\" target=\"_blank\" rel=\"noopener noreferrer\">" + ZadI18n.html("heart-hadith.20b9d5dc61") + "</a>"));
-    const o = "distress" === S ? ("<div class=\"heartCalmVerses\"><div class=\"status\" style=\"text-align:center\">" + ZadI18n.html("heart-hadith.21a26b71b8") + "</div>" + (g.map(t=>`<div class="heartCalmVerse">${t.text}<small>${t.source}</small></div>`).join("")) + "</div>") : "",
+    const o = "distress" === S ? ("<div class=\"heartCalmVerses\"><div class=\"status\" data-layout=\"s11\">" + ZadI18n.html("heart-hadith.21a26b71b8") + "</div>" + (g.map(t=>`<div class="heartCalmVerse">${t.text}<small>${t.source}</small></div>`).join("")) + "</div>") : "",
       r = w[S].every(t => Number(e[t.id] || 0) >= Number(t.count || 1)),
       i = !!window.zadWasAzkarClaimed?.(S),
-      c = "morning" === S || "evening" === S ? `<div class="zadAzkarPointsClaim"><button type="button" onclick="zadClaimAzkarPoints('${S}', this)" ${r&&!i?"":"disabled"}>${i?ZadI18n.t("heart-hadith.010b34e899"):r?ZadI18n.t("heart-hadith.485a6bc39c"):ZadI18n.t("heart-hadith.99dbfac089")} ${"morning"===S?ZadI18n.t("heart-hadith.e40f0fc849"):ZadI18n.t("heart-hadith.0e2e265a8e")} ${r||i?"✅":"⏳"} <strong>+١٠</strong></button><small>${r?ZadI18n.t("heart-hadith.d03ba77c84"):ZadI18n.t("heart-hadith.b91f7e7e84")}</small></div>` : "";
+      c = "morning" === S || "evening" === S ? `<div class="zadAzkarPointsClaim"><button type="button" data-ui-click="zadClaimAzkarPoints" data-ui-arg="${S}" ${r&&!i?"":"disabled"}>${i?ZadI18n.t("heart-hadith.010b34e899"):r?ZadI18n.t("heart-hadith.485a6bc39c"):ZadI18n.t("heart-hadith.99dbfac089")} ${"morning"===S?ZadI18n.t("heart-hadith.e40f0fc849"):ZadI18n.t("heart-hadith.0e2e265a8e")} ${r||i?"✅":"⏳"} <strong>+١٠</strong></button><small>${r?ZadI18n.t("heart-hadith.d03ba77c84"):ZadI18n.t("heart-hadith.b91f7e7e84")}</small></div>` : "";
     t.innerHTML = o + w[S].map(t => {
       const a = Math.min(Number(e[t.id] || 0), t.count),
         n = a >= t.count;
-      return ("<article class=\"heartDhikr " + (n?"completed":"") + "\"><div class=\"heartDhikrText\">" + ZadI18n.source(t.text) + "</div><div class=\"heartDhikrMeta\"><span>" + ZadI18n.source(t.source) + "</span><span>" + (k(a)) + " / " + (k(t.count)) + "</span></div><div class=\"heartDhikrActions\"><button onclick=\"heartDhikrAdd('" + (t.id) + "')\">" + (n?ZadI18n.t("heart-hadith.3ebfcd0b44"):ZadI18n.t("heart-hadith.6d9f0da3d4")) + "</button><button class=\"secondary\" onclick=\"heartCopyDhikr('" + (t.id) + "')\">" + ZadI18n.html("heart-hadith.29a0e2739a") + "</button></div></article>")
+      return ("<article class=\"heartDhikr " + (n?"completed":"") + "\"><div class=\"heartDhikrText\">" + ZadI18n.source(t.text) + "</div><div class=\"heartDhikrMeta\"><span>" + ZadI18n.source(t.source) + "</span><span>" + (k(a)) + " / " + (k(t.count)) + "</span></div><div class=\"heartDhikrActions\"><button data-ui-click=\"heartDhikrAdd\" data-ui-arg=\"" + (t.id) + "\">" + (n?ZadI18n.t("heart-hadith.3ebfcd0b44"):ZadI18n.t("heart-hadith.6d9f0da3d4")) + "</button><button class=\"secondary\" data-ui-click=\"heartCopyDhikr\" data-ui-arg=\"" + (t.id) + "\">" + ZadI18n.html("heart-hadith.29a0e2739a") + "</button></div></article>")
     }).join("") + c
   }
 
@@ -853,7 +853,7 @@
 
   function V() {
     const t = T("heartTasbihSelector");
-    t && (t.innerHTML = x.map(t => `<button class="${t.id===A?"active":""}" onclick="heartChooseTasbih('${t.id}')">${t.label}</button>`).join(""));
+    t && (t.innerHTML = x.map(t => `<button class="${t.id===A?"active":""}" data-ui-click="heartChooseTasbih" data-ui-arg="${t.id}">${t.label}</button>`).join(""));
     const e = x.find(t => t.id === A) || x[0],
       a = G();
     T("heartCounterLabel") && (T("heartCounterLabel").textContent = e.label), T("heartCounterButton") && (T("heartCounterButton").textContent = k($)), T("heartTasbihSession") && (T("heartTasbihSession").textContent = ZadI18n.t("heart-hadith.56b6b983a5", {v0:(k($))})), T("heartTasbihTotal") && (T("heartTasbihTotal").textContent = ZadI18n.t("heart-hadith.dffbbaeb43", {v0:(k(Number(a[A]||0)))}))
@@ -965,7 +965,7 @@
     if (!t) return;
     const e = Y(T("hadithSearchInput")?.value || ""),
       a = c.filter(t => !e || Y(`${t.text} ${t.source} ${t.cat}`).includes(e));
-    t.innerHTML = a.length ? a.map(t => ("<article class=\"hadithCard\"><span class=\"hadithCat\">" + (ZadI18n.ui(t.cat)) + "</span><div class=\"hadithText\">«" + ZadI18n.source(t.text) + "»</div><div class=\"hadithMeta\">" + ZadI18n.source(t.source) + "</div><div class=\"hadithCardActions\"><button class=\"secondary\" onclick=\"hadithCopy('" + (t.id) + "')\">" + ZadI18n.html("heart-hadith.29a0e2739a") + "</button><button onclick=\"hadithVerify('" + (t.id) + "')\">" + ZadI18n.html("heart-hadith.6bfb448a7d") + "</button></div></article>")).join("") : ("<div class=\"status\">" + ZadI18n.html("heart-hadith.2145783500") + "</div>")
+    t.innerHTML = a.length ? a.map(t => ("<article class=\"hadithCard\"><span class=\"hadithCat\">" + (ZadI18n.ui(t.cat)) + "</span><div class=\"hadithText\">«" + ZadI18n.source(t.text) + "»</div><div class=\"hadithMeta\">" + ZadI18n.source(t.source) + "</div><div class=\"hadithCardActions\"><button class=\"secondary\" data-ui-click=\"hadithCopy\" data-ui-arg=\"" + (t.id) + "\">" + ZadI18n.html("heart-hadith.29a0e2739a") + "</button><button data-ui-click=\"hadithVerify\" data-ui-arg=\"" + (t.id) + "\">" + ZadI18n.html("heart-hadith.6bfb448a7d") + "</button></div></article>")).join("") : ("<div class=\"status\">" + ZadI18n.html("heart-hadith.2145783500") + "</div>")
   }, window.hadithCopy = function(t) {
     const e = c.find(e => e.id === t);
     e && J(ZadI18n.t("heart-hadith.35feffd33d", {v0:(e.text),v1:(e.source)}), ZadI18n.t("heart-hadith.241ea21f89"))

@@ -25,13 +25,13 @@ const contrast=(a,b)=>(Math.max(lum(a),lum(b))+.05)/(Math.min(lum(a),lum(b))+.05
  });
  await test('GitHub Pages subdirectory: all local HTML/CSS/JS/font/image/PDF resources return intact over HTTP',async()=>{
   const server=http.createServer((req,res)=>{
-   const parsed=new URL(req.url,'http://localhost');if(!parsed.pathname.startsWith('/zad-el-islam/')){res.writeHead(404).end();return;}
-   const rel=decodeURIComponent(parsed.pathname.slice('/zad-el-islam/'.length))||'index.html';const file=path.resolve(root,rel);
+   const parsed=new URL(req.url,'http://localhost');if(!parsed.pathname.startsWith('/Abh/')){res.writeHead(404).end();return;}
+   const rel=decodeURIComponent(parsed.pathname.slice('/Abh/'.length))||'index.html';const file=path.resolve(root,rel);
    if(!file.startsWith(root+path.sep)||!fs.existsSync(file)||!fs.statSync(file).isFile()){res.writeHead(404).end();return;}
    const data=fs.readFileSync(file);res.writeHead(200,{'Content-Length':data.length,'Content-Type':file.endsWith('.pdf')?'application/pdf':'application/octet-stream'});res.end(req.method==='HEAD'?undefined:data);
   });await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
-  try{const base='http://127.0.0.1:'+server.address().port+'/zad-el-islam/';let count=0;
-   for(const dir of ['', 'assets/css','assets/js','assets/fonts','assets/icons'])for(const entry of fs.readdirSync(path.join(root,dir),{withFileTypes:true})){if(!entry.isFile()||(!dir&&!/\.(html|pdf)$/.test(entry.name)))continue;const rel=dir?dir+'/'+entry.name:entry.name;const response=await fetch(new URL(rel,base));assert.equal(response.status,200,rel);const data=Buffer.from(await response.arrayBuffer());assert(data.equals(fs.readFileSync(path.join(root,rel))),rel);count++;}
+  try{const base='http://127.0.0.1:'+server.address().port+'/Abh/';let count=0;
+   for(const dir of ['', 'assets/css','assets/js','assets/fonts','assets/icons','assets/pages','assets/social'])for(const entry of fs.readdirSync(path.join(root,dir),{withFileTypes:true})){if(!entry.isFile()||(!dir&&!/\.(html|pdf)$/.test(entry.name)))continue;const rel=dir?dir+'/'+entry.name:entry.name;const response=await fetch(new URL(rel,base));assert.equal(response.status,200,rel);const data=Buffer.from(await response.arrayBuffer());assert(data.equals(fs.readFileSync(path.join(root,rel))),rel);count++;}
    assert(count>=45);for(const book of ['quran','tawhid','usul','wasitiyyah'])assert.equal((await fetch(new URL('reader.html?book='+book,base))).status,200);
    assert.equal((await fetch(new URL('seerah.html#player',base))).status,200);
    assert.equal((await fetch(new URL('quran.pdf',base),{method:'HEAD'})).headers.get('content-type'),'application/pdf');

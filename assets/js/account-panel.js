@@ -7,7 +7,7 @@
 
   function d(e) {
     try {
-      return Number(e).toLocaleString(ZadI18n.locale)
+      return ZadI18n.number(e)
     } catch (t) {
       return String(e)
     }

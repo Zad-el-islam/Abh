@@ -50,7 +50,15 @@ const QURAN_API_URL = "https://api.alquran.cloud/v1/quran/quran-uthmani",
       fullSurahBase: "https://server8.mp3quran.net/afs/"
     }
   },
-  DAILY_AYAH_RECITER_KEYS = ["husary_mujawwad", "minshawi_mujawwad", "muhammad_ayyoub_murattal", "yasser_dossari_murattal", "alafasy_murattal"],
+  ZAD_EXTRA_RECITERS = [["mq118_mur","محمود خليل الحصري — ترتيل","mahmoud-husary/r1/","Husary_128kbps"],["mq112_mur","محمد صديق المنشاوي — ترتيل","muhammad-minshawi/r1/","Minshawy_Murattal_128kbps"],["mq51_mur","عبدالباسط عبدالصمد — ترتيل","abdulbasit-abdulsamad/r3/","Abdul_Basit_Murattal_192kbps"],["mq51_muj","عبدالباسط عبدالصمد — مجوّد","abdulbasit-abdulsamad/r1/","Abdul_Basit_Mujawwad_128kbps"],["mq106_muj","محمد الطبلاوي — مجوّد","muhammad-tablawi/r2/",0],["mq106_mur","محمد الطبلاوي — ترتيل","muhammad-tablawi/r1/",0],["mq102_mur","ماهر المعيقلي — ترتيل","maher-muaiqly/r1/","MaherAlMuaiqly128kbps"],["mq102_muj","ماهر المعيقلي — مجوّد","maher-muaiqly/r3/",0],["mq121_muj","محمود علي البنا — مجوّد","mahmoud-banna/r2/",0],["mq125_muj","مصطفى إسماعيل — مجوّد","mustafa-ismail/r2/",0],["mq54_mur","عبدالرحمن السديس — ترتيل","abdulrahman-sudais/r1/","Abdurrahmaan_As-Sudais_192kbps"],["mq31_mur","سعود الشريم — ترتيل","saud-shuraim/r1/","Saood_ash-Shuraym_128kbps"],["mq43_mur","صلاح البدير — ترتيل","salah-budair/r1/","Salah_Al_Budair_128kbps"],["mq74_mur","علي بن عبدالرحمن الحذيفي — ترتيل","ali-hudhaifi/r1/","Hudhaify_128kbps"],["mq89_mur","هاني الرفاعي — ترتيل","hani-rifai/r1/","Hani_Rifai_192kbps"],["mq5_mur","أحمد بن علي العجمي — ترتيل","ahmad-ajmi/r1/","ahmed_ibn_ali_al_ajamy_128kbps"],["mq30_mur","سعد الغامدي — ترتيل","saad-ghamdi/r1/","Ghamadi_40kbps"],["mq4_mur","أبو بكر الشاطري — ترتيل","abubakr-shatri/r1/","Abu_Bakr_Ash-Shaatree_128kbps"],["mq21_mur","خالد القحطاني — ترتيل","khalid-qahtani/r1/","Khaalid_Abdullaah_al-Qahtaanee_192kbps"],["mq60_mur","عبدالله بصفر — ترتيل","abdullah-basfar/r1/","Abdullah_Basfar_192kbps"],["mq59_mur","عبدالله المطرود — ترتيل","abdullah-matrood/r1/","Abdullah_Matroud_128kbps"],["mq86_mur","ناصر القطامي — ترتيل","nasser-qatami/r1/","Nasser_Alqatami_128kbps"],["mq46_mur","صلاح بو خاطر — ترتيل","salah-bukhatir/r1/","Salaah_AbdulRahman_Bukhatir_128kbps"],["mq111_mur","محمد جبريل — ترتيل","muhammad-jibreel/r1/","Muhammad_Jibreel_128kbps"],["mq115_mur","محمد عبدالكريم — ترتيل","muhammad-abdulkareem/r1/","Muhammad_AbdulKareem_128kbps"],["mq76_mur","علي جابر — ترتيل","ali-jaber/r1/","Ali_Jaber_64kbps"],["mq81_mur","فارس عباد — ترتيل","fares-abbad/r1/","Fares_Abbad_64kbps"],["mq24_mur","خليفة الطنيجي — ترتيل","khalifa-tunaiji/r1/","khalefa_al_tunaiji_64kbps"],["mq9_mur","أحمد نعينع — ترتيل","ahmad-naina/r1/","Ahmed_Neana_128kbps"],["mq10_mur","أكرم العلاقمي — ترتيل","akram-alaqmi/r1/","Akram_AlAlaqimy_128kbps"],["mq32_mur","سهل ياسين — ترتيل","sahl-yassin/r1/","Sahl_Yassin_128kbps"],["mq152_mur","ياسر سلامة — ترتيل","yasser-salama/r1/","Yaser_Salamah_128kbps"],["mq67_mur","عبدالمحسن القاسم — ترتيل","abdulmohsen-qasim/r1/","Muhsin_Al_Qasim_192kbps"],["mq1_mur","إبراهيم الأخضر — ترتيل","ibrahim-akhdar/r1/",0],["mq3_mur","إبراهيم العسيري — ترتيل","ibrahim-asiri/r1/",0],["mq49_mur","عبدالبارئ الثبيتي — ترتيل","abdulbari-thubaiti/r1/",0],["mq58_mur","عبدالله البعيجان — ترتيل","abdullah-buaijan/r1/",0],["mq61_mur","عبدالله خياط — ترتيل","abdullah-khayyat/r1/",0],["mq62_mur","عبدالله عواد الجهني — ترتيل","abdullah-juhani/r1/","Abdullaah_3awwaad_Al-Juhaynee_128kbps"],["mq56_mur","عبدالعزيز الزهراني — ترتيل","abdulaziz-zahrani/r1/",0],["mq77_mur","علي حجاج السويسي — ترتيل","ali-souissi/r1/","Ali_Hajjaj_AlSuesy_128kbps"],["mq87_mur","نبيل الرفاعي — ترتيل","nabil-rifai/r1/","Nabil_Rifa3i_48kbps"],["mq20_mur","خالد الجليل — ترتيل","khalid-jalil/r1/",0],["mq22_mur","خالد عبدالكافي — ترتيل","khalid-abdulkafi/r1/",0],["mq44_mur","صلاح الهاشم — ترتيل","salah-hashim/r1/",0],["mq66_mur","عبدالمحسن الحارثي — ترتيل","abdulmohsen-harthi/r1/",0],["mq69_mur","عبدالمحسن العبيكان — ترتيل","abdulmohsen-obaikan/r1/",0],["mq70_mur","عبدالهادي أحمد كناكري — ترتيل","abdulhadi-kanakeri/r1/",0],["mq72_mur","عبدالولي الأركاني — ترتيل","abdulwali-arkani/r1/",0],["mq78_mur","عماد زهير حافظ — ترتيل","imad-hafez/r1/",0],["mq88_mur","نعمة الحسان — ترتيل","neama-hassan/r1/",0],["mq93_mur","ياسر القرشي — ترتيل","yasser-qurashi/r1/",0],["mq97_mur","يوسف الشويعي — ترتيل","yousef-shoaey/r1/",0],["mq139_mur","ماجد الزامل — ترتيل","majed-zamil/r1/",0],["mq136_mur","عبدالإله بن عون — ترتيل","abdulelah-aoun/r1/",0],["mq160_mur","عادل الكلباني — ترتيل","adel-kalbani/r1/",0],["mq181_mur","جمعان العصيمي — ترتيل","jamaan-osaimi/r1/",0],["mq197_mur","معيض الحارثي — ترتيل","moeedh-harthi/r1/",0],["mq217_mur","بندر بليله — ترتيل","bandar-baleela/r1/",0],["mq219_mur","وديع اليمني — ترتيل","wadee-yamani/r1/",0],["mq245_mur","منصور السالمي — ترتيل","mansour-salimi/r1/",0],["mq254_mur","بدر التركي — ترتيل","badr-turki/r1/",0],["mq257_mur","سعد المقرن — ترتيل","saad-muqrin/r1/",0],["mq259_mur","أحمد النفيس — ترتيل","ahmad-nufais/r1/",0],["mq271_mur","نذير المالكي — ترتيل","nadhir-maliki/r1/",0],["mq285_mur","سلمان الصديق — ترتيل","salman-siddiq/r1/",0],["mq301_mur","فيصل الهاجري — ترتيل","faisal-hajri/r1/",0],["mq302_mur","أنس العمادي — ترتيل","anas-emadi/r1/",0],["mq304_mur","عبدالكريم الحازمي — ترتيل","abdulkareem-hazmi/r1/",0],["mq42_mur","صالح الهبدان — ترتيل","saleh-habdan/r1/",0],["mq40_mur","صالح الصاهود — ترتيل","saleh-sahood/r1/",0],["mq36_mur","سيد رمضان — ترتيل","sayed-ramadan/r1/",0],["mq33_mur","زكي داغستاني — ترتيل","zaki-daghistani/r1/",0],["mq17_mur","توفيق الصايغ — ترتيل","tawfeeq-sayegh/r1/",0],["mq13_mur","الزين محمد أحمد — ترتيل","zain-ahmad/r1/",0],["mq12_mur","إدريس أبكر — ترتيل","idrees-abkar/r1/",0],["mq8_mur","أحمد صابر — ترتيل","ahmad-saber/r1/",0],["mq6_mur","أحمد الحواشي — ترتيل","ahmad-hawashi/r1/",0],["mq18_mur","جمال شاكر عبدالله — ترتيل","jamal-abdullah/r1/",0],["mq25_mur","داود حمزة — ترتيل","dawood-hamza/r1/",0],["mq38_mur","شيرزاد عبدالرحمن طاهر — ترتيل","shirzad-taher/r1/",0],["mq39_mur","صابر عبدالحكم — ترتيل","saber-abdulhakam/r1/",0],["mq47_mur","مختار الحاج — ترتيل","mukhtar-haj/r1/",0],["mq48_mur","عادل ريان — ترتيل","adel-rayyan/r1/",0],["mq55_mur","عبدالعزيز الأحمد — ترتيل","abdulaziz-ahmad/r1/",0],["mq63_mur","عبدالله غيلان — ترتيل","abdullah-ghailan/r1/",0],["mq64_mur","عبدالرشيد صوفي — ترتيل","abdulrasheed-sufi/r3/",0],["mq71_mur","عبدالودود حنيف — ترتيل","abdulwadood-haneef/r1/",0],["mq79_mur","عبدالعزيز التركي — ترتيل","abdulaziz-turki/r1/",0],["mq96_mur","يحيى حوا — ترتيل","yahya-hawwa/r1/",0],["mq98_mur","عبدالله عبدل — ترتيل","abdullah-abdal/r1/",0],["mq110_mur","محمد صالح عالم شاه — ترتيل","muhammad-shah/r1/",0],["mq126_mur","مصطفى اللاهوني — ترتيل","mustafa-lahouni/r1/",0],["mq127_mur","مصطفى رعد العزاوي — ترتيل","mustafa-azzawi/r1/",0]],
+  DAILY_AYAH_RECITER_KEYS = (() => {
+    const keys = ["husary_mujawwad", "minshawi_mujawwad", "muhammad_ayyoub_murattal", "yasser_dossari_murattal", "alafasy_murattal"];
+    for (const [k, label, base, folder] of ZAD_EXTRA_RECITERS) {
+      AYAH_RECITERS[k] = folder ? { label, type: "ayah", folder, fullSurahBase: "https://cdn.mp3quran.net/audio/" + base } : { label, type: "surah-only", fullSurahBase: "https://cdn.mp3quran.net/audio/" + base };
+      if (folder) keys.push(k)
+    }
+    return keys
+  })(),
   DAILY_AYAH_RECITERS = Object.fromEntries(DAILY_AYAH_RECITER_KEYS.map(e => [e, AYAH_RECITERS[e]]));
 let ayahAudioPlayer = null,
   activeAyahAudio = null,
@@ -152,7 +160,7 @@ function showInstantQuranShell(e = ZadI18n.t("quran.8789771d24")) {
   const t = $("loading");
   t && t.classList.add("hidden");
   const a = $("wirdContent");
-  a && !quran && (a.innerHTML = `<div class="status" style="padding:14px 4px">${escapeHTML(e)}</div>`)
+  a && !quran && (a.innerHTML = `<div class="status" data-layout="s16">${escapeHTML(e)}</div>`)
 }
 async function init() {
   window.__zadQuranState = "loading";
@@ -204,10 +212,11 @@ function validateQuran(e) {
   if (!e || !Array.isArray(e.surahs) || 114 !== e.surahs.length) throw new Error(ZadI18n.t("quran.d1623c0f88"));
   const t = e.surahs.reduce((e, t) => e + (Array.isArray(t.ayahs) ? t.ayahs.length : 0), 0);
   if (6236 !== t) throw new Error(ZadI18n.t("quran.7c1bdd3ed7", {v0:(t)}));
-  for (const t of e.surahs) {
-    if (!t.name || !Array.isArray(t.ayahs) || !t.ayahs.length) throw new Error(ZadI18n.t("quran.a879402b7b", {v0:(t.number||"?")}));
-    for (const e of t.ayahs)
-      if ("string" != typeof e.text || !e.text.trim() || !e.numberInSurah) throw new Error(ZadI18n.t("quran.709e482e28", {v0:(t.name)}))
+  let verseIndex = 0;
+  for (const [chapterIndex,t] of e.surahs.entries()) {
+    if (t.number !== chapterIndex+1 || !t.name || !Array.isArray(t.ayahs) || !t.ayahs.length) throw new Error(ZadI18n.t("quran.a879402b7b", {v0:(t.number||"?")}));
+    for (const [i,e] of t.ayahs.entries())
+      if (e.number !== ++verseIndex || e.numberInSurah !== i+1 || "string" != typeof e.text || !e.text.trim()) throw new Error(ZadI18n.t("quran.709e482e28", {v0:(t.name)}))
   }
 }
 
@@ -352,14 +361,18 @@ function getSelectedFullSurahReciter() {
   return "husary_mujawwad"
 }
 
+function reciterOptionsGrouped(list, sel) {
+  const g = {m: "", t: ""};
+  for (const [k, a] of Object.entries(list)) g[/مجوّد/.test(a.label) ? "m" : "t"] += `<option value="${k}"${k===sel?" selected":""}>${escapeHTML(a.label)}</option>`;
+  return `<optgroup label="ترتيل">${g.t}</optgroup><optgroup label="مجوّد">${g.m}</optgroup>`
+}
+
 function renderAyahReciterOptions() {
-  const e = getSelectedAyahReciter();
-  return Object.entries(DAILY_AYAH_RECITERS).map(([t, a]) => `<option value="${t}"${t===e?" selected":""}>${escapeHTML(a.label)}</option>`).join("")
+  return reciterOptionsGrouped(DAILY_AYAH_RECITERS, getSelectedAyahReciter())
 }
 
 function renderFullSurahReciterOptions() {
-  const e = getSelectedFullSurahReciter();
-  return Object.entries(AYAH_RECITERS).map(([t, a]) => `<option value="${t}"${t===e?" selected":""}>${escapeHTML(a.label)}</option>`).join("")
+  return reciterOptionsGrouped(AYAH_RECITERS, getSelectedFullSurahReciter())
 }
 
 function syncReciterSelectors(e) {
@@ -808,7 +821,7 @@ async function playFullSurah(e) {
 
 function renderFullQuranAudioSurahs() {
   const e = $("quranAudioSurahList");
-  e && quran && Array.isArray(quran.surahs) && (e.innerHTML = quran.surahs.map(e => ("\n    <div class=\"quranAudioSurah\">\n      <div>\n        <div class=\"quranAudioSurahName\">" + (arabicDigits(e.number)) + " — " + (escapeHTML(e.name)) + "</div>\n        <div class=\"quranAudioSurahMeta\">" + ZadI18n.html("quran.aecf733746",{v0:(arabicDigits(e.ayahs.length))}) + "</div>\n      </div>\n      <button id=\"fullSurahBtn_" + (e.number) + "\" class=\"secondary quranAudioPlayBtn\" type=\"button\" onclick=\"playFullSurah(" + (e.number) + ")\">" + ZadI18n.html("quran.209c789b95") + "</button>\n    </div>\n  ")).join(""))
+  e && quran && Array.isArray(quran.surahs) && (e.innerHTML = quran.surahs.map(e => ("\n    <div class=\"quranAudioSurah\">\n      <div>\n        <div class=\"quranAudioSurahName\">" + (arabicDigits(e.number)) + " — " + (escapeHTML(e.name)) + "</div>\n        <div class=\"quranAudioSurahMeta\">" + ZadI18n.html("quran.aecf733746",{v0:(arabicDigits(e.ayahs.length))}) + "</div>\n      </div>\n      <button id=\"fullSurahBtn_" + (e.number) + "\" class=\"secondary quranAudioPlayBtn\" type=\"button\" data-ui-click=\"playFullSurah\" data-ui-arg=\"" + (e.number) + "\">" + ZadI18n.html("quran.209c789b95") + "</button>\n    </div>\n  ")).join(""))
 }
 
 function initFullQuranAudioSection() {
@@ -826,7 +839,7 @@ function renderAyahList(e) {
   for (const r of e) {
     r.surahNumber !== a && (t += `<div class="surahTitle">${escapeHTML(r.surahName)}</div>`, 1 !== r.surahNumber && 9 !== r.surahNumber && (t += ("<div class=\"bismillah\">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>")), a = r.surahNumber);
     const e = ayahDomId(r);
-    t += ("\n      <article class=\"ayahBlock\">\n        <div class=\"ayahMeta\">" + ZadI18n.html("quran.62276a88a5",{v0:(escapeHTML(r.surahName)),v1:(arabicDigits(r.numberInSurah))}) + "</div>\n        <div class=\"ayahText\"><span class=\"ayahSourceText\">" + (escapeHTML(cleanQuranDisplayText(r.text))) + "</span> <span class=\"ayahNumber\">﴿" + (arabicDigits(r.numberInSurah)) + "﴾</span></div>\n        <div class=\"ayahTools row\">\n          <button class=\"secondary\" id=\"tafsirBtn_" + (e) + "\" onclick=\"toggleTafsir(" + (r.surahNumber) + "," + (r.numberInSurah) + ")\">" + ZadI18n.html("quran.c576b23227") + "</button>\n          <button class=\"secondary ayahAudioBtn\" id=\"audioBtn_" + (e) + "\" onclick=\"playAyahAudio(" + (r.surahNumber) + "," + (r.numberInSurah) + ")\">" + ZadI18n.html("quran.f0d0f186c5") + "</button>\n          <select class=\"ayahReciterSelect\" aria-label=\"" + ZadI18n.html("quran-reader.30c636a4e4") + "\" onchange=\"changeAyahReciter(this.value)\">" + (renderAyahReciterOptions()) + "</select>\n          <div id=\"audioStatus_" + (e) + "\" class=\"ayahAudioStatus\" aria-live=\"polite\"></div>\n        </div>\n        <div id=\"tafsir_" + (e) + "\" class=\"tafsirBox hidden\" aria-live=\"polite\"></div>\n      </article>")
+    t += ("\n      <article class=\"ayahBlock\">\n        <div class=\"ayahMeta\">" + ZadI18n.html("quran.62276a88a5",{v0:(escapeHTML(r.surahName)),v1:(arabicDigits(r.numberInSurah))}) + "</div>\n        <div class=\"ayahText\"><span class=\"ayahSourceText\">" + (escapeHTML(cleanQuranDisplayText(r.text))) + "</span> <span class=\"ayahNumber\">﴿" + (arabicDigits(r.numberInSurah)) + "﴾</span></div>\n        <div class=\"ayahTools row\">\n          <button class=\"secondary\" id=\"tafsirBtn_" + (e) + "\" data-ui-click=\"toggleTafsir\" data-ui-arg=\"" + (r.surahNumber) + "\" data-ui-extra=\"" + (r.numberInSurah) + "\">" + ZadI18n.html("quran.c576b23227") + "</button>\n          <button class=\"secondary ayahAudioBtn\" id=\"audioBtn_" + (e) + "\" data-ui-click=\"playAyahAudio\" data-ui-arg=\"" + (r.surahNumber) + "\" data-ui-extra=\"" + (r.numberInSurah) + "\">" + ZadI18n.html("quran.f0d0f186c5") + "</button>\n          <select class=\"ayahReciterSelect\" aria-label=\"" + ZadI18n.html("quran-reader.30c636a4e4") + "\" data-ui-change=\"changeAyahReciter\">" + (renderAyahReciterOptions()) + "</select>\n          <div id=\"audioStatus_" + (e) + "\" class=\"ayahAudioStatus\" aria-live=\"polite\"></div>\n        </div>\n        <div id=\"tafsir_" + (e) + "\" class=\"tafsirBox hidden\" aria-live=\"polite\"></div>\n      </article>")
   }
   return t || ("<div class=\"status\">" + ZadI18n.html("quran.3c1dfff402") + "</div>")
 }
